@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人体逐层解剖</title>
+<meta name="description" content="面向医学生的中文三维人体解剖：全身 3000 多个结构，按局部解剖课的顺序逐层打开，可以剖切、标注、追溯神经和血管的来源，并对照示意 CT 和 MRI 断面。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* 布局：三栏工作台。左侧是结构目录，中间是三维标本，右侧是解剖步骤、所选结构和自测。 */
+  --paper: #e9edf0;
+  --panel: #f8fafb;
+  --stage: #dfe5e9;
+  --ink: #15222e;
+  --muted: #55636f;
+  --line: #c9d2d9;
+  --accent: #0b6e75;
+  --accent-ink: #ffffff;
+  --mark: #b97a00;
+  --good: #1f7a44;
+  --bad: #b3362d;
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-body: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f151a; --panel: #172028; --stage: #1c2730; --ink: #e4ebf0; --muted: #9aa8b3;
+    --line: #2c3a45; --accent: #58c4c9; --accent-ink: #06262a; --mark: #f0b840; --good: #5fce8c; --bad: #f08379;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f151a; --panel: #172028; --stage: #1c2730; --ink: #e4ebf0; --muted: #9aa8b3;
+  --line: #2c3a45; --accent: #58c4c9; --accent-ink: #06262a; --mark: #f0b840; --good: #5fce8c; --bad: #f08379;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 14px/1.6 var(--font-body); }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.app { height: 100%; display: grid; grid-template-columns: 272px minmax(0, 1fr) 340px; grid-template-rows: minmax(0, 1fr); }
+.catalog, .side, .info { background: var(--panel); display: flex; flex-direction: column; min-width: 0; }
+.catalog { border-right: 1px solid var(--line); min-height: 0; }
+.side, .info { overflow-y: auto; gap: 14px; padding: 16px; }
+.side { flex: 1; }
+.info { border-left: 1px solid var(--line); padding-top: 0; }
+.side > *, .info > * { flex: none; }
+h1 { font: 700 22px/1.25 var(--font-display); margin: 0; text-wrap: balance; }
+.lede { margin: 0; color: var(--muted); font-size: 13px; }
+h2 { font: 600 12px/1.3 var(--font-body); letter-spacing: .08em; color: var(--muted); margin: 0; }
+h3 { font: 700 18px/1.3 var(--font-display); margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.card { border: 1px solid var(--line); border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 10px; background: var(--paper); }
+.btn { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 5px 11px; min-height: 30px; }
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn:disabled { opacity: .45; cursor: default; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+/* 结构目录 */
+.group { display: flex; flex-direction: column; gap: 2px; }
+.finder { position: relative; z-index: 30; flex: none; padding: 16px; border-bottom: 1px solid var(--line); background: var(--panel); display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+#spec-card { display: grid; gap: 8px; }
+#region-pick { display: none; }
+.search { position: relative; min-width: 0; }
+.search > svg { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+#q, #region-pick { border: 1px solid var(--line); border-radius: 8px; min-height: 40px; background: var(--paper); color: var(--ink); }
+#q { display: block; width: 100%; font: inherit; padding: 7px 8px 7px 33px; }
+#q::placeholder { color: var(--muted); }
+#q:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+#q-res { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 30; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); max-height: min(420px, 100vh - 128px); overflow: auto; overscroll-behavior: contain; padding: 4px; }
+#q-res button { display: grid; grid-template-columns: minmax(0, 1fr) auto; width: 100%; text-align: left; gap: 1px 6px; align-items: baseline; border: 0; background: transparent; color: var(--ink); padding: 7px 8px; border-radius: 6px; font: inherit; line-height: 1.4; }
+#q-res button:hover, #q-res button[aria-selected="true"] { background: var(--stage); }
+#q-res .zh { overflow-wrap: anywhere; }
+#q-res mark { background: none; color: var(--accent); font-weight: 600; }
+#q-res .en { grid-column: 1 / -1; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+#q-res .g { color: var(--muted); font-size: 12px; }
+#q-res .q-step .g { color: var(--accent); }
+#q-res p { margin: 6px 8px; color: var(--muted); font-size: 13px; }
+#mo-row .row { align-items: center; gap: 10px; } #mo-pos { flex: 1; }
+#ct { position: absolute; right: 10px; bottom: 10px; z-index: 12; width: 356px; max-width: calc(100% - 20px); max-height: calc(100% - 20px); overflow: auto; background: rgba(12, 16, 20, .92); color: #e8edf1; border-radius: 10px; padding: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.35); font-size: 12.5px; }
+#ct .ct-head { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }
+#ct select { flex: 1; min-width: 0; font: inherit; background: #1d262e; color: #e8edf1; border: 1px solid #3a4652; border-radius: 6px; padding: 3px 4px; min-height: 32px; }
+#ct button { background: transparent; color: #e8edf1; border: 0; font-size: 19px; width: 32px; height: 32px; border-radius: 6px; }
+#ct button:hover { background: #2a343d; }
+#ct canvas { --s-dot: #ffbf3e; --s-ring: #382400; display: block; width: 100%; height: auto; background: #000; border-radius: 6px; cursor: crosshair; }
+#ct-name { margin: 6px 2px 2px; min-height: 1.4em; color: #fff; }
+#ct .ct-note { margin: 2px; color: #9aa8b3; font-size: 11.5px; line-height: 1.45; }
+@container specimen (max-width: 599px) or (max-aspect-ratio: 5 / 4) {
+  #ct { position: static; order: 1; display: grid; grid-template-columns: min(41cqw, 34cqh, 340px) minmax(0, 1fr); column-gap: 12px; align-content: center; flex: none; max-width: none; width: 100%; max-height: 45cqh; box-shadow: none; border-radius: 0; background: #10161c; }
+  #ct canvas { grid-column: 1; grid-row: 1 / span 4; align-self: center; }
+  #ct .ct-head { margin-bottom: 0; }
+  #ct-name { margin: 4px 2px; }
+}
+@container specimen (max-width: 550px) or (max-height: 539px) {
+  #ct .ct-note:last-child { display: none; }
+}
+@container specimen (max-width: 380px) {
+  #ct { gap: 0 6px; font-size: 11.5px; padding: 6px; }
+  #ct .ct-head { gap: 2px; }
+  #ct select { padding: 2px; }
+}
+@container specimen (min-width: 600px) and (min-aspect-ratio: 5 / 4) {
+  #ct { position: absolute; inset: 0 0 0 auto; width: min(36cqw, 356px); display: flex; flex-direction: column; justify-content: safe center; max-height: none; background: #10161c; box-shadow: none; border-radius: 0; }
+  #ct:not([hidden]) + #stage { margin-right: min(36cqw, 356px); }
+  #ct canvas { flex: none; width: min(100%, max(100px, 100cqh - 120px)); margin: 6px auto; }
+}
+@container specimen (max-height: 300px) {
+  #hint, #zread, #hiload { display: none; }
+}
+#trace-out { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--stage); font-size: 13.5px; line-height: 1.65; }
+#trace-out b { font-weight: 600; }
+#trace-out .lvl { display: block; }
+#trace-out .arrow { color: var(--muted); padding: 0 2px; }
+#trace-out .seg { color: var(--accent); font-size: 12.5px; }
+#trace-out .tn { display: block; color: var(--muted); font-size: 12.5px; margin-top: 6px; }
+#trace-out .btn { display: block; margin-top: 10px; }
+.group-head { display: flex; align-items: center; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.group-head .name { font-weight: 600; flex: 1; }
+.swatch { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 1px 7px; font-size: 12px; color: var(--muted); }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button:hover { color: var(--ink); }
+.item { display: flex; align-items: center; gap: 4px; }
+.item .pick { flex: 1; text-align: left; border: 0; background: transparent; padding: 3px 6px; border-radius: 5px; display: flex; gap: 8px; align-items: center; min-width: 0; }
+.item .pick:hover { background: var(--stage); }
+.item .pick[aria-current="true"] { background: var(--accent); color: var(--accent-ink); }
+.item .vis { border: 0; background: transparent; width: 28px; height: 26px; border-radius: 5px; color: var(--muted); font-size: 14px; flex: none; }
+.item .vis:hover { background: var(--stage); color: var(--ink); }
+.item[data-state="h"] .pick { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--line); }
+
+/* 标本区 */
+.stage-wrap { position: relative; background: var(--stage); min-height: 0; display: flex; flex-direction: column; }
+.specimen { position: relative; container: specimen / size; flex: 1; min-height: 0; display: flex; flex-direction: column; }
+#stage { --s-ink: #15222e; --s-muted: #55636f; --s-dot: #b97a00; --s-ring: #ffffff; background: radial-gradient(ellipse 75% 70% at 50% 42%, #f6f7f8 0%, #e6e8eb 62%, #d3d6db 100%); }
+#stage.dark { --s-ink: #ebeef3; --s-muted: #b9bec6; --s-dot: #f2f4f7; --s-ring: #1d2025; background: radial-gradient(ellipse 75% 70% at 50% 42%, #3b4048 0%, #24272d 60%, #121417 100%); }
+#stage.dark #leaders line { stroke-opacity: .78; }
+#stage { flex: 1; min-height: 0; position: relative; touch-action: none; }
+#stage canvas { display: block; width: 100%; height: 100%; }
+.hint { position: absolute; left: 14px; top: 12px; color: var(--s-muted); font-size: 12px; pointer-events: none; max-width: calc(100% - 90px); transition: opacity .4s; }
+.hint.gone { opacity: 0; }
+.hint .for-touch { display: none; }
+@media (pointer: coarse) { .hint .for-touch { display: inline; } .hint .for-mouse { display: none; } }
+.softwarn { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: min(460px, calc(100% - 28px)); background: #fff7e6; color: #5c3b00; border: 1px solid #f0c36d; border-radius: 8px; padding: 10px 34px 10px 12px; font-size: 12.5px; line-height: 1.55; z-index: 6; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+.softwarn[hidden] { display: none; }
+.softwarn button { position: absolute; right: 6px; top: 6px; border: 0; background: none; font-size: 18px; line-height: 1; color: inherit; cursor: pointer; padding: 2px 6px; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--paper); padding: 2px 8px; border-radius: 4px; font-size: 12px; white-space: nowrap; transform: translate(12px, 12px); display: none; }
+.mlabel { position: absolute; pointer-events: none; background: var(--mark); color: #fff; padding: 1px 7px; border-radius: 4px; font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; transform: translate(-50%, -140%); display: none; }
+.specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.specs button { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 5px 2px; display: flex; flex-direction: column; align-items: center; gap: 0; line-height: 1.35; }
+.specs button b { font-weight: 600; white-space: nowrap; }
+.specs button span { font-size: 11px; color: var(--muted); text-wrap: balance; }
+.specs.two { grid-template-columns: repeat(2, 1fr); }
+.fold { border: 0; background: transparent; width: 24px; height: 24px; border-radius: 5px; color: var(--muted); padding: 0; flex: none; }
+.fold:hover { background: var(--stage); color: var(--ink); }
+.fold[aria-expanded="false"] { transform: rotate(-90deg); }
+.group-head .cnt { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.group.collapsed .item { display: none; }
+.specs button:hover { border-color: var(--accent); }
+.specs button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.specs button[aria-pressed="true"] span { color: inherit; }
+.leaders { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 2; }
+.leaders line { stroke: var(--s-ink); stroke-opacity: .55; stroke-width: 1; }
+.leaders line.calc { stroke-dasharray: 3 2; }
+.leaders circle { fill: var(--s-dot); stroke: var(--s-ring); stroke-width: 1.2; }
+.leaders circle.calc { fill: var(--s-ring); stroke: var(--s-dot); stroke-width: 1.6; }
+.labels { position: absolute; inset: 0; pointer-events: none; z-index: 3; overflow: hidden; }
+.lbl { position: absolute; transform: translateY(-50%); font-size: 12px; line-height: 1.35; padding: 1px 6px; border-radius: 4px; background: var(--panel); background: color-mix(in srgb, var(--panel) 90%, transparent); border: 1px solid var(--line); color: var(--ink); white-space: nowrap; pointer-events: auto; cursor: pointer; }
+.lbl.calc { border-style: dashed; }
+.lbl { display: flex; overflow: hidden; }
+.lbl > span { overflow: hidden; text-overflow: ellipsis; }
+.lbl.sel { border-color: var(--mark); box-shadow: 0 0 0 1px var(--mark); }
+.lbl:hover { border-color: var(--accent); }
+.key { display: inline-block; width: 18px; height: 0; border-top: 1.5px solid var(--ink); vertical-align: middle; margin: 0 4px 0 2px; }
+.key.dash { border-top-style: dashed; }
+.tip, .mlabel { z-index: 4; }
+.zoom { position: absolute; right: 12px; top: 12px; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); overflow: hidden; z-index: 4; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.zoom button { width: 36px; height: 36px; border: 0; background: transparent; color: var(--ink); font-size: 20px; line-height: 1; cursor: pointer; font-family: inherit; }
+.zoom button + button { border-top: 1px solid var(--line); }
+.zoom button:hover { background: var(--hover, rgba(0,0,0,.05)); }
+.zoom button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.zread { position: absolute; right: 12px; top: 92px; font-size: 12px; color: var(--s-muted); z-index: 4; pointer-events: none; text-align: right; }
+.hiload { top: 110px; }
+.hiload[hidden] { display: none; }
+.xload { position: absolute; left: 12px; bottom: 12px; z-index: 4; font: inherit; font-size: 12px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; cursor: default; }
+.xload.bad { color: var(--bad); cursor: pointer; }
+.xload[hidden] { display: none; }
+.boot { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; color: var(--s-muted); font-size: 14px; pointer-events: none; }
+.boot[hidden] { display: none; }
+.boot.bad { color: var(--bad); }
+.fail { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; padding: 24px; text-align: center; color: var(--bad); }
+.lost { position: absolute; inset: 0; z-index: 20; display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center; padding: 24px; text-align: center; background: var(--stage); color: var(--ink); }
+.tools { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; padding: 10px 14px; border-top: 1px solid var(--line); background: var(--panel); font-size: 13px; }
+.tools .lab { color: var(--muted); font-size: 12px; }
+.tools select { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 4px 6px; min-height: 30px; }
+.tools input[type=range] { width: 120px; accent-color: var(--accent); }
+.tools .btn { padding: 3px 9px; }
+.tl-more { display: none; }
+.tl-sub, .tl-rest { display: contents; }
+
+/* 右栏 */
+.step-nav { position: sticky; top: 0; z-index: 1; order: -2; display: flex; gap: 6px; align-items: center; padding: 14px 0; background: var(--panel); border-bottom: 1px solid var(--line); white-space: nowrap; }
+.step-nav h2 { flex: 1; letter-spacing: 0; }
+#step-count { display: block; margin-top: 2px; font-size: 14px; font-variant-numeric: tabular-nums; color: var(--ink); }
+.step-nav .btn { padding: 5px 7px; font-size: 13px; }
+#step-reset { color: var(--accent); }
+.info.has-selection #sel-card { order: -1; }
+.info:has(#quiz-end:not([hidden])) #quiz-card { order: -1; }
+#sel-card .en:empty, #sel-chips:empty { display: none; }
+#sel-card .en { overflow-wrap: anywhere; }
+.sel-head { display: flex; justify-content: space-between; align-items: center; }
+#sel-clear { background: none; border: 0; border-radius: 4px; color: var(--muted); font-size: 13px; padding: 4px; margin: -4px; }
+#sel-clear:hover { color: var(--accent); }
+#sel-related { width: 100%; min-width: 0; min-height: 34px; border: 1px solid var(--line); border-radius: 6px; padding: 4px 7px; background: var(--panel); color: var(--accent); font-size: 13px; }
+#look-card > .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#look-card > .row .btn { padding-inline: 2px; font-size: 13px; }
+#hidpr-on { grid-column: 1 / -1; }
+.steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(24px, 1fr)); gap: 4px; list-style: none; margin: 0; padding: 0; }
+.steps button { width: 100%; border: 1px solid var(--line); background: var(--panel); border-radius: 5px; height: 26px; font-variant-numeric: tabular-nums; font-size: 12px; padding: 0; }
+.steps li { min-width: 0; }
+.steps button[aria-current="step"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.note { font-size: 12.5px; color: var(--muted); border-left: 3px solid var(--mark); padding-left: 9px; }
+.en { color: var(--muted); font-size: 12.5px; font-style: italic; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--muted); }
+.chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; display: inline-flex; gap: 6px; align-items: center; font-variant-numeric: tabular-nums; }
+.opts { display: grid; gap: 6px; }
+.opts button { text-align: left; }
+.opts button.ok { border-color: var(--good); color: var(--good); font-weight: 600; }
+.opts button.no { border-color: var(--bad); color: var(--bad); }
+.verdict { font-weight: 600; }
+.verdict.ok { color: var(--good); } .verdict.no { color: var(--bad); }
+.credit { font-size: 11.5px; color: var(--muted); }
+.credit a { color: inherit; }
+ul.plain { margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--muted); }
+.more > p { margin-top: 8px; }
+.more > summary { cursor: pointer; color: var(--muted); font-size: 13px; border-radius: 4px; }
+.more > summary:hover { color: var(--ink); }
+
+@media (max-width: 1080px) {
+  .app { grid-template-columns: 240px minmax(0, 1fr) 300px; }
+  .finder { padding: 12px; }
+  .step-nav { gap: 4px; }
+  .specs button b { font-size: 12px; }
+  .hint .keys { display: none; }
+}
+@media (pointer: coarse) {
+  .btn { min-height: 36px; }
+  .seg button { padding: 6px 10px; font-size: 13px; }
+  .item .pick { padding: 8px 6px; }
+  .item .vis { width: 40px; height: 36px; }
+  .fold { width: 32px; height: 32px; }
+  .steps { grid-template-columns: repeat(auto-fill, minmax(34px, 1fr)); gap: 6px; }
+  .steps button { height: 34px; font-size: 13px; }
+  #q-res button { padding: 10px 8px; }
+}
+@media (max-width: 600px) {
+  .lbl { font-size: 11px; padding: 0 4px; }
+}
+@media (max-width: 860px) {
+  html, body { height: auto; }
+  .app { height: auto; display: flex; flex-direction: column; }
+  .catalog { display: contents; }
+  .finder { position: sticky; top: 0; padding: 8px 10px; gap: 8px; grid-template-columns: auto minmax(0, 1fr); }
+  .finder h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #spec-card { display: none; }
+  #region-pick { display: block; max-width: 100px; font-size: 16px; color: var(--accent); font-weight: 600; padding: 0 6px; }
+  #q { font-size: 16px; line-height: 1.4; }
+  .search { position: static; }
+  .search > svg { display: none; }
+  #q { padding-left: 10px; }
+  #q-res { top: calc(100% - 1px); left: 8px; right: 8px; max-height: min(420px, 52vh); max-height: min(420px, 52dvh); }
+  .stage-wrap { order: 1; }
+  .specimen { flex: none; height: 62vh; min-height: 340px; }
+  .specs button b { font-size: 14px; }
+  .info { order: 2; padding: 0 12px 12px; gap: 10px; border: 0; border-top: 1px solid var(--line); overflow: visible; }
+  .step-nav { position: static; padding: 8px 0; gap: 6px; }
+  .step-nav .btn { min-height: 40px; padding: 5px 9px; }
+  #sel-clear { padding: 8px; margin: -8px; }
+  #sel-related { min-height: 40px; font-size: 14px; }
+  .side { flex: none; order: 3; border: 0; border-top: 1px solid var(--line); overflow: visible; }
+  .hint { max-width: calc(100% - 76px); }
+}
+@media (max-width: 599px) {
+  .specimen:has(#ct:not([hidden])) { height: max(480px, 74vh); }
+}
+@media (min-width: 861px) and (max-height: 620px) {
+  .finder { padding: 10px 12px; gap: 8px; }
+  .finder h1 { font-size: 18px; }
+  #specs button span, #spec-card h2 { display: none; }
+}
+@media (min-width: 861px) and (max-height: 390px) {
+  .finder { grid-template-columns: auto minmax(0, 1fr); }
+  #region-pick { display: block; max-width: 80px; }
+  .finder h1, #spec-card, .search > svg { display: none; }
+  .search { position: static; }
+  #q { padding-left: 8px; }
+}
+@media (max-width: 860px) {
+  .tools { gap: 8px 6px; padding: 8px; font-size: 14px; }
+  .tools .btn { min-height: 40px; padding: 0 8px; }
+  .tools select { min-height: 40px; width: 100%; min-width: 0; }
+  .tools input[type=range] { width: 100%; min-width: 0; height: 40px; margin: 0; }
+  .tl-view { flex: 1 1 0; min-width: 0; flex-wrap: nowrap; gap: 3px; }
+  .tl-view .lab { display: none; }
+  .tl-view .btn { flex: 1 1 0; min-width: 36px; max-width: 56px; padding: 0; }
+  .tl-clip { display: contents; }
+  #clip-on { flex: none; }
+  .tl-more { display: inline-flex; flex: none; align-items: center; gap: 6px; }
+  .tl-more::after { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); transition: transform .15s; }
+  .tl-more[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
+  .tl-more[aria-expanded="true"]::after { transform: translateY(1px) rotate(-135deg); }
+  .tl-sub, .tl-rest { flex: 1 1 100%; display: grid; grid-template-columns: 2.4em minmax(0, 520px) minmax(46px, auto); justify-content: start; gap: 8px; align-items: center; }
+  .tl-rest > .row { display: contents; }
+  .tl-sub select, .tl-rest select, .tl-rest input[type=range] { grid-column: 2 / -1; }
+  .tl-rest > .tl-meas { display: flex; grid-column: 1 / -1; }
+  .tools.open .tl-sub { border-top: 1px solid var(--line); padding-top: 8px; }
+  .tools:not(.open) .tl-sub, .tools:not(.open) .tl-rest, .tools:not(.open) .tl-ax { display: none; }
+  .tools:not(.open) #clip-on[aria-pressed="true"] ~ .tl-sub { display: grid; }
+  .tools:not(.open) .tl-rest:has(#measure[aria-pressed="true"]) { display: grid; }
+  .tools:not(.open) .tl-rest:has(#measure[aria-pressed="true"]) > .row:not(.tl-meas) { display: none; }
+}
+@media (min-width: 360px) and (max-width: 365px) { .tl-view { gap: 2px; } }
+@media (max-width: 359px) { .tl-view { flex-basis: 100%; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<noscript><style>@media (max-width: 860px) { .tools .tl-sub, .tools .tl-rest { display: grid !important; } .tools .tl-ax { display: block !important; } .tools .tl-more { display: none !important; } }</style></noscript>
+</head>
+<body>
+<div class="app">
+  <aside class="catalog" aria-label="结构目录">
+    <div class="finder">
+      <h1>人体逐层解剖</h1>
+      <select id="region-pick" aria-label="切换部位"></select>
+      <div class="search" role="search">
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12.5 12.5 5 5"/></svg>
+        <input id="q" type="search" placeholder="搜索结构或步骤" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-label="搜索结构或步骤" aria-controls="q-res" aria-expanded="false" aria-keyshortcuts="/" enterkeyhint="search">
+        <div id="q-res" role="listbox" aria-label="搜索结果" hidden></div>
+      </div>
+      <div id="spec-card">
+        <h2>部位</h2>
+        <div class="specs" id="specs" role="group" aria-label="选择部位"></div>
+        <p class="note" id="spec-msg" hidden></p>
+      </div>
+    </div>
+    <div class="side">
+      <details class="more">
+        <summary>使用说明与模型来源</summary>
+        <p class="lede">一具可以逐层打开的全身标本。<span id="intro-n"></span>按局部解剖课的顺序，从体表、肌、血管和神经一直看到内脏。可以按中文名、英文名或结构编号搜索，也可以输入步骤标题。</p>
+        <p class="lede" id="spec-sub"></p>
+      </details>
+      <div class="card" id="look-card">
+        <h2>外观和标注</h2>
+        <div class="specs two" role="group" aria-label="外观">
+          <button type="button" data-look="real" aria-pressed="true"><b>逼真纹理</b><span>组织的典型质感</span></button>
+          <button type="button" data-look="teach" aria-pressed="false"><b>教学配色</b><span>按结构分色</span></button>
+        </div>
+        <div class="row">
+          <button class="btn" type="button" id="ao-on" aria-pressed="true">环境光遮蔽</button>
+          <button class="btn" type="button" id="shadow-on" aria-pressed="true">投影</button>
+          <button class="btn" type="button" id="bg-dark" aria-pressed="false">深色背景</button>
+          <button class="btn" type="button" id="smooth-on" aria-pressed="false">流畅模式</button>
+          <button class="btn" type="button" id="hidpr-on" aria-pressed="false" title="静止画面按屏幕原生分辨率绘制，显卡较好时更清晰">高清</button>
+        </div>
+        <details class="more" id="perf-more">
+          <summary>画面卡顿或不够清晰时</summary>
+          <p class="lede">投影和环境光遮蔽在镜头停下后才计算，转动时暂时不显示。停下后画面还会连续叠加十几帧，边缘更平滑，投影更柔和；靠近看时，较粗的网格会自动细分得更圆滑（只是让已有的面变平滑，不增加解剖细节）。</p>
+          <p class="lede">静止画面默认最多按 1.5 倍像素绘制，停下后发卡时会自动降低一些；显卡好可以打开“高清”。仍然卡顿就打开“流畅模式”：降低画面分辨率，关掉投影、环境光遮蔽、多帧叠加、网格细分和高精度网格。</p>
+          <p class="note" id="gpu-name"></p>
+        </details>
+        <details class="more">
+          <summary>纹理和标注的含义</summary>
+          <p class="lede">“逼真纹理”按每种组织的典型外观由程序生成：心外膜的脂肪沿冠状血管分布，心内膜有肉柱，肺表面是小叶的轮廓和炭末沉着。它们是示意纹理，不是这具标本的实测数据。</p>
+          <p class="lede"><span class="key solid"></span>实线标注和普通结构来自标本数据；<span class="key dash"></span>虚线标注，以及目录里带“示意”的结构，位置是按周围的真实结构推算的。</p>
+        </details>
+      </div>
+      <div class="row">
+        <button class="btn" id="all-solid" type="button">全部显示</button>
+        <button class="btn" id="all-ghost" type="button">全部透明</button>
+      </div>
+      <p class="lede">已加载 <span id="count"></span> 个结构，由外向内排列</p>
+      <div id="tree"></div>
+      <div class="card">
+        <h2>模型的局限</h2>
+        <ul class="plain" id="missing"></ul>
+      </div>
+      <p class="credit">模型：<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a>（The Database Center for Life Science，CC BY 4.0），经 <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a>（The libre 3D atlas of anatomy，CC BY-SA 4.0）整理。本页对数据做了细分、减面和重新着色，表面纹理由本页程序生成。模型改编按 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享，第三方素材另见<a href="NOTICE.md" download>署名和许可</a>。<a href="https://github.com/xuxiangs/anatomy-viewer">查看源码</a>。供学习参考，不能替代教材和实体标本。</p>
+    </div>
+  </aside>
+
+  <main class="stage-wrap">
+    <div class="specimen">
+      <div id="ct" hidden>
+        <div class="ct-head"><select id="ct-mode" aria-label="影像类型"><option value="ct">示意 CT（软组织窗）</option><option value="ctb">示意 CT（骨窗）</option><option value="t1">示意 MRI（T1）</option><option value="t2">示意 MRI（T2）</option></select>
+          <button type="button" id="ct-close" aria-label="关闭影像对照">×</button></div>
+        <canvas id="ct-cv" width="340" height="340"></canvas>
+        <p id="ct-name">点选影像，在标本上定位。</p>
+        <p class="ct-note" id="ct-orient"></p>
+        <p class="ct-note">这是按每个结构的组织类型给出典型灰度、计算出来的示意断层，没有部分容积效应、伪影和造影剂分布，只用来理解断面上的位置关系。</p>
+      </div>
+      <div id="stage">
+        <div class="softwarn" id="soft-warn" role="status" hidden>
+          <b>浏览器没有用显卡渲染</b>，所以会卡。<span id="soft-auto">已自动打开流畅模式。</span><br>
+          Chrome 或 Edge：设置 → 系统 → 打开“使用图形加速功能”，然后重启浏览器。
+          <button type="button" id="soft-close" aria-label="关闭提示">×</button>
+        </div>
+        <div class="hint" id="hint"><span class="for-mouse">拖动旋转，滚轮或右上角 +/− 缩放，右键平移；点选看说明，双击放大到该结构。</span><span class="for-touch">单指拖动旋转，双指缩放和平移；点选看说明，双击放大到该结构。</span><br>前面观时，画面右侧是身体的左侧。<span class="for-mouse keys"><br>键盘：← → 换步骤，/ 搜索，F 放大到所选结构，Esc 取消选中或退出追溯。</span></div>
+        <div class="tip" id="tip"></div>
+        <div class="mlabel" id="mlabel"></div>
+        <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+        <div class="labels" id="labels"></div>
+        <div class="zoom" role="group" aria-label="缩放">
+          <button type="button" id="zin" title="放大（键盘 +）" aria-label="放大">+</button>
+          <button type="button" id="zout" title="缩小（键盘 −）" aria-label="缩小">−</button>
+        </div>
+        <div class="zread" id="zread" aria-live="off"></div>
+        <div class="zread hiload" id="hiload" hidden>正在加载更精细的模型…</div>
+        <button type="button" class="xload" id="xload" hidden></button>
+        <div class="boot" id="boot" role="status">正在加载…</div>
+        <div class="fail" id="fail">三维标本没有加载出来。请检查网络后刷新页面，或换用支持 WebGL 的浏览器。</div>
+        <div class="lost" id="lost" role="alert" hidden>
+          <p>浏览器和显卡的连接中断了，画面无法继续绘制。<br>显卡驱动重置、切换显卡或显存不足时会出现这种情况。</p>
+          <button class="btn primary" type="button" id="lost-reload">重新加载，回到当前步骤</button>
+        </div>
+      </div>
+    </div>
+    <div class="tools" id="tools">
+      <div class="row tl-view" role="group" aria-label="视角">
+        <span class="lab">视角</span>
+        <button class="btn" type="button" data-view="0,0,1">前</button>
+        <button class="btn" type="button" data-view="0,0,-1">后</button>
+        <button class="btn" type="button" data-view="1,0,0">左</button>
+        <button class="btn" type="button" data-view="-1,0,0">右</button>
+        <button class="btn" type="button" data-view="0,1,0.02">上</button>
+        <button class="btn" type="button" data-view="0,-1,0.02">下</button>
+      </div>
+      <div class="row tl-clip">
+        <button class="btn" type="button" id="clip-on" aria-pressed="false">切面</button>
+        <button class="btn tl-more" type="button" id="tools-more" aria-expanded="false" aria-controls="tools-clip tools-rest">更多</button>
+        <div class="tl-sub" id="tools-clip">
+          <label class="lab tl-ax" for="clip-axis">方向</label>
+          <select id="clip-axis" class="tl-ax">
+            <option value="short">心短轴面</option>
+            <option value="y">横断面</option>
+            <option value="z">冠状面</option>
+            <option value="x">矢状面</option>
+          </select>
+          <label class="lab" for="clip-pos">位置</label>
+          <input type="range" id="clip-pos" min="-1" max="1" step="0.01" value="0">
+          <button class="btn" type="button" id="clip-flip" aria-pressed="false">翻转</button>
+        </div>
+      </div>
+      <div class="tl-rest" id="tools-rest">
+        <div class="row">
+          <label class="lab" for="explode">分解</label>
+          <input type="range" id="explode" min="0" max="1" step="0.01" value="0">
+        </div>
+        <div class="row">
+          <label class="lab" for="lbl-mode">标注</label>
+          <select id="lbl-mode">
+            <option value="auto">按远近自动标注</option>
+            <option value="step">只标本步重点</option>
+            <option value="off">关闭</option>
+          </select>
+        </div>
+        <div class="row tl-meas">
+          <button class="btn" type="button" id="measure" aria-pressed="false">测距</button>
+          <button class="btn" type="button" id="ct-on" aria-pressed="false">影像对照</button>
+          <span class="lab" id="measure-out" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="info" id="info" aria-label="说明">
+    <div class="step-nav">
+      <h2>解剖步骤 <span id="step-count"></span></h2>
+      <button class="btn" type="button" id="step-reset" title="恢复本步的结构、视角和切面">还原本步</button>
+      <button class="btn" type="button" id="prev">上一步</button>
+      <button class="btn primary" type="button" id="next">下一步</button>
+    </div>
+    <div class="card" id="step-card">
+      <h3 id="step-title" aria-live="polite"></h3>
+      <ol class="steps" id="step-dots" aria-label="本部位的解剖步骤"></ol>
+      <p id="step-text"></p>
+      <p class="note" id="step-note"></p>
+      <div id="mo-row" hidden>
+        <div class="row"><button class="btn" type="button" id="mo-play">暂停</button><input type="range" id="mo-pos" min="0" max="1" step="0.005" value="0" aria-label="动作幅度"></div>
+        <p class="lede" id="mo-txt"></p>
+        <p class="note">肌和皮肤随关节转动做了简化的形变（按到关节的距离平滑过渡），只表示动作方向和参与的肌，不是真实的软组织力学。</p>
+      </div>
+    </div>
+    <div class="card" id="sel-card">
+      <div class="sel-head"><h2>所选结构</h2><button type="button" id="sel-clear" hidden>取消选中</button></div>
+      <h3 id="sel-name" aria-live="polite">还没有选中结构</h3>
+      <p class="en" id="sel-en" lang="en"></p>
+      <div class="row" id="sel-actions" hidden>
+        <button class="btn" type="button" id="act-iso">只看它</button>
+        <button class="btn" type="button" id="act-ghost">设为透明</button>
+        <button class="btn" type="button" id="act-hide">移除</button>
+        <button class="btn" type="button" id="act-face">转到正对</button>
+        <button class="btn" type="button" id="act-zoom">放大到它</button>
+        <button class="btn" type="button" id="act-trace" hidden>追溯来源</button>
+        <select id="sel-related" hidden aria-label="查看重点标注此结构的步骤"></select>
+      </div>
+      <div id="trace-out" hidden></div>
+      <div class="chips" id="sel-chips"></div>
+      <p id="sel-desc">点选标本上的结构或名称，也可以在目录里选择。</p>
+    </div>
+    <div class="card" id="quiz-card">
+      <h2>自测 <span id="quiz-score"></span></h2>
+      <p id="quiz-q">两种练习：“四选一”，说出高亮结构的名称；“找结构”，按给出的名称在标本上把它点出来。</p>
+      <div class="opts" id="quiz-opts"></div>
+      <p id="quiz-fb" hidden></p>
+      <div class="row">
+        <button class="btn primary" type="button" id="quiz-go">四选一</button>
+        <button class="btn primary" type="button" id="find-go">找结构</button>
+        <button class="btn" type="button" id="quiz-end" hidden>结束自测</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>

@@ -1,0 +1,2 @@
+# 可选：自动化检查（python tools/smoke_test.py）
+playwright>=1.40

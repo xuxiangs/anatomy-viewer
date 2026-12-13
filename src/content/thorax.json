@@ -1,0 +1,6407 @@
+{
+ "META": {
+  "asc": {
+   "zh": "升主动脉",
+   "en": "Ascending aorta",
+   "d": "起自左心室的主动脉口，向右前上方走行，在右侧第 2 胸肋关节后方移行为主动脉弓。根部膨大，有三个主动脉窦，左、右冠状动脉由左、右窦发出。"
+  },
+  "arch": {
+   "zh": "主动脉弓",
+   "en": "Aortic arch",
+   "d": "升主动脉的延续，弓形弯向左后方，到第 4 胸椎下缘左侧移行为胸主动脉。凸侧自右向左发出头臂干、左颈总动脉和左锁骨下动脉。"
+  },
+  "desc": {
+   "zh": "胸主动脉",
+   "en": "Thoracic aorta",
+   "d": "主动脉弓的延续，沿脊柱左前方下行，穿膈的主动脉裂孔后改称腹主动脉。位于心的后方。"
+  },
+  "bct": {
+   "zh": "头臂干",
+   "en": "Brachiocephalic trunk",
+   "d": "主动脉弓的第一个分支，向右上方走行，在右胸锁关节后方分为右颈总动脉和右锁骨下动脉。"
+  },
+  "lcca": {
+   "zh": "左颈总动脉",
+   "en": "Left common carotid artery",
+   "d": "主动脉弓的第二个分支，直接起自弓的凸侧。本标本只保留起始段。"
+  },
+  "lsa": {
+   "zh": "左锁骨下动脉",
+   "en": "Left subclavian artery",
+   "d": "主动脉弓的第三个分支，供应左上肢，并发出椎动脉等分支。本标本只保留起始段。"
+  },
+  "pt": {
+   "zh": "肺动脉干",
+   "en": "Pulmonary trunk",
+   "d": "起自右心室的肺动脉口，在升主动脉前方向左后上方斜行，到主动脉弓下方分为左、右肺动脉。输送的是静脉血，所以按惯例涂成蓝色。"
+  },
+  "lpa": {
+   "zh": "左肺动脉",
+   "en": "Left pulmonary artery",
+   "d": "肺动脉干的左侧分支，较短，横过胸主动脉前方到左肺门。它与主动脉弓下缘之间有动脉韧带相连，那是胎儿期动脉导管的遗迹。"
+  },
+  "rpa": {
+   "zh": "右肺动脉",
+   "en": "Right pulmonary artery",
+   "d": "肺动脉干的右侧分支，较长，经升主动脉和上腔静脉的后方到右肺门。"
+  },
+  "lspv": {
+   "zh": "左上肺静脉",
+   "en": "Left superior pulmonary vein",
+   "d": "把左肺上叶的氧合血送回左心房。肺静脉每侧两条，共四条，开口于左心房后壁，没有瓣膜。"
+  },
+  "lipv": {
+   "zh": "左下肺静脉",
+   "en": "Left inferior pulmonary vein",
+   "d": "把左肺下叶的氧合血送回左心房，开口于左心房后壁。"
+  },
+  "rspv": {
+   "zh": "右上肺静脉",
+   "en": "Right superior pulmonary vein",
+   "d": "把右肺上叶和中叶的氧合血送回左心房，经上腔静脉和右心房的后方到达左心房。"
+  },
+  "ripv": {
+   "zh": "右下肺静脉",
+   "en": "Right inferior pulmonary vein",
+   "d": "把右肺下叶的氧合血送回左心房，开口于左心房后壁。"
+  },
+  "svc": {
+   "zh": "上腔静脉",
+   "en": "Superior vena cava",
+   "d": "由左、右头臂静脉汇合而成，沿升主动脉右侧下行，注入右心房上部。收集头颈、上肢和胸壁的静脉血。窦房结就在它与右心房交界处的心外膜下。"
+  },
+  "ivc": {
+   "zh": "下腔静脉",
+   "en": "Inferior vena cava (thoracic part)",
+   "d": "穿过膈的腔静脉孔后，只走很短一段就注入右心房下部。收集下肢、盆部和腹部的静脉血。"
+  },
+  "lca": {
+   "zh": "左冠状动脉主干",
+   "en": "Left coronary artery",
+   "d": "起自主动脉左窦，在肺动脉干和左心耳之间向左前方走行，很短，随即分为前室间支和旋支。"
+  },
+  "lad": {
+   "zh": "前室间支",
+   "en": "Anterior interventricular artery",
+   "d": "临床上叫左前降支。沿前室间沟下行到心尖切迹，供应左心室前壁、右心室前壁的一小部分和室间隔的前三分之二。"
+  },
+  "septal": {
+   "zh": "室间隔支",
+   "en": "Septal branches of anterior interventricular artery",
+   "d": "由前室间支垂直发出，穿入室间隔，供应室间隔的前三分之二，包括房室束的分支。"
+  },
+  "lcx": {
+   "zh": "旋支",
+   "en": "Circumflex artery of heart",
+   "d": "沿左侧冠状沟绕过心左缘到膈面，供应左心房、左心室的侧壁和后壁。"
+  },
+  "rca": {
+   "zh": "右冠状动脉",
+   "en": "Right coronary artery",
+   "d": "起自主动脉右窦，经右心耳和肺动脉干之间进入冠状沟，绕心右缘到膈面。供应右心房、右心室，多数人的窦房结支和房室结支也由它发出。"
+  },
+  "rpl": {
+   "zh": "左室后支（右旋支）",
+   "en": "Right posterolateral branch (posterior left ventricular branch)",
+   "d": "右冠状动脉越过房室交点以后的延续，沿冠状沟左行，分布到左心室膈面的后部。右优势型的人这一支发达。有的教材称右旋支。"
+  },
+  "cs": {
+   "zh": "冠状窦",
+   "en": "Coronary sinus",
+   "d": "位于心膈面的冠状沟内，在左心房和左心室之间。它收集心大静脉、心中静脉和心小静脉的血液，开口于右心房，开口处在下腔静脉口和右房室口之间。"
+  },
+  "gcv": {
+   "zh": "心大静脉",
+   "en": "Great cardiac vein",
+   "d": "起自心尖，伴前室间支在前室间沟内上行，再沿冠状沟向左后绕行，注入冠状窦的左端。"
+  },
+  "mcv": {
+   "zh": "心中静脉",
+   "en": "Middle cardiac vein",
+   "d": "起自心尖，伴后室间支在后室间沟内上行，注入冠状窦的右端。"
+  },
+  "pvlv": {
+   "zh": "左心室后静脉",
+   "en": "Inferior vein of left ventricle",
+   "d": "在左心室的膈面上行，注入冠状窦。"
+  },
+  "ra": {
+   "zh": "右心房",
+   "en": "Right atrium",
+   "d": "构成心的右缘。接受上腔静脉、下腔静脉和冠状窦回流的静脉血，经右房室口进入右心室。壁薄，前上部向左突出的部分叫右心耳。"
+  },
+  "rv": {
+   "zh": "右心室",
+   "en": "Right ventricle",
+   "d": "位置最靠前，构成心胸肋面的大部分。血液经三尖瓣流入，经肺动脉瓣射入肺动脉干。壁厚约为左心室的三分之一。"
+  },
+  "la": {
+   "zh": "左心房",
+   "en": "Left atrium",
+   "d": "位置最靠后，构成心底的大部分，后方紧邻食管。四条肺静脉开口于它的后壁，血液经左房室口进入左心室。"
+  },
+  "lv": {
+   "zh": "左心室",
+   "en": "Left ventricle",
+   "d": "构成心尖和心的左缘。它承担体循环的压力，壁最厚，约为右心室的三倍。血液经二尖瓣流入，经主动脉瓣射入升主动脉。"
+  },
+  "tv_inf": {
+   "zh": "三尖瓣后瓣",
+   "en": "Inferior leaflet of right atrioventricular valve",
+   "d": "三尖瓣的瓣叶之一，附着在右房室口纤维环的后下部，新版解剖学名词称为下瓣。游离缘借腱索连到乳头肌。它的腱索已经单独分出，可以分别显示和选中。"
+  },
+  "tv_sep": {
+   "zh": "三尖瓣隔侧瓣",
+   "en": "Septal leaflet of right atrioventricular valve",
+   "d": "三尖瓣的瓣叶之一，附着在右房室口纤维环靠室间隔的一侧。它的腱索已经单独分出，可以分别显示和选中。"
+  },
+  "mv_post": {
+   "zh": "二尖瓣后瓣",
+   "en": "Posterior leaflet of left atrioventricular valve",
+   "d": "二尖瓣的两个瓣叶之一，附着在左房室口纤维环的后外侧。它占的瓣环周长比前瓣长，但瓣叶本身较窄。它的腱索已经单独分出，可以分别显示和选中。"
+  },
+  "av_l": {
+   "zh": "主动脉瓣左半月瓣",
+   "en": "Left coronary leaflet of aortic valve",
+   "d": "又叫左冠瓣。它上方的主动脉左窦发出左冠状动脉。心室舒张时三个半月瓣被回流的血液充满而关闭，同时把血液压入冠状动脉。"
+  },
+  "av_r": {
+   "zh": "主动脉瓣右半月瓣",
+   "en": "Right coronary leaflet of aortic valve",
+   "d": "又叫右冠瓣。它上方的主动脉右窦发出右冠状动脉。"
+  },
+  "av_n": {
+   "zh": "主动脉瓣后半月瓣",
+   "en": "Non-coronary leaflet of aortic valve",
+   "d": "又叫无冠瓣。它上方的主动脉窦没有冠状动脉发出。"
+  },
+  "pv_ant": {
+   "zh": "肺动脉瓣前半月瓣",
+   "en": "Anterior semilunar leaflet of pulmonary valve",
+   "d": "肺动脉瓣由前、左、右三个半月瓣组成。心室舒张时关闭，阻止血液由肺动脉干流回右心室。"
+  },
+  "pv_l": {
+   "zh": "肺动脉瓣左半月瓣",
+   "en": "Left semilunar leaflet of pulmonary valve",
+   "d": "肺动脉瓣的三个半月瓣之一。"
+  },
+  "pv_r": {
+   "zh": "肺动脉瓣右半月瓣",
+   "en": "Right semilunar leaflet of pulmonary valve",
+   "d": "肺动脉瓣的三个半月瓣之一。"
+  },
+  "pm_rv_ant": {
+   "zh": "右心室前乳头肌",
+   "en": "Anterior papillary muscle of right ventricle",
+   "d": "右心室三组乳头肌中最大的一个，起自前壁，腱索连到三尖瓣的前瓣和后瓣。隔缘肉柱（节制索）从室间隔连到它的根部。"
+  },
+  "pm_rv_inf": {
+   "zh": "右心室后乳头肌",
+   "en": "Inferior papillary muscle of right ventricle",
+   "d": "起自右心室的下壁，腱索连到三尖瓣的后瓣和隔侧瓣。"
+  },
+  "pm_rv_sep": {
+   "zh": "右心室隔侧乳头肌",
+   "en": "Septal papillary muscle of right ventricle",
+   "d": "起自室间隔，较小，腱索连到三尖瓣的前瓣和隔侧瓣。"
+  },
+  "pm_lv_inf": {
+   "zh": "左心室后乳头肌",
+   "en": "Inferior papillary muscle of left ventricle",
+   "d": "起自左心室的后下壁，腱索连到二尖瓣两个瓣叶的后内侧半。它通常只由一支冠状动脉供血，下壁心肌梗死时容易缺血甚至断裂。"
+  },
+  "scv": {
+   "zh": "心小静脉",
+   "en": "Small cardiac vein",
+   "d": "伴右冠状动脉在右侧冠状沟内走行，绕到膈面注入冠状窦的右端。"
+  },
+  "pm_lv_pm": {
+   "zh": "左心室后乳头肌",
+   "en": "Posteromedial papillary muscle of left ventricle",
+   "d": "起自左心室的后下壁，腱索连到二尖瓣两个瓣叶的后内侧半。它通常只由一支冠状动脉供血，下壁心肌梗死时容易缺血甚至断裂。"
+  },
+  "ivs": {
+   "zh": "室间隔",
+   "en": "Interventricular septum",
+   "d": "分隔左、右心室。大部分是厚的肌部，上方靠近主动脉口处有一小块薄的膜部，那里是室间隔缺损的好发部位。室间隔凸向右心室一侧，房室束沿膜部下缘分为左、右束支。"
+  },
+  "mv": {
+   "zh": "二尖瓣",
+   "en": "Mitral valve",
+   "d": "位于左房室口，由前瓣和后瓣组成，借腱索连到左心室的前、后两组乳头肌。心室收缩时关闭，阻止血液流回左心房。这份标本的二尖瓣是一个整体，没有分出单个瓣叶。"
+  },
+  "tv": {
+   "zh": "三尖瓣",
+   "en": "Tricuspid valve",
+   "d": "位于右房室口，由前瓣、后瓣和隔侧瓣组成，借腱索连到右心室的乳头肌。心室收缩时关闭，阻止血液流回右心房。这份标本的三尖瓣是一个整体，没有分出单个瓣叶。"
+  },
+  "av": {
+   "zh": "主动脉瓣",
+   "en": "Aortic valve",
+   "d": "位于主动脉口，由左、右、后三个半月瓣组成。左、右半月瓣上方的主动脉窦分别发出左、右冠状动脉。这份标本的主动脉瓣是一个整体。"
+  },
+  "pv": {
+   "zh": "肺动脉瓣",
+   "en": "Pulmonary valve",
+   "d": "位于肺动脉口，由前、左、右三个半月瓣组成。心室舒张时关闭，阻止血液由肺动脉干流回右心室。这份标本的肺动脉瓣是一个整体。"
+  },
+  "pm_lv_al": {
+   "zh": "左心室前乳头肌",
+   "en": "Anterolateral papillary muscle of left ventricle",
+   "d": "起自左心室的前外侧壁，腱索连到二尖瓣两个瓣叶的前外侧半。它通常由前室间支和旋支双重供血，比后乳头肌耐受缺血。"
+  },
+  "diag": {
+   "zh": "对角支",
+   "en": "Diagonal branch of anterior interventricular artery",
+   "d": "由前室间支向左下方斜行发出，分布到左心室的前外侧壁。常有一到三支。"
+  },
+  "lmb": {
+   "zh": "左主支气管",
+   "en": "Left main bronchus",
+   "d": "左主支气管细而长，长约 4 到 5 厘米，走向较平，与气管中线的夹角约 45 度。它从主动脉弓下方穿过，经食管和胸主动脉的前方到左肺门。"
+  },
+  "rmb": {
+   "zh": "右主支气管",
+   "en": "Right main bronchus",
+   "d": "右主支气管短而粗，长约 2 到 3 厘米，走向较陡，与气管中线的夹角约 25 度，所以误吸的异物多落入右侧。它在肺门以上就发出右肺上叶支气管。"
+  },
+  "pda": {
+   "zh": "后室间支",
+   "en": "Posterior interventricular branch",
+   "d": "临床上叫后降支。沿后室间沟走向心尖，供应两个心室的膈面和室间隔的后三分之一。它由哪一侧冠状动脉发出，决定冠状动脉的优势型。"
+  },
+  "plv": {
+   "zh": "左室后支",
+   "en": "Posterior left ventricular branch",
+   "d": "分布到左心室膈面的分支。"
+  },
+  "ovla": {
+   "zh": "左房斜静脉",
+   "en": "Oblique vein of left atrium",
+   "d": "沿左心房后壁斜行下降的小静脉，注入冠状窦的起始处。它是胚胎期左上腔静脉的遗迹，它的开口标志着心大静脉移行为冠状窦的位置。"
+  },
+  "lmv": {
+   "zh": "左缘静脉",
+   "en": "Left marginal vein",
+   "d": "沿心的左缘上行，注入心大静脉。"
+  },
+  "acv": {
+   "zh": "心前静脉",
+   "en": "Anterior cardiac veins",
+   "d": "右心室前壁的小静脉，越过冠状沟直接开口于右心房，不经过冠状窦。"
+  },
+  "lbcv": {
+   "zh": "左头臂静脉",
+   "en": "Left brachiocephalic vein",
+   "d": "由左颈内静脉和左锁骨下静脉汇合而成。它较长，斜向右下越过主动脉弓三大分支的前方，与右头臂静脉汇合成上腔静脉。本标本只保留下段。"
+  },
+  "rbcv": {
+   "zh": "右头臂静脉",
+   "en": "Right brachiocephalic vein",
+   "d": "由右颈内静脉和右锁骨下静脉汇合而成，较短，几乎垂直下行，与左头臂静脉汇合成上腔静脉。本标本只保留下段。"
+  },
+  "manub": {
+   "zh": "胸骨柄",
+   "en": "Manubrium of sternum",
+   "d": "胸骨的上部，两侧与锁骨和第 1 肋软骨相连。它与胸骨体的连接处向前微凸，叫胸骨角，两侧平对第 2 肋软骨，是计数肋的标志；主动脉弓的起止端和气管杈也在这个平面。"
+  },
+  "sternum": {
+   "zh": "胸骨体",
+   "en": "Body of sternum",
+   "d": "两侧与第 2 到第 7 肋软骨相连。心的大部分位于胸骨体和左侧第 3 到第 6 肋软骨的后方。"
+  },
+  "xiph": {
+   "zh": "剑突",
+   "en": "Xiphoid process",
+   "d": "胸骨的下端，扁而薄，下端游离。"
+  },
+  "cc_r": {
+   "zh": "右侧第 1–7 肋软骨",
+   "en": "Costal cartilages 1–7, right",
+   "d": "第 1 到第 7 肋软骨直接与胸骨相连。实体解剖时在两侧切断肋和肋软骨，把胸骨连同肋软骨整块取下，才能进入胸腔。"
+  },
+  "cc_l": {
+   "zh": "左侧第 1–7 肋软骨",
+   "en": "Costal cartilages 1–7, left",
+   "d": "第 1 到第 7 肋软骨直接与胸骨相连。心尖搏动点在左侧第 5 肋间隙、锁骨中线内侧 1 到 2 厘米处。"
+  },
+  "lung_rs": {
+   "zh": "右肺上叶",
+   "en": "Superior lobe of right lung",
+   "d": "右肺被斜裂和水平裂分为上、中、下三叶。上叶的纵隔面与上腔静脉和右心房相邻。"
+  },
+  "lung_rm": {
+   "zh": "右肺中叶",
+   "en": "Middle lobe of right lung",
+   "d": "位于水平裂和斜裂之间，纵隔面有右心房压出的心压迹。"
+  },
+  "lung_ri": {
+   "zh": "右肺下叶",
+   "en": "Inferior lobe of right lung",
+   "d": "位于斜裂的后下方，底面坐在膈上。"
+  },
+  "lung_ls": {
+   "zh": "左肺上叶",
+   "en": "Superior lobe of left lung",
+   "d": "左肺只有斜裂，分为上、下两叶。上叶前缘下部向外凹陷，形成心切迹，心在这里没有肺遮盖，直接贴近胸前壁；切迹下方的舌状突起叫小舌。"
+  },
+  "lung_li": {
+   "zh": "左肺下叶",
+   "en": "Inferior lobe of left lung",
+   "d": "位于斜裂的后下方。左肺的纵隔面有左心室压出的心压迹，比右肺的深。"
+  },
+  "thymus": {
+   "zh": "胸腺",
+   "en": "Thymus",
+   "d": "位于胸骨柄的后方，贴在大血管和心底的前面。儿童期发达，成年后逐渐被脂肪组织替代。"
+  },
+  "trachea": {
+   "zh": "气管",
+   "en": "Trachea",
+   "d": "上端接喉，在胸骨角平面分为左、右主支气管，分杈处叫气管杈，位于主动脉弓的后下方、心底的后上方。气管壁的前三分之二由 C 形软骨环撑开，后壁是由平滑肌和结缔组织构成的膜部，紧贴食管。"
+  },
+  "eso": {
+   "zh": "食管",
+   "en": "Oesophagus",
+   "d": "在气管后方下行，紧贴左心房的后面，再穿过膈的食管裂孔。左心房扩大时会压迫食管，经食管超声心动图就是利用这一毗邻关系。"
+  },
+  "azygos": {
+   "zh": "奇静脉",
+   "en": "Azygos vein",
+   "d": "沿胸椎体的右前方上行，到第 4 胸椎高度向前弓形跨过右肺根的上方，注入上腔静脉。"
+  },
+  "vagus_r": {
+   "zh": "右迷走神经",
+   "en": "Right vagus nerve",
+   "d": "经右锁骨下动脉前方进入胸腔，在那里发出右喉返神经，钩绕右锁骨下动脉。主干沿气管右侧下行，经右肺根后方到食管的后面。"
+  },
+  "vagus_l": {
+   "zh": "左迷走神经",
+   "en": "Left vagus nerve",
+   "d": "在左颈总动脉和左锁骨下动脉之间下行，越过主动脉弓的左前方，在弓的下缘发出左喉返神经，钩绕主动脉弓返回颈部。这份数据只有肺根以上的一段。"
+  },
+  "diaph": {
+   "zh": "膈",
+   "en": "Diaphragm",
+   "d": "心隔着心包坐落在膈的中心腱上，所以心的下面又叫膈面。下腔静脉穿过中心腱上的腔静脉孔。数据的下部做了裁剪。"
+  },
+  "diag2": {
+   "zh": "对角支",
+   "en": "Diagonal branch of anterior interventricular artery",
+   "d": "由前室间支向左下方斜行发出，分布到左心室的前外侧壁。常有一到三支。"
+  },
+  "sR1": {
+   "zh": "右肺尖段（S1）",
+   "en": "Right apical bronchopulmonary segment (S1)",
+   "d": "位于右肺上叶的最上部，向上突入胸膜顶，高出锁骨内侧段 2 到 3 厘米。由右肺尖段支气管（B1）通气。"
+  },
+  "sR2": {
+   "zh": "右肺后段（S2）",
+   "en": "Right posterior bronchopulmonary segment (S2)",
+   "d": "位于右肺上叶的后外侧部。仰卧位误吸时，异物和分泌物最容易进入这个肺段和下叶上段。由右肺后段支气管（B2）通气。"
+  },
+  "sR3": {
+   "zh": "右肺前段（S3）",
+   "en": "Right anterior bronchopulmonary segment (S3)",
+   "d": "位于右肺上叶的前部，贴近胸前壁。由右肺前段支气管（B3）通气。"
+  },
+  "sR4": {
+   "zh": "右肺外侧段（S4）",
+   "en": "Right lateral bronchopulmonary segment (S4)",
+   "d": "位于右肺中叶的外侧部。由右肺外侧段支气管（B4）通气。"
+  },
+  "sR5": {
+   "zh": "右肺内侧段（S5）",
+   "en": "Right medial bronchopulmonary segment (S5)",
+   "d": "位于右肺中叶的内侧部，贴近心的右缘。由右肺内侧段支气管（B5）通气。"
+  },
+  "sR6": {
+   "zh": "右肺上段（S6）",
+   "en": "Right superior bronchopulmonary segment (S6)",
+   "d": "位于右肺下叶的上部，又叫背段，向后贴近脊柱旁。仰卧时它处在最低的位置，是吸入性肺炎和肺脓肿的好发部位。由右肺上段支气管（B6）通气。"
+  },
+  "sR7": {
+   "zh": "右肺内侧底段（S7）",
+   "en": "Right medial basal bronchopulmonary segment (S7)",
+   "d": "位于右肺下叶底部的内侧，贴近心和下腔静脉。它只占肺的纵隔面和膈面，从肋面看不到。由右肺内侧底段支气管（B7）通气。"
+  },
+  "sR8": {
+   "zh": "右肺前底段（S8）",
+   "en": "Right anterior basal bronchopulmonary segment (S8)",
+   "d": "位于右肺下叶底部的前部，下面坐在膈上。由右肺前底段支气管（B8）通气。"
+  },
+  "sR9": {
+   "zh": "右肺外侧底段（S9）",
+   "en": "Right lateral basal bronchopulmonary segment (S9)",
+   "d": "位于右肺下叶底部的外侧。由右肺外侧底段支气管（B9）通气。"
+  },
+  "sR10": {
+   "zh": "右肺后底段（S10）",
+   "en": "Right posterior basal bronchopulmonary segment (S10)",
+   "d": "位于右肺下叶底部的后部，贴近脊柱旁沟。由右肺后底段支气管（B10）通气。"
+  },
+  "sL1": {
+   "zh": "左肺尖段（S1）",
+   "en": "Left apical bronchopulmonary segment (S1)",
+   "d": "位于左肺上叶的最上部。它和后段共用一个段支气管干，多数教材把两者合称尖后段（S1+2）。由左肺尖段支气管（B1）通气。"
+  },
+  "sL2": {
+   "zh": "左肺后段（S2）",
+   "en": "Left posterior bronchopulmonary segment (S2)",
+   "d": "位于左肺上叶的后部，常和尖段合称尖后段（S1+2）。由左肺后段支气管（B2）通气。"
+  },
+  "sL3": {
+   "zh": "左肺前段（S3）",
+   "en": "Left anterior bronchopulmonary segment (S3)",
+   "d": "位于左肺上叶的前部。由左肺前段支气管（B3）通气。"
+  },
+  "sL4": {
+   "zh": "左肺上舌段（S4）",
+   "en": "Left superior lingular bronchopulmonary segment (S4)",
+   "d": "位于左肺上叶舌部的上半。舌部相当于右肺的中叶。由左肺上舌段支气管（B4）通气。"
+  },
+  "sL5": {
+   "zh": "左肺下舌段（S5）",
+   "en": "Left inferior lingular bronchopulmonary segment (S5)",
+   "d": "位于左肺上叶舌部的下半，靠近心尖。由左肺下舌段支气管（B5）通气。"
+  },
+  "sL6": {
+   "zh": "左肺上段（S6）",
+   "en": "Left superior bronchopulmonary segment (S6)",
+   "d": "位于左肺下叶的上部，又叫背段。由左肺上段支气管（B6）通气。"
+  },
+  "sL7": {
+   "zh": "左肺内侧底段（S7）",
+   "en": "Left medial basal bronchopulmonary segment (S7)",
+   "d": "位于左肺下叶底部的内侧。它和前底段常共用一个段支气管干，多数教材合称内前底段（S7+8）。由左肺内侧底段支气管（B7）通气。"
+  },
+  "sL8": {
+   "zh": "左肺前底段（S8）",
+   "en": "Left anterior basal bronchopulmonary segment (S8)",
+   "d": "位于左肺下叶底部的前部，常和内侧底段合称内前底段（S7+8）。由左肺前底段支气管（B8）通气。"
+  },
+  "sL9": {
+   "zh": "左肺外侧底段（S9）",
+   "en": "Left lateral basal bronchopulmonary segment (S9)",
+   "d": "位于左肺下叶底部的外侧。由左肺外侧底段支气管（B9）通气。"
+  },
+  "sL10": {
+   "zh": "左肺后底段（S10）",
+   "en": "Left posterior basal bronchopulmonary segment (S10)",
+   "d": "位于左肺下叶底部的后部。由左肺后底段支气管（B10）通气。"
+  },
+  "hil_r": {
+   "zh": "右肺门区",
+   "en": "Hilum of right lung",
+   "d": "右肺纵隔面中央的凹陷。支气管、肺动脉、肺静脉、支气管动静脉、神经和淋巴管由此出入肺，外包结缔组织构成肺根。右肺根内，右肺上叶支气管位于右肺动脉的上方，所以又叫动脉上支气管。这份数据把肺门区单独建成一块表面。"
+  },
+  "hil_l": {
+   "zh": "左肺门区",
+   "en": "Hilum of left lung",
+   "d": "左肺纵隔面中央的凹陷，肺根的结构由此出入。左肺根内，左肺动脉位于左主支气管的上方。这份数据把肺门区单独建成一块表面。"
+  },
+  "rb1": {
+   "zh": "右肺尖段支气管（B1）",
+   "en": "Right apical segmental bronchus (B1)",
+   "d": "由右肺上叶支气管发出，通向右肺上叶的尖段（S1）。"
+  },
+  "rb2": {
+   "zh": "右肺后段支气管（B2）",
+   "en": "Right posterior segmental bronchus (B2)",
+   "d": "由右肺上叶支气管发出，通向右肺上叶的后段（S2）。"
+  },
+  "rb3": {
+   "zh": "右肺前段支气管（B3）",
+   "en": "Right anterior segmental bronchus (B3)",
+   "d": "由右肺上叶支气管发出，通向右肺上叶的前段（S3）。"
+  },
+  "rb4": {
+   "zh": "右肺外侧段支气管（B4）",
+   "en": "Right lateral segmental bronchus (B4)",
+   "d": "由右肺中叶支气管发出，通向右肺中叶的外侧段（S4）。"
+  },
+  "rb5": {
+   "zh": "右肺内侧段支气管（B5）",
+   "en": "Right medial segmental bronchus (B5)",
+   "d": "由右肺中叶支气管发出，通向右肺中叶的内侧段（S5）。"
+  },
+  "rb6": {
+   "zh": "右肺上段支气管（B6）",
+   "en": "Right superior segmental bronchus (B6)",
+   "d": "由右肺下叶支气管发出，通向右肺下叶的上段（S6）。它从下叶支气管的后壁发出，走向正后方，仰卧位误吸的异物常落入这一支。"
+  },
+  "rb7": {
+   "zh": "右肺内侧底段支气管（B7）",
+   "en": "Right medial basal segmental bronchus (B7)",
+   "d": "由右肺下叶支气管的底干发出，通向右肺下叶的内侧底段（S7）。它是右肺下叶最先发出的底段支气管，走向内下方。"
+  },
+  "rb8": {
+   "zh": "右肺前底段支气管（B8）",
+   "en": "Right anterior basal segmental bronchus (B8)",
+   "d": "由右肺下叶支气管的底干发出，通向右肺下叶的前底段（S8）。"
+  },
+  "rb9": {
+   "zh": "右肺外侧底段支气管（B9）",
+   "en": "Right lateral basal segmental bronchus (B9)",
+   "d": "由右肺下叶支气管的底干发出，通向右肺下叶的外侧底段（S9）。"
+  },
+  "rb10": {
+   "zh": "右肺后底段支气管（B10）",
+   "en": "Right posterior basal segmental bronchus (B10)",
+   "d": "由右肺下叶支气管的底干发出，通向右肺下叶的后底段（S10）。"
+  },
+  "lb1": {
+   "zh": "左肺尖段支气管（B1）",
+   "en": "Left apical segmental bronchus (B1)",
+   "d": "由左肺上叶支气管的上支发出，通向左肺上叶的尖段（S1）。"
+  },
+  "lb2": {
+   "zh": "左肺后段支气管（B2）",
+   "en": "Left posterior segmental bronchus (B2)",
+   "d": "由左肺上叶支气管的上支发出，通向左肺上叶的后段（S2）。"
+  },
+  "lb3": {
+   "zh": "左肺前段支气管（B3）",
+   "en": "Left anterior segmental bronchus (B3)",
+   "d": "由左肺上叶支气管的上支发出，通向左肺上叶的前段（S3）。"
+  },
+  "lb4": {
+   "zh": "左肺上舌段支气管（B4）",
+   "en": "Left superior lingular segmental bronchus (B4)",
+   "d": "由左肺上叶支气管的舌支发出，通向左肺上叶的上舌段（S4）。"
+  },
+  "lb5": {
+   "zh": "左肺下舌段支气管（B5）",
+   "en": "Left inferior lingular segmental bronchus (B5)",
+   "d": "由左肺上叶支气管的舌支发出，通向左肺上叶的下舌段（S5）。"
+  },
+  "lb6": {
+   "zh": "左肺上段支气管（B6）",
+   "en": "Left superior segmental bronchus (B6)",
+   "d": "由左肺下叶支气管发出，通向左肺下叶的上段（S6）。"
+  },
+  "lb7": {
+   "zh": "左肺内侧底段支气管（B7）",
+   "en": "Left medial basal segmental bronchus (B7)",
+   "d": "由左肺下叶支气管的底干发出，通向左肺下叶的内侧底段（S7）。"
+  },
+  "lb8": {
+   "zh": "左肺前底段支气管（B8）",
+   "en": "Left anterior basal segmental bronchus (B8)",
+   "d": "由左肺下叶支气管的底干发出，通向左肺下叶的前底段（S8）。"
+  },
+  "lb9": {
+   "zh": "左肺外侧底段支气管（B9）",
+   "en": "Left lateral basal segmental bronchus (B9)",
+   "d": "由左肺下叶支气管的底干发出，通向左肺下叶的外侧底段（S9）。"
+  },
+  "lb10": {
+   "zh": "左肺后底段支气管（B10）",
+   "en": "Left posterior basal segmental bronchus (B10)",
+   "d": "由左肺下叶支气管的底干发出，通向左肺下叶的后底段（S10）。"
+  },
+  "lb12": {
+   "zh": "左肺尖后段支气管（B1+2）",
+   "en": "Apicoposterior segmental bronchus of left lung (B1+2)",
+   "d": "由左肺上叶支气管的上支发出，向上分为尖支和后支，通向左肺尖后段（S1+2）。"
+  },
+  "rulb": {
+   "zh": "右肺上叶支气管",
+   "en": "Right superior lobar bronchus",
+   "d": "由右主支气管在肺门以上发出，位于右肺动脉的上方，所以又叫动脉上支气管。它分为尖段、后段和前段支气管。"
+  },
+  "bint": {
+   "zh": "中间支气管",
+   "en": "Intermediate bronchus",
+   "d": "右主支气管发出上叶支气管以后的延续，长约 2 厘米，向下分为右肺中叶支气管和下叶支气管。"
+  },
+  "rmlb": {
+   "zh": "右肺中叶支气管",
+   "en": "Right middle lobar bronchus",
+   "d": "由中间支气管的前壁发出，向前外下方走行，分为外侧段和内侧段支气管。它细长，周围有淋巴结包绕，受压后容易引流不畅，导致中叶反复感染，称为中叶综合征。"
+  },
+  "rllb": {
+   "zh": "右肺下叶支气管",
+   "en": "Right inferior lobar bronchus",
+   "d": "中间支气管发出中叶支气管以后的延续。它先向后发出上段支气管（B6），再分为四个底段支气管。"
+  },
+  "lulb": {
+   "zh": "左肺上叶支气管",
+   "en": "Left superior lobar bronchus",
+   "d": "由左主支气管发出，很快分为上支和舌支：上支分出尖后段和前段支气管，舌支分出上舌段和下舌段支气管。"
+  },
+  "lllb": {
+   "zh": "左肺下叶支气管",
+   "en": "Left inferior lobar bronchus",
+   "d": "左主支气管发出上叶支气管以后的延续。它先发出上段支气管（B6），再分为各底段支气管。"
+  },
+  "lling": {
+   "zh": "左肺舌支支气管",
+   "en": "Lingular bronchus",
+   "d": "左肺上叶支气管的下支，向前下方走行，分为上舌段和下舌段支气管，分布到左肺舌部。"
+  },
+  "cart_lob_l": {
+   "zh": "左肺叶支气管的软骨",
+   "en": "Cartilage of left lobar bronchi",
+   "d": "叶支气管壁内的透明软骨。气管和主支气管的软骨是 C 形环，进入肺内以后变成不规则的软骨片，环绕整个管壁。"
+  },
+  "cart_lob_r": {
+   "zh": "右肺叶支气管的软骨",
+   "en": "Cartilage of right lobar bronchi",
+   "d": "叶支气管壁内的透明软骨。气管和主支气管的软骨是 C 形环，进入肺内以后变成不规则的软骨片，环绕整个管壁。"
+  },
+  "cart_seg_l": {
+   "zh": "左肺段支气管的软骨",
+   "en": "Cartilage of left segmental bronchi",
+   "d": "段支气管壁内的软骨片。支气管越向远端分支，软骨片越小越少，到细支气管（直径约 1 毫米）完全消失，管壁只剩平滑肌。"
+  },
+  "cart_seg_r": {
+   "zh": "右肺段支气管的软骨",
+   "en": "Cartilage of right segmental bronchi",
+   "d": "段支气管壁内的软骨片。支气管越向远端分支，软骨片越小越少，到细支气管（直径约 1 毫米）完全消失，管壁只剩平滑肌。"
+  },
+  "pra1": {
+   "zh": "右肺尖段动脉（A1）",
+   "en": "Apical segmental artery of right lung (A1)",
+   "d": "肺动脉的段级分支，与右肺尖段支气管（B1）伴行，进入尖段（S1）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra2": {
+   "zh": "右肺后段动脉（A2）",
+   "en": "Posterior segmental artery of right lung (A2)",
+   "d": "肺动脉的段级分支，与右肺后段支气管（B2）伴行，进入后段（S2）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra3": {
+   "zh": "右肺前段动脉（A3）",
+   "en": "Anterior segmental artery of right lung (A3)",
+   "d": "肺动脉的段级分支，与右肺前段支气管（B3）伴行，进入前段（S3）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra4": {
+   "zh": "右肺外侧段动脉（A4）",
+   "en": "Lateral segmental artery of right lung (A4)",
+   "d": "肺动脉的段级分支，与右肺外侧段支气管（B4）伴行，进入外侧段（S4）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra5": {
+   "zh": "右肺内侧段动脉（A5）",
+   "en": "Medial segmental artery of right lung (A5)",
+   "d": "肺动脉的段级分支，与右肺内侧段支气管（B5）伴行，进入内侧段（S5）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra6": {
+   "zh": "右肺上段动脉（A6）",
+   "en": "Superior segmental artery of right lung (A6)",
+   "d": "肺动脉的段级分支，与右肺上段支气管（B6）伴行，进入上段（S6）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra7": {
+   "zh": "右肺内侧底段动脉（A7）",
+   "en": "Medial basal segmental artery of right lung (A7)",
+   "d": "肺动脉的段级分支，与右肺内侧底段支气管（B7）伴行，进入内侧底段（S7）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra8": {
+   "zh": "右肺前底段动脉（A8）",
+   "en": "Anterior basal segmental artery of right lung (A8)",
+   "d": "肺动脉的段级分支，与右肺前底段支气管（B8）伴行，进入前底段（S8）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra9": {
+   "zh": "右肺外侧底段动脉（A9）",
+   "en": "Lateral basal segmental artery of right lung (A9)",
+   "d": "肺动脉的段级分支，与右肺外侧底段支气管（B9）伴行，进入外侧底段（S9）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra10": {
+   "zh": "右肺后底段动脉（A10）",
+   "en": "Posterior basal segmental artery of right lung (A10)",
+   "d": "肺动脉的段级分支，与右肺后底段支气管（B10）伴行，进入后底段（S10）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla1": {
+   "zh": "左肺尖段动脉（A1）",
+   "en": "Apical segmental artery of left lung (A1)",
+   "d": "肺动脉的段级分支，与左肺尖段支气管（B1）伴行，进入尖段（S1）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla2": {
+   "zh": "左肺后段动脉（A2）",
+   "en": "Posterior segmental artery of left lung (A2)",
+   "d": "肺动脉的段级分支，与左肺后段支气管（B2）伴行，进入后段（S2）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla3": {
+   "zh": "左肺前段动脉（A3）",
+   "en": "Anterior segmental artery of left lung (A3)",
+   "d": "肺动脉的段级分支，与左肺前段支气管（B3）伴行，进入前段（S3）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla4": {
+   "zh": "左肺上舌段动脉（A4）",
+   "en": "Superior lingular segmental artery of left lung (A4)",
+   "d": "肺动脉的段级分支，与左肺上舌段支气管（B4）伴行，进入上舌段（S4）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla5": {
+   "zh": "左肺下舌段动脉（A5）",
+   "en": "Inferior lingular segmental artery of left lung (A5)",
+   "d": "肺动脉的段级分支，与左肺下舌段支气管（B5）伴行，进入下舌段（S5）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla6": {
+   "zh": "左肺上段动脉（A6）",
+   "en": "Superior segmental artery of left lung (A6)",
+   "d": "肺动脉的段级分支，与左肺上段支气管（B6）伴行，进入上段（S6）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla7": {
+   "zh": "左肺内侧底段动脉（A7）",
+   "en": "Medial basal segmental artery of left lung (A7)",
+   "d": "肺动脉的段级分支，与左肺内侧底段支气管（B7）伴行，进入内侧底段（S7）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla8": {
+   "zh": "左肺前底段动脉（A8）",
+   "en": "Anterior basal segmental artery of left lung (A8)",
+   "d": "肺动脉的段级分支，与左肺前底段支气管（B8）伴行，进入前底段（S8）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla9": {
+   "zh": "左肺外侧底段动脉（A9）",
+   "en": "Lateral basal segmental artery of left lung (A9)",
+   "d": "肺动脉的段级分支，与左肺外侧底段支气管（B9）伴行，进入外侧底段（S9）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pla10": {
+   "zh": "左肺后底段动脉（A10）",
+   "en": "Posterior basal segmental artery of left lung (A10)",
+   "d": "肺动脉的段级分支，与左肺后底段支气管（B10）伴行，进入后底段（S10）的中央。肺段动脉的分支方式变异很多，肺段切除前通常要先看清它的走行。"
+  },
+  "pra_up": {
+   "zh": "右肺上叶动脉（前干）",
+   "en": "Superior lobar artery of right lung (truncus anterior)",
+   "d": "右肺动脉在肺门处发出的第一个分支，位于右肺上叶支气管的前下方，分为尖段、后段和前段动脉。"
+  },
+  "pra_mid": {
+   "zh": "右肺中叶动脉",
+   "en": "Middle lobar artery of right lung",
+   "d": "由右肺动脉叶间部的前壁发出，分为外侧段和内侧段动脉，与中叶支气管伴行。"
+  },
+  "pra_low": {
+   "zh": "右肺下叶动脉",
+   "en": "Inferior lobar artery of right lung",
+   "d": "右肺动脉发出上叶动脉以后，沿斜裂深面下行的叶间部。它先发出上段动脉，再分为各底段动脉。"
+  },
+  "prv1": {
+   "zh": "右肺尖段静脉（V1）",
+   "en": "Apical vein of right lung",
+   "d": "右上肺静脉的属支，收集右肺上叶尖段的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "prv2": {
+   "zh": "右肺后段静脉（V2）",
+   "en": "Posterior vein of right lung",
+   "d": "右上肺静脉的属支，走在上叶后段与相邻肺段之间。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "prv3": {
+   "zh": "右肺前段静脉（V3）",
+   "en": "Anterior vein of right lung",
+   "d": "右上肺静脉的属支，收集上叶前段的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "prv4": {
+   "zh": "右肺中叶外侧段静脉（V4）",
+   "en": "Lateral vein of right lung (middle lobe)",
+   "d": "右肺中叶的静脉，与内侧段静脉合成中叶静脉，汇入右上肺静脉。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "prv5": {
+   "zh": "右肺中叶内侧段静脉（V5）",
+   "en": "Medial vein of right lung (middle lobe)",
+   "d": "右肺中叶的静脉，与外侧段静脉合成中叶静脉，汇入右上肺静脉。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "prv6": {
+   "zh": "右肺上段静脉（V6）",
+   "en": "Superior vein of right lung",
+   "d": "右下肺静脉的属支，收集下叶上段的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "prv_sb": {
+   "zh": "右肺底段上静脉",
+   "en": "Superior basal vein of right lung",
+   "d": "右下肺静脉的属支，收集下叶前底段和外侧底段等底段上部的血液，与底段下静脉合成底段总静脉。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "prv_ib": {
+   "zh": "右肺底段下静脉",
+   "en": "Inferior basal vein of right lung",
+   "d": "右下肺静脉的属支，收集下叶后底段等底段下部的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "plv12": {
+   "zh": "左肺尖后段静脉（V1+2）",
+   "en": "Apicoposterior vein of left lung",
+   "d": "左上肺静脉的属支，收集左肺上叶尖后段的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "plv3": {
+   "zh": "左肺前段静脉（V3）",
+   "en": "Anterior vein of left lung",
+   "d": "左上肺静脉的属支，收集上叶前段的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "plv_ling": {
+   "zh": "左肺舌段静脉",
+   "en": "Lingular vein of left lung",
+   "d": "由上舌段静脉和下舌段静脉汇合而成，注入左上肺静脉，相当于右肺的中叶静脉。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "plv4": {
+   "zh": "左肺上舌段静脉（V4）",
+   "en": "Superior lingular vein of left lung",
+   "d": "收集上舌段的血液，汇入舌段静脉。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "plv5": {
+   "zh": "左肺下舌段静脉（V5）",
+   "en": "Inferior lingular vein of left lung",
+   "d": "收集下舌段的血液，汇入舌段静脉。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "plv6": {
+   "zh": "左肺上段静脉（V6）",
+   "en": "Superior vein of left lung",
+   "d": "左下肺静脉的属支，收集下叶上段的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "plv_sb": {
+   "zh": "左肺底段上静脉",
+   "en": "Superior basal vein of left lung",
+   "d": "左下肺静脉的属支，收集下叶底段上部的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "plv_ib": {
+   "zh": "左肺底段下静脉",
+   "en": "Inferior basal vein of left lung",
+   "d": "左下肺静脉的属支，收集下叶底段下部的血液。肺段静脉不和支气管伴行，而是走在相邻肺段之间，是外科分离肺段的标志。"
+  },
+  "bx": {
+   "zh": "支气管（原始数据未注明名称）",
+   "en": "Bronchus (unnamed in source data)",
+   "d": "原始数据只标为“bronchus”，没有说明是哪一支。它位于右肺下叶的后内侧、下腔静脉的后方，向下分成两支，形态上像下叶底段支气管的一部分，具体归属请以教材和实体标本为准。"
+  },
+  "peri": {
+   "zh": "心包",
+   "en": "Pericardium (fibrous and parietal serous layers)",
+   "d": "包裹心和大血管根部的锥形纤维浆膜囊。外层是坚韧的纤维心包，向上与大血管外膜相续，向下附着于膈的中心腱；内层是浆膜心包，分壁层和脏层（即心外膜），两层在大血管根部反折，之间的潜在腔隙是心包腔，内有少量浆液。这份数据没有心包，这里按心表面和大血管根部向外推 2.5 毫米生成，只表示心包的大致范围，没有建出反折线的细节。"
+  },
+  "pleura": {
+   "zh": "壁胸膜",
+   "en": "Parietal pleura",
+   "d": "衬在胸壁内面、膈上面和纵隔两侧的浆膜，按部位分为胸膜顶、肋胸膜、膈胸膜和纵隔胸膜。它在肺根处与覆盖肺表面的脏胸膜相互移行，两层之间的密闭腔隙是胸膜腔。肋胸膜与膈胸膜转折处的肋膈隐窝是胸膜腔的最低处。"
+  },
+  "san": {
+   "zh": "窦房结",
+   "en": "Sinu-atrial node",
+   "d": "心的正常起搏点，呈长梭形，约 15 × 5 × 1.5 mm，位于上腔静脉与右心房交界处、界沟上 1/3 的心外膜深面。这份数据没有传导系，这里按上腔静脉与右心房的交界推算位置，大小按教科书描述。"
+  },
+  "avn": {
+   "zh": "房室结",
+   "en": "Atrioventricular node",
+   "d": "位于 Koch 三角尖端附近的心内膜深面，扁椭圆形，约 6 × 3 × 1 mm。Koch 三角由冠状窦口前内缘、三尖瓣隔侧瓣附着缘和 Todaro 腱围成，尖指向室间隔膜部。房室结把心房传来的冲动延迟后传向心室。位置按冠状窦口和室间隔膜部推算。"
+  },
+  "his": {
+   "zh": "房室束（希氏束）",
+   "en": "Atrioventricular bundle (bundle of His)",
+   "d": "从房室结前端发出，穿过右纤维三角，沿室间隔膜部后下缘前行，到肌部上缘分为左、右束支，长约 1.5–2 cm、粗约 2 mm。这是心房和心室之间唯一的正常传导通路。位置为示意。"
+  },
+  "lbb": {
+   "zh": "左束支",
+   "en": "Left bundle branch",
+   "d": "从房室束分出后呈扁带状，在室间隔左侧心内膜下下行，约在室间隔上、中 1/3 交界处呈扇形分为前组、后组和间隔组，前、后组分别到前、后乳头肌根部，再分散为浦肯野纤维网。这里画出扁带状的主干和三组分支，位置为示意。"
+  },
+  "rbb": {
+   "zh": "右束支",
+   "en": "Right bundle branch",
+   "d": "细长的圆索，粗约 1 mm，沿室间隔右侧心内膜深面下行，经隔缘肉柱到右心室前乳头肌根部，再分支形成浦肯野纤维网。右束支细长，容易受损发生传导阻滞。位置为示意。"
+  },
+  "smt": {
+   "zh": "隔缘肉柱（节制索）",
+   "en": "Septomarginal trabecula (moderator band)",
+   "d": "从室间隔右侧面连到前乳头肌根部的肌束，内有右束支通过，能防止心室过度扩张。这份数据没有它，这里按室间隔右侧面和前乳头肌根部的位置生成。"
+  },
+  "lm:Anterior basal segment of left lung (SVIII)": {
+   "zh": "左肺前底段（S8）",
+   "en": "Anterior basal segment of left lung (SVIII)",
+   "d": "位于左肺下叶底部的前部，常和内侧底段合称内前底段（S7+8）。由左肺前底段支气管（B8）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Anterior basal segment of right lung (SVIII)": {
+   "zh": "右肺前底段（S8）",
+   "en": "Anterior basal segment of right lung (SVIII)",
+   "d": "位于右肺下叶底部的前部，下面坐在膈上。由右肺前底段支气管（B8）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Anterior border of lung": {
+   "zh": "肺前缘",
+   "en": "Anterior border of lung",
+   "d": "肺的前缘薄而锐利。左肺前缘下部有心切迹。"
+  },
+  "lm:Anterior interventricular sulcus": {
+   "zh": "前室间沟",
+   "en": "Anterior interventricular sulcus",
+   "d": "位于胸肋面，是左、右心室在表面的分界，沟内有前室间支和心大静脉。"
+  },
+  "lm:Anterior segment of left lung (SIII)": {
+   "zh": "左肺前段（S3）",
+   "en": "Anterior segment of left lung (SIII)",
+   "d": "位于左肺上叶的前部。由左肺前段支气管（B3）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Anterior segment of right lung (SIII)": {
+   "zh": "右肺前段（S3）",
+   "en": "Anterior segment of right lung (SIII)",
+   "d": "位于右肺上叶的前部，贴近胸前壁。由右肺前段支气管（B3）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Anterior surface of heart": {
+   "zh": "胸肋面（前面）",
+   "en": "Anterior surface of heart",
+   "d": "朝向前上方，大部分由右心房和右心室构成，小部分由左心室构成，隔着心包与胸骨体和肋软骨相邻。"
+  },
+  "lm:Apex of heart": {
+   "zh": "心尖",
+   "en": "Apex of heart",
+   "d": "由左心室构成，朝向左前下方。体表位置在左侧第 5 肋间隙、锁骨中线内侧 1 到 2 厘米处，可在此看到或摸到心尖搏动。"
+  },
+  "lm:Apex of lung": {
+   "zh": "肺尖",
+   "en": "Apex of lung",
+   "d": "钝圆，经胸廓上口突入颈根部，高出锁骨内侧 1/3 上方 2 到 3 厘米。"
+  },
+  "lm:Apical segment of right lung (SI)": {
+   "zh": "右肺尖段（S1）",
+   "en": "Apical segment of right lung (SI)",
+   "d": "位于右肺上叶的最上部，向上突入胸膜顶，高出锁骨内侧段 2 到 3 厘米。由右肺尖段支气管（B1）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Apicoposterior segment of left lung (SI+SII)": {
+   "zh": "左肺尖后段（S1+2）",
+   "en": "Apicoposterior segment of left lung (SI+SII)",
+   "d": "左肺上叶最上部和后部，由尖后段支气管（B1+2）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Base of heart": {
+   "zh": "心底",
+   "en": "Base of heart",
+   "d": "朝向右后上方，主要由左心房和小部分右心房构成，出入心的大血管都连在心底。"
+  },
+  "lm:Base of lung": {
+   "zh": "肺底",
+   "en": "Base of lung",
+   "d": "坐在膈上，向上凹陷，又叫膈面。"
+  },
+  "lm:Cardiac impression of lung": {
+   "zh": "心压迹",
+   "en": "Cardiac impression of lung",
+   "d": "肺纵隔面上由心压出的凹陷，左肺的心压迹比右肺深。"
+  },
+  "lm:Cardiac notch of left lung": {
+   "zh": "左肺心切迹",
+   "en": "Cardiac notch of left lung",
+   "d": "左肺前缘下部的凹陷。心的前面在这里不被肺遮盖，隔着心包直接贴近胸前壁，这一区域称心包裸区。"
+  },
+  "lm:Clavicular notch": {
+   "zh": "锁切迹",
+   "en": "Clavicular notch",
+   "d": "胸骨柄上缘两侧的切迹，与锁骨的胸骨端构成胸锁关节。"
+  },
+  "lm:Coronary sulcus": {
+   "zh": "冠状沟",
+   "en": "Coronary sulcus",
+   "d": "近似环形，绕心一周，是心房和心室在表面的分界。沟内有右冠状动脉、旋支和冠状窦，常被脂肪填充。"
+  },
+  "lm:Costal notches": {
+   "zh": "肋切迹",
+   "en": "Costal notches",
+   "d": "胸骨两侧缘与肋软骨相连的切迹。"
+  },
+  "lm:Costal surface of lung": {
+   "zh": "肋面",
+   "en": "Costal surface of lung",
+   "d": "肺的外侧面，贴近肋和肋间肌，面积最大。"
+  },
+  "lm:Diaphragmatic surface of lung": {
+   "zh": "膈面",
+   "en": "Diaphragmatic surface of lung",
+   "d": "即肺底，与膈相贴，向上凹陷。"
+  },
+  "lm:Hilum of lung": {
+   "zh": "肺门",
+   "en": "Hilum of lung",
+   "d": "肺纵隔面中央的凹陷，主支气管、肺动脉、肺静脉、支气管动静脉、淋巴管和神经由此出入。"
+  },
+  "lm:Horizontal fissure of right lung": {
+   "zh": "水平裂",
+   "en": "Horizontal fissure of right lung",
+   "d": "只见于右肺，自斜裂水平向前，大约平第 4 肋，分开右肺上叶和中叶。"
+  },
+  "lm:Inferior border of lung": {
+   "zh": "肺下缘",
+   "en": "Inferior border of lung",
+   "d": "肺下缘随呼吸上下移动。平静呼吸时，体表投影在锁骨中线与第 6 肋相交，腋中线与第 8 肋相交，肩胛线与第 10 肋相交。"
+  },
+  "lm:Inferior lingular segment of left lung (SV)": {
+   "zh": "左肺下舌段（S5）",
+   "en": "Inferior lingular segment of left lung (SV)",
+   "d": "位于左肺上叶舌部的下半，靠近心尖。由左肺下舌段支气管（B5）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Inferior surface of heart": {
+   "zh": "膈面（下面）",
+   "en": "Inferior surface of heart",
+   "d": "几乎水平，朝向后下方，大部分由左心室、小部分由右心室构成，隔着心包坐在膈上。"
+  },
+  "lm:Interatrial septum": {
+   "zh": "房间隔",
+   "en": "Interatrial septum",
+   "d": "分隔左、右心房，右心房面的下部有卵圆窝。"
+  },
+  "lm:Interlobar surface of lung": {
+   "zh": "叶间面",
+   "en": "Interlobar surface of lung",
+   "d": "肺叶之间相对的面，位于叶间裂内。"
+  },
+  "lm:Lateral basal segment of left lung (SIX)": {
+   "zh": "左肺外侧底段（S9）",
+   "en": "Lateral basal segment of left lung (SIX)",
+   "d": "位于左肺下叶底部的外侧。由左肺外侧底段支气管（B9）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Lateral basal segment of right lung (SIX)": {
+   "zh": "右肺外侧底段（S9）",
+   "en": "Lateral basal segment of right lung (SIX)",
+   "d": "位于右肺下叶底部的外侧。由右肺外侧底段支气管（B9）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Lateral segment of right lung (SIV)": {
+   "zh": "右肺外侧段（S4）",
+   "en": "Lateral segment of right lung (SIV)",
+   "d": "位于右肺中叶的外侧部。由右肺外侧段支气管（B4）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Lingula of left lung": {
+   "zh": "左肺小舌",
+   "en": "Lingula of left lung",
+   "d": "左肺上叶前缘心切迹下方的舌状突起。"
+  },
+  "lm:Medial basal segment of left lung (SVII)": {
+   "zh": "左肺内侧底段（S7）",
+   "en": "Medial basal segment of left lung (SVII)",
+   "d": "位于左肺下叶底部的内侧。它和前底段常共用一个段支气管干，多数教材合称内前底段（S7+8）。由左肺内侧底段支气管（B7）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Medial basal segment of right lung (SVII)": {
+   "zh": "右肺内侧底段（S7）",
+   "en": "Medial basal segment of right lung (SVII)",
+   "d": "位于右肺下叶底部的内侧，贴近心和下腔静脉。它只占肺的纵隔面和膈面，从肋面看不到。由右肺内侧底段支气管（B7）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Medial segment of right lung (SV)": {
+   "zh": "右肺内侧段（S5）",
+   "en": "Medial segment of right lung (SV)",
+   "d": "位于右肺中叶的内侧部，贴近心的右缘。由右肺内侧段支气管（B5）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Medial surface of lung": {
+   "zh": "内侧面（脊柱部）",
+   "en": "Medial surface of lung",
+   "d": "肺内侧面的后部，贴在胸椎两侧。"
+  },
+  "lm:Mediastinal surface of lung": {
+   "zh": "纵隔面",
+   "en": "Mediastinal surface of lung",
+   "d": "肺内侧面朝向纵隔的部分，中央有肺门，前下方有心压迹。"
+  },
+  "lm:Notch of cardiac apex": {
+   "zh": "心尖切迹",
+   "en": "Notch of cardiac apex",
+   "d": "前、后室间沟在心尖右侧的汇合处，稍凹陷。"
+  },
+  "lm:Oblique fissure of left lung": {
+   "zh": "左肺斜裂",
+   "en": "Oblique fissure of left lung",
+   "d": "由后上斜向前下，把左肺分为上、下两叶。"
+  },
+  "lm:Oblique fissure of right lung": {
+   "zh": "右肺斜裂",
+   "en": "Oblique fissure of right lung",
+   "d": "由后上斜向前下，把右肺下叶与上叶、中叶分开。"
+  },
+  "lm:Inferior interventricular sulcus": {
+   "zh": "后室间沟",
+   "en": "Inferior interventricular sulcus",
+   "d": "位于膈面，沟内有后室间支和心中静脉。后室间沟与冠状沟的交汇处称房室交点。"
+  },
+  "lm:Posterior basal segment of left lung (SX)": {
+   "zh": "左肺后底段（S10）",
+   "en": "Posterior basal segment of left lung (SX)",
+   "d": "位于左肺下叶底部的后部。由左肺后底段支气管（B10）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Posterior basal segment of right lung (SX)": {
+   "zh": "右肺后底段（S10）",
+   "en": "Posterior basal segment of right lung (SX)",
+   "d": "位于右肺下叶底部的后部，贴近脊柱旁沟。由右肺后底段支气管（B10）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Posterior segment of right lung (SII)": {
+   "zh": "右肺后段（S2）",
+   "en": "Posterior segment of right lung (SII)",
+   "d": "位于右肺上叶的后外侧部。仰卧位误吸时，异物和分泌物最容易进入这个肺段和下叶上段。由右肺后段支气管（B2）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Right border of heart": {
+   "zh": "右缘",
+   "en": "Right border of heart",
+   "d": "心的右缘近乎垂直，由右心房构成，向上延续为上腔静脉。原始数据把这个标注点放在右缘的下端。"
+  },
+  "lm:Root of lung": {
+   "zh": "肺根",
+   "en": "Root of lung",
+   "d": "出入肺门的结构被结缔组织包成的束，连于肺与纵隔之间。"
+  },
+  "lm:Sternal angle": {
+   "zh": "胸骨角",
+   "en": "Sternal angle",
+   "d": "胸骨柄与胸骨体连接处微向前突，两侧平对第 2 肋软骨，是计数肋的标志；向后约平对第 4 胸椎体下缘，气管杈、主动脉弓的起止都在这个平面附近。"
+  },
+  "lm:Superior lingular segment of left lung (SIV)": {
+   "zh": "左肺上舌段（S4）",
+   "en": "Superior lingular segment of left lung (SIV)",
+   "d": "位于左肺上叶舌部的上半。舌部相当于右肺的中叶。由左肺上舌段支气管（B4）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Superior segment of left lung (SVI)": {
+   "zh": "左肺上段（S6）",
+   "en": "Superior segment of left lung (SVI)",
+   "d": "位于左肺下叶的上部，又叫背段。由左肺上段支气管（B6）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "lm:Superior segment of right lung (SVI)": {
+   "zh": "右肺上段（S6）",
+   "en": "Superior segment of right lung (SVI)",
+   "d": "位于右肺下叶的上部，又叫背段，向后贴近脊柱旁。仰卧时它处在最低的位置，是吸入性肺炎和肺脓肿的好发部位。由右肺上段支气管（B6）通气。这里标的是标本一里这个肺段在肺表面的大致位置。"
+  },
+  "o_svc": {
+   "zh": "上腔静脉口",
+   "en": "Opening of superior vena cava",
+   "d": "位于右心房的上部，没有瓣膜。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_ivc": {
+   "zh": "下腔静脉口",
+   "en": "Opening of inferior vena cava",
+   "d": "位于右心房的下部，前缘有半月形的下腔静脉瓣（这份数据没有建出）。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_cs": {
+   "zh": "冠状窦口",
+   "en": "Opening of coronary sinus",
+   "d": "位于下腔静脉口与右房室口之间，后缘有冠状窦瓣。它是 Koch 三角的边界之一，房室结就在它的前上方。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_tv": {
+   "zh": "右房室口",
+   "en": "Right atrioventricular orifice",
+   "d": "右心房通向右心室的口，周围有致密结缔组织构成的纤维环，三尖瓣附着在环上。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_mv": {
+   "zh": "左房室口",
+   "en": "Left atrioventricular orifice",
+   "d": "左心房通向左心室的口，二尖瓣附着在它的纤维环上。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_pv": {
+   "zh": "肺动脉口",
+   "en": "Opening of pulmonary trunk",
+   "d": "右心室的出口，周围附着肺动脉瓣的三个半月瓣。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_av": {
+   "zh": "主动脉口",
+   "en": "Aortic orifice",
+   "d": "左心室的出口，位于左房室口的右前方，周围附着主动脉瓣。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_lspv": {
+   "zh": "左上肺静脉口",
+   "en": "Opening of left superior pulmonary vein",
+   "d": "肺静脉在左心房后壁的开口，没有瓣膜。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_lipv": {
+   "zh": "左下肺静脉口",
+   "en": "Opening of left inferior pulmonary vein",
+   "d": "肺静脉在左心房后壁的开口，没有瓣膜。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_rspv": {
+   "zh": "右上肺静脉口",
+   "en": "Opening of right superior pulmonary vein",
+   "d": "肺静脉在左心房后壁的开口，没有瓣膜。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_ripv": {
+   "zh": "右下肺静脉口",
+   "en": "Opening of right inferior pulmonary vein",
+   "d": "肺静脉在左心房后壁的开口，没有瓣膜。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_lca": {
+   "zh": "左冠状动脉口",
+   "en": "Opening of left coronary artery",
+   "d": "开口于主动脉左窦。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "o_rca": {
+   "zh": "右冠状动脉口",
+   "en": "Opening of right coronary artery",
+   "d": "开口于主动脉右窦。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "fossa": {
+   "zh": "卵圆窝",
+   "en": "Oval fossa",
+   "d": "房间隔右心房面下部的浅窝，是胎儿期卵圆孔闭合后的遗迹，窝的上缘隆起称卵圆窝缘。这里是房间隔缺损的好发部位。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "crista": {
+   "zh": "界嵴",
+   "en": "Crista terminalis",
+   "d": "右心房内面的纵行肌嵴，从上腔静脉口前方延伸到下腔静脉口前方，与心表面的界沟相对应，把右心房分为前部的固有心房和后部的腔静脉窦。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "pectinate": {
+   "zh": "梳状肌",
+   "en": "Pectinate muscles",
+   "d": "固有心房（右心房前部）内面许多平行的肌束，从界嵴向前发出，延伸到右心耳。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "sinus_ven": {
+   "zh": "腔静脉窦",
+   "en": "Sinus of venae cavae",
+   "d": "右心房后部内壁光滑的部分，上、下腔静脉和冠状窦都开口在这里。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "conus": {
+   "zh": "动脉圆锥",
+   "en": "Conus arteriosus",
+   "d": "右心室流出道的上部，内壁光滑没有肉柱，向上通肺动脉口。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "crest": {
+   "zh": "室上嵴",
+   "en": "Supraventricular crest",
+   "d": "右房室口与肺动脉口之间的弓形肌隆起，是右心室流入道和流出道的分界。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "vestib": {
+   "zh": "主动脉前庭",
+   "en": "Aortic vestibule",
+   "d": "左心室的流出道，位于二尖瓣前瓣与室间隔之间，内壁光滑，向上通主动脉口。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "sinus_t": {
+   "zh": "心包横窦",
+   "en": "Transverse pericardial sinus",
+   "d": "位于升主动脉、肺动脉干的后方与上腔静脉、左心房的前方之间，手指可以从一侧穿到另一侧。心脏手术时可经此处钳夹，暂时阻断主动脉和肺动脉干。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "sinus_o": {
+   "zh": "心包斜窦",
+   "en": "Oblique pericardial sinus",
+   "d": "位于左心房后壁、左右肺静脉、下腔静脉与心包后壁之间的盲隙。这份数据没有建出它的形态，标注点的位置是按周围结构推算的。"
+  },
+  "rib1_r": {
+   "zh": "第一肋（右）",
+   "en": "First rib, right",
+   "d": "最短、最宽、最扁的肋，分上、下面和内、外缘。上面近内缘处有前斜角肌结节，结节前、后方分别有锁骨下静脉沟和锁骨下动脉沟。第 1 肋软骨与胸骨柄直接结合。"
+  },
+  "cc1_r": {
+   "zh": "第一肋软骨（右）",
+   "en": "Costal cartilage of first rib, right",
+   "d": "与胸骨柄直接结合（第 1 胸肋结合，属于软骨结合），一般没有关节腔。"
+  },
+  "rib1_l": {
+   "zh": "第一肋（左）",
+   "en": "First rib, left",
+   "d": "最短、最宽、最扁的肋，分上、下面和内、外缘。上面近内缘处有前斜角肌结节，结节前、后方分别有锁骨下静脉沟和锁骨下动脉沟。第 1 肋软骨与胸骨柄直接结合。"
+  },
+  "cc1_l": {
+   "zh": "第一肋软骨（左）",
+   "en": "Costal cartilage of first rib, left",
+   "d": "与胸骨柄直接结合（第 1 胸肋结合，属于软骨结合），一般没有关节腔。"
+  },
+  "rib2_r": {
+   "zh": "第二肋（右）",
+   "en": "Second rib, right",
+   "d": "前端连第 2 肋软骨，平对胸骨角。触到胸骨角后向两侧摸到的就是第 2 肋，临床上由此向下计数肋和肋间隙。属于真肋。"
+  },
+  "cc2_r": {
+   "zh": "第二肋软骨（右）",
+   "en": "Costal cartilage of second rib, right",
+   "d": "连在第 2 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib2_l": {
+   "zh": "第二肋（左）",
+   "en": "Second rib, left",
+   "d": "前端连第 2 肋软骨，平对胸骨角。触到胸骨角后向两侧摸到的就是第 2 肋，临床上由此向下计数肋和肋间隙。属于真肋。"
+  },
+  "cc2_l": {
+   "zh": "第二肋软骨（左）",
+   "en": "Costal cartilage of second rib, left",
+   "d": "连在第 2 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib3_r": {
+   "zh": "第三肋（右）",
+   "en": "Third rib, right",
+   "d": "真肋（第 1–7 肋）之一，前端借第 3 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。"
+  },
+  "cc3_r": {
+   "zh": "第三肋软骨（右）",
+   "en": "Costal cartilage of third rib, right",
+   "d": "连在第 3 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib3_l": {
+   "zh": "第三肋（左）",
+   "en": "Third rib, left",
+   "d": "真肋（第 1–7 肋）之一，前端借第 3 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。"
+  },
+  "cc3_l": {
+   "zh": "第三肋软骨（左）",
+   "en": "Costal cartilage of third rib, left",
+   "d": "连在第 3 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib4_r": {
+   "zh": "第四肋（右）",
+   "en": "Fourth rib, right",
+   "d": "真肋（第 1–7 肋）之一，前端借第 4 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。"
+  },
+  "cc4_r": {
+   "zh": "第四肋软骨（右）",
+   "en": "Costal cartilage of fourth rib, right",
+   "d": "连在第 4 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib4_l": {
+   "zh": "第四肋（左）",
+   "en": "Fourth rib, left",
+   "d": "真肋（第 1–7 肋）之一，前端借第 4 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。"
+  },
+  "cc4_l": {
+   "zh": "第四肋软骨（左）",
+   "en": "Costal cartilage of fourth rib, left",
+   "d": "连在第 4 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib5_r": {
+   "zh": "第五肋（右）",
+   "en": "Fifth rib, right",
+   "d": "真肋（第 1–7 肋）之一，前端借第 5 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。"
+  },
+  "cc5_r": {
+   "zh": "第五肋软骨（右）",
+   "en": "Costal cartilage of fifth rib, right",
+   "d": "连在第 5 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib5_l": {
+   "zh": "第五肋（左）",
+   "en": "Fifth rib, left",
+   "d": "真肋（第 1–7 肋）之一，前端借第 5 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。"
+  },
+  "cc5_l": {
+   "zh": "第五肋软骨（左）",
+   "en": "Costal cartilage of fifth rib, left",
+   "d": "连在第 5 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib6_r": {
+   "zh": "第六肋（右）",
+   "en": "Sixth rib, right",
+   "d": "真肋（第 1–7 肋）之一，前端借第 6 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。这条肋上标出了数据自带的肋头、肋颈、肋结节、肋角和肋沟等标志点。"
+  },
+  "cc6_r": {
+   "zh": "第六肋软骨（右）",
+   "en": "Costal cartilage of sixth rib, right",
+   "d": "连在第 6 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib6_l": {
+   "zh": "第六肋（左）",
+   "en": "Sixth rib, left",
+   "d": "真肋（第 1–7 肋）之一，前端借第 6 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。这条肋上标出了数据自带的肋头、肋颈、肋结节、肋角和肋沟等标志点。"
+  },
+  "cc6_l": {
+   "zh": "第六肋软骨（左）",
+   "en": "Costal cartilage of sixth rib, left",
+   "d": "连在第 6 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib7_r": {
+   "zh": "第七肋（右）",
+   "en": "Seventh rib, right",
+   "d": "真肋（第 1–7 肋）之一，前端借第 7 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。"
+  },
+  "cc7_r": {
+   "zh": "第七肋软骨（右）",
+   "en": "Costal cartilage of seventh rib, right",
+   "d": "连在第 7 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib7_l": {
+   "zh": "第七肋（左）",
+   "en": "Seventh rib, left",
+   "d": "真肋（第 1–7 肋）之一，前端借第 7 肋软骨直接与胸骨相连。典型肋分前端、肋体和后端：后端有肋头、肋颈和肋结节，肋体内面近下缘有肋沟。"
+  },
+  "cc7_l": {
+   "zh": "第七肋软骨（左）",
+   "en": "Costal cartilage of seventh rib, left",
+   "d": "连在第 7 肋前端和胸骨之间，与胸骨形成胸肋关节。肋软骨是透明软骨，使胸廓有弹性；老年人可以部分骨化。实体解剖开胸时在两侧切断肋软骨或肋，把胸骨连同肋软骨整块取下。"
+  },
+  "rib8_r": {
+   "zh": "第八肋（右）",
+   "en": "Eighth rib, right",
+   "d": "假肋（第 8–12 肋）之一。第 8 肋软骨不直接连胸骨，而是连到上一位肋软骨，第 8–10 肋软骨依次相连形成肋弓。"
+  },
+  "cc8_r": {
+   "zh": "第八肋软骨（右）",
+   "en": "Costal cartilage of eighth rib, right",
+   "d": "连在第 8 肋前端，向前上连到上一位肋软骨，和第 8–10 肋软骨一起形成肋弓。两侧肋弓之间的夹角是胸骨下角。"
+  },
+  "rib8_l": {
+   "zh": "第八肋（左）",
+   "en": "Eighth rib, left",
+   "d": "假肋（第 8–12 肋）之一。第 8 肋软骨不直接连胸骨，而是连到上一位肋软骨，第 8–10 肋软骨依次相连形成肋弓。"
+  },
+  "cc8_l": {
+   "zh": "第八肋软骨（左）",
+   "en": "Costal cartilage of eighth rib, left",
+   "d": "连在第 8 肋前端，向前上连到上一位肋软骨，和第 8–10 肋软骨一起形成肋弓。两侧肋弓之间的夹角是胸骨下角。"
+  },
+  "rib9_r": {
+   "zh": "第九肋（右）",
+   "en": "Ninth rib, right",
+   "d": "假肋（第 8–12 肋）之一。第 9 肋软骨不直接连胸骨，而是连到上一位肋软骨，第 8–10 肋软骨依次相连形成肋弓。"
+  },
+  "cc9_r": {
+   "zh": "第九肋软骨（右）",
+   "en": "Costal cartilage of ninth rib, right",
+   "d": "连在第 9 肋前端，向前上连到上一位肋软骨，和第 8–10 肋软骨一起形成肋弓。两侧肋弓之间的夹角是胸骨下角。"
+  },
+  "rib9_l": {
+   "zh": "第九肋（左）",
+   "en": "Ninth rib, left",
+   "d": "假肋（第 8–12 肋）之一。第 9 肋软骨不直接连胸骨，而是连到上一位肋软骨，第 8–10 肋软骨依次相连形成肋弓。"
+  },
+  "cc9_l": {
+   "zh": "第九肋软骨（左）",
+   "en": "Costal cartilage of ninth rib, left",
+   "d": "连在第 9 肋前端，向前上连到上一位肋软骨，和第 8–10 肋软骨一起形成肋弓。两侧肋弓之间的夹角是胸骨下角。"
+  },
+  "rib10_r": {
+   "zh": "第十肋（右）",
+   "en": "Tenth rib, right",
+   "d": "假肋（第 8–12 肋）之一。第 10 肋软骨不直接连胸骨，而是连到上一位肋软骨，第 8–10 肋软骨依次相连形成肋弓。"
+  },
+  "cc10_r": {
+   "zh": "第十肋软骨（右）",
+   "en": "Costal cartilage of tenth rib, right",
+   "d": "连在第 10 肋前端，向前上连到上一位肋软骨，和第 8–10 肋软骨一起形成肋弓。两侧肋弓之间的夹角是胸骨下角。"
+  },
+  "rib10_l": {
+   "zh": "第十肋（左）",
+   "en": "Tenth rib, left",
+   "d": "假肋（第 8–12 肋）之一。第 10 肋软骨不直接连胸骨，而是连到上一位肋软骨，第 8–10 肋软骨依次相连形成肋弓。"
+  },
+  "cc10_l": {
+   "zh": "第十肋软骨（左）",
+   "en": "Costal cartilage of tenth rib, left",
+   "d": "连在第 10 肋前端，向前上连到上一位肋软骨，和第 8–10 肋软骨一起形成肋弓。两侧肋弓之间的夹角是胸骨下角。"
+  },
+  "rib11_r": {
+   "zh": "第十一肋（右）",
+   "en": "Eleventh rib, right",
+   "d": "浮肋（第 11、12 肋）之一，前端游离于腹壁肌层中，没有肋软骨与上位肋相连。肋体短，没有肋结节。"
+  },
+  "rib11_l": {
+   "zh": "第十一肋（左）",
+   "en": "Eleventh rib, left",
+   "d": "浮肋（第 11、12 肋）之一，前端游离于腹壁肌层中，没有肋软骨与上位肋相连。肋体短，没有肋结节。"
+  },
+  "rib12_r": {
+   "zh": "第十二肋（右）",
+   "en": "Twelfth rib, right",
+   "d": "浮肋（第 11、12 肋）之一，前端游离于腹壁肌层中，没有肋软骨与上位肋相连。肋体短，没有肋结节。"
+  },
+  "rib12_l": {
+   "zh": "第十二肋（左）",
+   "en": "Twelfth rib, left",
+   "d": "浮肋（第 11、12 肋）之一，前端游离于腹壁肌层中，没有肋软骨与上位肋相连。肋体短，没有肋结节。"
+  },
+  "t1": {
+   "zh": "第一胸椎",
+   "en": "Thoracic vertebra T1",
+   "d": "椎体侧面有一个完整的上肋凹接第 1 肋头，下方有半个下肋凹接第 2 肋头；棘突较平，接近颈椎。"
+  },
+  "t2": {
+   "zh": "第二胸椎",
+   "en": "Thoracic vertebra T2",
+   "d": "胸椎椎体侧面后部有上、下肋凹，横突末端前面有横突肋凹，分别与肋头和肋结节相关节；棘突长，斜向后下，相邻棘突呈叠瓦状。"
+  },
+  "t3": {
+   "zh": "第三胸椎",
+   "en": "Thoracic vertebra T3",
+   "d": "胸椎椎体侧面后部有上、下肋凹，横突末端前面有横突肋凹，分别与肋头和肋结节相关节；棘突长，斜向后下，相邻棘突呈叠瓦状。"
+  },
+  "t4": {
+   "zh": "第四胸椎",
+   "en": "Thoracic vertebra T4",
+   "d": "椎体下缘约平对胸骨角，气管杈和主动脉弓起止端大致在这个平面。"
+  },
+  "t5": {
+   "zh": "第五胸椎",
+   "en": "Thoracic vertebra T5",
+   "d": "胸椎椎体侧面后部有上、下肋凹，横突末端前面有横突肋凹，分别与肋头和肋结节相关节；棘突长，斜向后下，相邻棘突呈叠瓦状。"
+  },
+  "t6": {
+   "zh": "第六胸椎",
+   "en": "Thoracic vertebra T6",
+   "d": "胸椎椎体侧面后部有上、下肋凹，横突末端前面有横突肋凹，分别与肋头和肋结节相关节；棘突长，斜向后下，相邻棘突呈叠瓦状。"
+  },
+  "t7": {
+   "zh": "第七胸椎",
+   "en": "Thoracic vertebra T7",
+   "d": "胸椎椎体侧面后部有上、下肋凹，横突末端前面有横突肋凹，分别与肋头和肋结节相关节；棘突长，斜向后下，相邻棘突呈叠瓦状。"
+  },
+  "t8": {
+   "zh": "第八胸椎",
+   "en": "Thoracic vertebra T8",
+   "d": "典型胸椎。椎体侧面后部有上、下肋凹，与相邻两条肋的肋头相关节；横突末端前面有横突肋凹，与肋结节相关节。这块椎骨上标出了数据自带的肋凹标志点和推算的椎体、棘突、横突。"
+  },
+  "t9": {
+   "zh": "第九胸椎",
+   "en": "Thoracic vertebra T9",
+   "d": "典型胸椎，椎体侧面有上、下肋凹，横突有横突肋凹。"
+  },
+  "t10": {
+   "zh": "第十胸椎",
+   "en": "Thoracic vertebra T10",
+   "d": "椎体侧面通常只有一个上肋凹（接第 10 肋头）。"
+  },
+  "t11": {
+   "zh": "第十一胸椎",
+   "en": "Thoracic vertebra T11",
+   "d": "椎体侧面各有一个完整的肋凹接第 11 肋头，横突没有横突肋凹（浮肋没有肋结节）。"
+  },
+  "t12": {
+   "zh": "第十二胸椎",
+   "en": "Thoracic vertebra T12",
+   "d": "椎体侧面各有一个完整的肋凹接第 12 肋头，横突没有横突肋凹；形态向腰椎过渡，椎体较大。"
+  },
+  "lm:Head of rib": {
+   "zh": "肋头",
+   "en": "Head of rib",
+   "d": "肋后端的膨大，有关节面与胸椎椎体的肋凹相关节，构成肋头关节。数据自带的标志点，标在右侧第 6 肋上。"
+  },
+  "lm:Articular facets of head of rib": {
+   "zh": "肋头关节面",
+   "en": "Articular facets of head of rib",
+   "d": "肋头上的关节面，被肋头嵴分为上、下两部，分别对着相邻两个胸椎的下肋凹和上肋凹。"
+  },
+  "lm:Crest of head of rib": {
+   "zh": "肋头嵴",
+   "en": "Crest of head of rib",
+   "d": "横过肋头关节面的嵴，借肋头关节内韧带连到椎间盘。"
+  },
+  "lm:Neck of rib": {
+   "zh": "肋颈",
+   "en": "Neck of rib",
+   "d": "肋头外侧稍细的部分，连接肋头和肋结节。"
+  },
+  "lm:Crest of neck of rib": {
+   "zh": "肋颈嵴",
+   "en": "Crest of neck of rib",
+   "d": "肋颈上缘的嵴，有肋横突上韧带附着。"
+  },
+  "lm:Tubercle of rib": {
+   "zh": "肋结节",
+   "en": "Tubercle of rib",
+   "d": "肋颈与肋体交界处后面的突起，有关节面与胸椎横突肋凹相关节。"
+  },
+  "lm:Articular facet of tubercle of rib": {
+   "zh": "肋结节关节面",
+   "en": "Articular facet of tubercle of rib",
+   "d": "肋结节上的关节面，与胸椎横突末端的横突肋凹构成肋横突关节。肋头关节和肋横突关节合称肋椎关节，联合运动使肋上提或下降。"
+  },
+  "lm:Angle of rib": {
+   "zh": "肋角",
+   "en": "Angle of rib",
+   "d": "肋体在肋结节外侧急转向前的地方，是肋骨骨折的好发部位，也是肋间神经阻滞常选的部位。"
+  },
+  "lm:Body of rib": {
+   "zh": "肋体",
+   "en": "Body of rib",
+   "d": "肋的中间部分，长而扁，分内、外两面和上、下两缘。"
+  },
+  "lm:Costal groove": {
+   "zh": "肋沟",
+   "en": "Costal groove",
+   "d": "肋体内面近下缘的浅沟，肋间后血管和肋间神经沿沟走行。因此胸膜腔穿刺要沿下位肋的上缘进针，避开肋沟。"
+  },
+  "lm:Superior costal facet": {
+   "zh": "上肋凹",
+   "en": "Superior costal facet",
+   "d": "胸椎椎体侧面后部上缘的半个关节凹，与同序数肋的肋头相关节。"
+  },
+  "lm:Inferior costal facet": {
+   "zh": "下肋凹",
+   "en": "Inferior costal facet",
+   "d": "胸椎椎体侧面后部下缘的半个关节凹，与下一位肋的肋头相关节。"
+  },
+  "lm:Transverse costal facet": {
+   "zh": "横突肋凹",
+   "en": "Transverse costal facet",
+   "d": "胸椎横突末端前面的关节凹，与肋结节关节面构成肋横突关节。"
+  },
+  "v_body": {
+   "zh": "椎体",
+   "en": "Vertebral body",
+   "d": "椎骨前部的短圆柱，承受体重。胸椎椎体横断面呈心形，从上向下逐渐增大。标注点按椎骨形状推算。"
+  },
+  "v_spin": {
+   "zh": "棘突",
+   "en": "Spinous process",
+   "d": "从椎弓后方正中伸向后下。胸椎的棘突长，斜向后下，相邻棘突呈叠瓦状排列。标注点按椎骨形状推算。"
+  },
+  "v_trans_r": {
+   "zh": "横突（右）",
+   "en": "Transverse process, right",
+   "d": "从椎弓根与椎弓板结合处伸向外侧。胸椎横突末端前面有横突肋凹，与肋结节相关节。标注点按椎骨形状推算。"
+  },
+  "v_trans_l": {
+   "zh": "横突（左）",
+   "en": "Transverse process, left",
+   "d": "从椎弓根与椎弓板结合处伸向外侧。胸椎横突末端前面有横突肋凹，与肋结节相关节。标注点按椎骨形状推算。"
+  },
+  "ct_mv_post": {
+   "zh": "二尖瓣后瓣的腱索",
+   "en": "Chordae tendineae of posterior mitral leaflet",
+   "d": "从左心室两组乳头肌尖端发出，连到二尖瓣后瓣的游离缘和心室面。腱索在心室收缩时拉住瓣叶，防止瓣叶翻入心房。这组腱索是从数据瓣叶的网格里按宽度分出来的，所以可以单独显示、隐藏和选中。"
+  },
+  "ct_tv_inf": {
+   "zh": "三尖瓣后瓣的腱索",
+   "en": "Chordae tendineae of inferior tricuspid leaflet",
+   "d": "主要连到右心室后（下）乳头肌。这组腱索是从数据瓣叶的网格里按宽度分出来的，可以单独显示和选中。"
+  },
+  "ct_tv_sep": {
+   "zh": "三尖瓣隔侧瓣的腱索",
+   "en": "Chordae tendineae of septal tricuspid leaflet",
+   "d": "隔侧瓣的腱索除了连到隔侧乳头肌，还有不少直接起自室间隔右侧面。这组腱索是从数据瓣叶的网格里按宽度分出来的，可以单独显示和选中。"
+  },
+  "mv_ant": {
+   "zh": "二尖瓣前瓣",
+   "en": "Anterior leaflet of left atrioventricular valve",
+   "d": "二尖瓣较大的瓣叶，附着在瓣环前内侧约三分之一的周长上，借纤维组织与主动脉瓣相连（主动脉瓣-二尖瓣纤维连续）。它把左心室腔分为流入道和流出道。这份数据没有它：这里按二尖瓣后瓣的附着缘拟合出瓣环，在空缺的一段瓣环上补出示意的瓣叶，大小和形态只供理解位置关系。"
+  },
+  "ct_mv_ant": {
+   "zh": "二尖瓣前瓣的腱索",
+   "en": "Chordae tendineae of anterior mitral leaflet",
+   "d": "从前、后两组乳头肌发出，连到二尖瓣前瓣的游离缘（一级腱索）和心室面粗糙带（二级腱索）。示意结构，按乳头肌尖端和补出的前瓣位置生成。"
+  },
+  "tv_ant": {
+   "zh": "三尖瓣前瓣",
+   "en": "Anterior leaflet of right atrioventricular valve",
+   "d": "三尖瓣最大的瓣叶，附着在右房室口的前上部，腱索主要连到前乳头肌。这份数据没有它：这里按隔侧瓣和后瓣的附着缘拟合出瓣环，在空缺的前上段补出示意的瓣叶。"
+  },
+  "ct_tv_ant": {
+   "zh": "三尖瓣前瓣的腱索",
+   "en": "Chordae tendineae of anterior tricuspid leaflet",
+   "d": "主要连到右心室前乳头肌，也有一部分连到隔侧乳头肌。示意结构，按乳头肌尖端和补出的前瓣位置生成。"
+  },
+  "int_a": {
+   "zh": "前结间束",
+   "en": "Anterior internodal tract",
+   "d": "由窦房结头端发出，向左弓状绕过上腔静脉前方和右心房前壁，到房间隔上缘分为两束：一束向左到左心房前壁（上房间束），另一束沿卵圆窝前方的房间隔下降到房室结上缘。结间束是否是形态上独立的特殊传导束还有争议，生理学上一般理解为优势传导通路。示意结构。"
+  },
+  "int_m": {
+   "zh": "中结间束",
+   "en": "Middle internodal tract",
+   "d": "由窦房结右后缘发出，向右后弓状绕过上腔静脉后方进入房间隔，经卵圆窝前缘下降到房室结上缘。也叫 Wenckebach 束。示意结构。"
+  },
+  "int_p": {
+   "zh": "后结间束",
+   "en": "Posterior internodal tract",
+   "d": "由窦房结下端发出，在界嵴内下行，经下腔静脉瓣，越过冠状窦口上方到房室结后缘。也叫 Thorel 束。示意结构。"
+  },
+  "bach": {
+   "zh": "上房间束（Bachmann 束）",
+   "en": "Interatrial bundle (Bachmann bundle)",
+   "d": "前结间束在房间隔上缘分出、向左行到左心房前壁的一束，把冲动从右心房传到左心房，使两侧心房几乎同时收缩。示意结构。"
+  },
+  "purk_l": {
+   "zh": "左心室浦肯野纤维网",
+   "en": "Purkinje fibres, left ventricle",
+   "d": "左束支的分支在心内膜下交织成网，主要分布在室间隔中下部、心尖、乳头肌下部和游离壁下部；室间隔上部、动脉口和房室口附近很少。网再发出纤维进入心室肌。所以心室兴奋从心内膜向心外膜、从心尖向心底扩布。示意结构，分支只表示分布范围。"
+  },
+  "purk_r": {
+   "zh": "右心室浦肯野纤维网",
+   "en": "Purkinje fibres, right ventricle",
+   "d": "右束支经隔缘肉柱到前乳头肌根部后分支，在右心室心内膜下交织成网，分布特点和左心室相同。示意结构，分支只表示分布范围。"
+  },
+  "clav_r": {
+   "zh": "锁骨（右）",
+   "en": "Clavicle, right",
+   "d": "S 形长骨，内侧端（胸骨端）与胸骨柄构成胸锁关节，是上肢骨与躯干骨之间唯一的骨性连结；外侧端（肩峰端）与肩峰构成肩锁关节。中外 1/3 交界处较细，是骨折好发部位。锁骨下方有锁骨下血管和臂丛经过。"
+  },
+  "clav_l": {
+   "zh": "锁骨（左）",
+   "en": "Clavicle, left",
+   "d": "S 形长骨，内侧端（胸骨端）与胸骨柄构成胸锁关节，是上肢骨与躯干骨之间唯一的骨性连结；外侧端（肩峰端）与肩峰构成肩锁关节。中外 1/3 交界处较细，是骨折好发部位。锁骨下方有锁骨下血管和臂丛经过。"
+  },
+  "scap_r": {
+   "zh": "肩胛骨（右）",
+   "en": "Scapula, right",
+   "d": "三角形扁骨，贴在胸廓后外侧，约平第 2–7 肋。前面是肩胛下窝，后面被肩胛冈分为冈上窝和冈下窝，外侧角有关节盂与肱骨头相关节。上肢运动时肩胛骨在胸壁上滑动和旋转。"
+  },
+  "scap_l": {
+   "zh": "肩胛骨（左）",
+   "en": "Scapula, left",
+   "d": "三角形扁骨，贴在胸廓后外侧，约平第 2–7 肋。前面是肩胛下窝，后面被肩胛冈分为冈上窝和冈下窝，外侧角有关节盂与肱骨头相关节。上肢运动时肩胛骨在胸壁上滑动和旋转。"
+  },
+  "c7": {
+   "zh": "第七颈椎（隆椎）",
+   "en": "Vertebra C7 (vertebra prominens)",
+   "d": "第七颈椎棘突特别长、末端不分叉，低头时在项部最容易摸到，叫隆椎，是计数椎骨的标志。横突孔较小，一般只有椎静脉通过。"
+  },
+  "l1": {
+   "zh": "第一腰椎",
+   "en": "Vertebra L1",
+   "d": "第一腰椎，椎体大而呈肾形，没有肋凹和横突孔。脊髓下端（脊髓圆锥）在成人约平第一腰椎下缘。"
+  },
+  "all": {
+   "zh": "前纵韧带",
+   "en": "Anterior longitudinal ligament",
+   "d": "附着在椎体和椎间盘前面的纵行长韧带，上起枕骨、下达骶骨，宽而坚韧，限制脊柱过度后伸。这里只显示胸段。"
+  },
+  "pll": {
+   "zh": "后纵韧带",
+   "en": "Posterior longitudinal ligament",
+   "d": "位于椎管内、椎体和椎间盘的后面，比前纵韧带窄，限制脊柱过度前屈。椎间盘突出多发生在后纵韧带两侧薄弱处（后外侧）。这里只显示胸段。"
+  },
+  "flava": {
+   "zh": "黄韧带",
+   "en": "Ligamenta flava",
+   "d": "连于相邻两个椎弓板之间的韧带，由弹性纤维构成，呈黄色，参与围成椎管后壁。腰椎穿刺时针要穿过黄韧带才进入硬膜外隙。"
+  },
+  "intersp": {
+   "zh": "棘间韧带",
+   "en": "Interspinous ligaments",
+   "d": "连于相邻棘突之间的薄韧带，前接黄韧带，后续棘上韧带。"
+  },
+  "supsp_lig": {
+   "zh": "棘上韧带",
+   "en": "Supraspinous ligament",
+   "d": "连于各棘突尖端的纵行韧带，限制脊柱过度前屈。"
+  },
+  "radiate_r": {
+   "zh": "肋头辐状韧带（右）",
+   "en": "Radiate ligament of head of rib, right",
+   "d": "从肋头前面呈放射状连到相邻两个椎体和其间椎间盘的韧带，加强肋头关节。"
+  },
+  "radiate_l": {
+   "zh": "肋头辐状韧带（左）",
+   "en": "Radiate ligament of head of rib, left",
+   "d": "从肋头前面呈放射状连到相邻两个椎体和其间椎间盘的韧带，加强肋头关节。"
+  },
+  "intraart_r": {
+   "zh": "肋头关节内韧带（右）",
+   "en": "Intra-articular ligament of head of rib, right",
+   "d": "从肋头嵴连到椎间盘的短韧带，把肋头关节腔分为上下两部。第 1、11、12 肋头只与一个椎体相关节，没有这条韧带。"
+  },
+  "intraart_l": {
+   "zh": "肋头关节内韧带（左）",
+   "en": "Intra-articular ligament of head of rib, left",
+   "d": "从肋头嵴连到椎间盘的短韧带，把肋头关节腔分为上下两部。第 1、11、12 肋头只与一个椎体相关节，没有这条韧带。"
+  },
+  "costotr_r": {
+   "zh": "肋横突韧带（右）",
+   "en": "Costotransverse ligament, right",
+   "d": "连于肋颈和横突之间的韧带，加强肋横突关节。"
+  },
+  "costotr_l": {
+   "zh": "肋横突韧带（左）",
+   "en": "Costotransverse ligament, left",
+   "d": "连于肋颈和横突之间的韧带，加强肋横突关节。"
+  },
+  "eim_r": {
+   "zh": "肋间外膜（右）",
+   "en": "External intercostal membrane, right",
+   "d": "肋间外肌在肋软骨之间的部分被腱膜代替，叫肋间外膜，位于胸骨旁的肋间隙前部。"
+  },
+  "eim_l": {
+   "zh": "肋间外膜（左）",
+   "en": "External intercostal membrane, left",
+   "d": "肋间外肌在肋软骨之间的部分被腱膜代替，叫肋间外膜，位于胸骨旁的肋间隙前部。"
+  },
+  "iim_r": {
+   "zh": "肋间内膜（右）",
+   "en": "Internal intercostal membrane, right",
+   "d": "肋间内肌在肋角以后的部分被腱膜代替，叫肋间内膜，位于肋间隙后部、脊柱旁。"
+  },
+  "iim_l": {
+   "zh": "肋间内膜（左）",
+   "en": "Internal intercostal membrane, left",
+   "d": "肋间内肌在肋角以后的部分被腱膜代替，叫肋间内膜，位于肋间隙后部、脊柱旁。"
+  },
+  "disc_c7t1": {
+   "zh": "椎间盘 C7–T1",
+   "en": "Intervertebral disc C7-T1",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t1t2": {
+   "zh": "椎间盘 T1–T2",
+   "en": "Intervertebral disc T1-T2",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t2t3": {
+   "zh": "椎间盘 T2–T3",
+   "en": "Intervertebral disc T2-T3",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t3t4": {
+   "zh": "椎间盘 T3–T4",
+   "en": "Intervertebral disc T3-T4",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t4t5": {
+   "zh": "椎间盘 T4–T5",
+   "en": "Intervertebral disc T4-T5",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t5t6": {
+   "zh": "椎间盘 T5–T6",
+   "en": "Intervertebral disc T5-T6",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t6t7": {
+   "zh": "椎间盘 T6–T7",
+   "en": "Intervertebral disc T6-T7",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t7t8": {
+   "zh": "椎间盘 T7–T8",
+   "en": "Intervertebral disc T7-T8",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t8t9": {
+   "zh": "椎间盘 T8–T9",
+   "en": "Intervertebral disc T8-T9",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t9t10": {
+   "zh": "椎间盘 T9–T10",
+   "en": "Intervertebral disc T9-T10",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t10t11": {
+   "zh": "椎间盘 T10–T11",
+   "en": "Intervertebral disc T10-T11",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t11t12": {
+   "zh": "椎间盘 T11–T12",
+   "en": "Intervertebral disc T11-T12",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "disc_t12l1": {
+   "zh": "椎间盘 T12–L1",
+   "en": "Intervertebral disc T12-L1",
+   "d": "连于相邻两个椎体之间的纤维软骨盘，周围是同心环状的纤维环，中央是富有弹性的髓核。胸段椎间盘较薄，胸椎活动度小，椎间盘突出少见。"
+  },
+  "eic_r": {
+   "zh": "肋间外肌（右）",
+   "en": "External intercostal muscles, right",
+   "d": "位于肋间隙浅层，起自上位肋下缘，肌纤维斜向前下，止于下位肋上缘，前部在肋软骨间移行为肋间外膜。收缩时提肋，助吸气。受肋间神经支配。"
+  },
+  "eic_l": {
+   "zh": "肋间外肌（左）",
+   "en": "External intercostal muscles, left",
+   "d": "位于肋间隙浅层，起自上位肋下缘，肌纤维斜向前下，止于下位肋上缘，前部在肋软骨间移行为肋间外膜。收缩时提肋，助吸气。受肋间神经支配。"
+  },
+  "iic_r": {
+   "zh": "肋间内肌（右）",
+   "en": "Internal intercostal muscles, right",
+   "d": "位于肋间外肌深面，起自下位肋上缘，肌纤维斜向前上，与肋间外肌交叉，止于上位肋下缘，后部在肋角内侧移行为肋间内膜。收缩时降肋，助呼气。肋间后血管和肋间神经走行在它和肋间最内肌之间。"
+  },
+  "iic_l": {
+   "zh": "肋间内肌（左）",
+   "en": "Internal intercostal muscles, left",
+   "d": "位于肋间外肌深面，起自下位肋上缘，肌纤维斜向前上，与肋间外肌交叉，止于上位肋下缘，后部在肋角内侧移行为肋间内膜。收缩时降肋，助呼气。肋间后血管和肋间神经走行在它和肋间最内肌之间。"
+  },
+  "inic_r": {
+   "zh": "肋间最内肌（右）",
+   "en": "Innermost intercostal muscles, right",
+   "d": "位于肋间内肌深面，肌纤维方向与肋间内肌相同，只在肋间隙中部存在。肋间血管神经走在它和肋间内肌之间，所以它是区分肋间隙层次的标志。"
+  },
+  "inic_l": {
+   "zh": "肋间最内肌（左）",
+   "en": "Innermost intercostal muscles, left",
+   "d": "位于肋间内肌深面，肌纤维方向与肋间内肌相同，只在肋间隙中部存在。肋间血管神经走在它和肋间内肌之间，所以它是区分肋间隙层次的标志。"
+  },
+  "tth_r": {
+   "zh": "胸横肌（右）",
+   "en": "Transversus thoracis muscle, right",
+   "d": "位于胸前壁内面，起自胸骨体下部和剑突的内面，肌纤维向上外止于第 2–6 肋软骨。收缩时降肋，助呼气。胸廓内血管走在它的前面（浅面）。"
+  },
+  "tth_l": {
+   "zh": "胸横肌（左）",
+   "en": "Transversus thoracis muscle, left",
+   "d": "位于胸前壁内面，起自胸骨体下部和剑突的内面，肌纤维向上外止于第 2–6 肋软骨。收缩时降肋，助呼气。胸廓内血管走在它的前面（浅面）。"
+  },
+  "levcb_r": {
+   "zh": "肋提肌（短）（右）",
+   "en": "Levatores costarum breves, right",
+   "d": "起自第 7 颈椎到第 11 胸椎的横突，止于下一位肋的肋结节外侧，提肋。"
+  },
+  "levcb_l": {
+   "zh": "肋提肌（短）（左）",
+   "en": "Levatores costarum breves, left",
+   "d": "起自第 7 颈椎到第 11 胸椎的横突，止于下一位肋的肋结节外侧，提肋。"
+  },
+  "levcl_r": {
+   "zh": "肋提肌（长）（右）",
+   "en": "Levatores costarum longi, right",
+   "d": "起点同肋提肌短，越过一肋止于下面第二位肋。"
+  },
+  "levcl_l": {
+   "zh": "肋提肌（长）（左）",
+   "en": "Levatores costarum longi, left",
+   "d": "起点同肋提肌短，越过一肋止于下面第二位肋。"
+  },
+  "sps_r": {
+   "zh": "上后锯肌（右）",
+   "en": "Serratus posterior superior muscle, right",
+   "d": "位于菱形肌深面，起自第 6、7 颈椎和第 1、2 胸椎棘突，止于第 2–5 肋肋角外侧，提肋助吸气。"
+  },
+  "sps_l": {
+   "zh": "上后锯肌（左）",
+   "en": "Serratus posterior superior muscle, left",
+   "d": "位于菱形肌深面，起自第 6、7 颈椎和第 1、2 胸椎棘突，止于第 2–5 肋肋角外侧，提肋助吸气。"
+  },
+  "spi_r": {
+   "zh": "下后锯肌（右）",
+   "en": "Serratus posterior inferior muscle, right",
+   "d": "位于背阔肌中部深面，起自第 11、12 胸椎和第 1、2 腰椎棘突，止于第 9–12 肋外面，降肋助呼气。"
+  },
+  "spi_l": {
+   "zh": "下后锯肌（左）",
+   "en": "Serratus posterior inferior muscle, left",
+   "d": "位于背阔肌中部深面，起自第 11、12 胸椎和第 1、2 腰椎棘突，止于第 9–12 肋外面，降肋助呼气。"
+  },
+  "pmajc_r": {
+   "zh": "胸大肌锁骨部（右）",
+   "en": "Pectoralis major, clavicular head, right",
+   "d": "胸大肌的锁骨部，起自锁骨内侧半，与胸肋部之间有一浅沟。胸大肌止于肱骨大结节嵴，使肩关节内收、旋内和前屈。受胸内侧、外侧神经支配。"
+  },
+  "pmajc_l": {
+   "zh": "胸大肌锁骨部（左）",
+   "en": "Pectoralis major, clavicular head, left",
+   "d": "胸大肌的锁骨部，起自锁骨内侧半，与胸肋部之间有一浅沟。胸大肌止于肱骨大结节嵴，使肩关节内收、旋内和前屈。受胸内侧、外侧神经支配。"
+  },
+  "pmajs_r": {
+   "zh": "胸大肌胸肋部（右）",
+   "en": "Pectoralis major, sternocostal head, right",
+   "d": "胸大肌最大的一部分，起自胸骨前面和第 1–6 肋软骨。胸大肌固定上肢时可上提肋，助深吸气。"
+  },
+  "pmajs_l": {
+   "zh": "胸大肌胸肋部（左）",
+   "en": "Pectoralis major, sternocostal head, left",
+   "d": "胸大肌最大的一部分，起自胸骨前面和第 1–6 肋软骨。胸大肌固定上肢时可上提肋，助深吸气。"
+  },
+  "pmaja_r": {
+   "zh": "胸大肌腹部（右）",
+   "en": "Pectoralis major, abdominal part, right",
+   "d": "胸大肌最下的一部分，起自腹外斜肌腱膜（腹直肌鞘前层）。"
+  },
+  "pmaja_l": {
+   "zh": "胸大肌腹部（左）",
+   "en": "Pectoralis major, abdominal part, left",
+   "d": "胸大肌最下的一部分，起自腹外斜肌腱膜（腹直肌鞘前层）。"
+  },
+  "pmin_r": {
+   "zh": "胸小肌（右）",
+   "en": "Pectoralis minor muscle, right",
+   "d": "位于胸大肌深面，起自第 3–5 肋，止于肩胛骨喙突。拉肩胛骨向前下；肩胛骨固定时提肋助吸气。它把腋动脉分为三段：胸小肌上缘以上、后方和下缘以下。"
+  },
+  "pmin_l": {
+   "zh": "胸小肌（左）",
+   "en": "Pectoralis minor muscle, left",
+   "d": "位于胸大肌深面，起自第 3–5 肋，止于肩胛骨喙突。拉肩胛骨向前下；肩胛骨固定时提肋助吸气。它把腋动脉分为三段：胸小肌上缘以上、后方和下缘以下。"
+  },
+  "subcl_r": {
+   "zh": "锁骨下肌（右）",
+   "en": "Subclavius muscle, right",
+   "d": "位于锁骨和第 1 肋之间的小肌，拉锁骨向内下，稳定胸锁关节；锁骨骨折时它能缓冲断端对下方锁骨下血管的损伤。"
+  },
+  "subcl_l": {
+   "zh": "锁骨下肌（左）",
+   "en": "Subclavius muscle, left",
+   "d": "位于锁骨和第 1 肋之间的小肌，拉锁骨向内下，稳定胸锁关节；锁骨骨折时它能缓冲断端对下方锁骨下血管的损伤。"
+  },
+  "serra_r": {
+   "zh": "前锯肌（右）",
+   "en": "Serratus anterior muscle, right",
+   "d": "以肌齿起自第 1–8 或 9 肋外面，沿胸侧壁向后绕过胸廓，止于肩胛骨内侧缘和下角。拉肩胛骨向前并紧贴胸廓，使肩胛骨下角外旋助臂上举。受胸长神经支配，胸长神经损伤时出现“翼状肩”。"
+  },
+  "serra_l": {
+   "zh": "前锯肌（左）",
+   "en": "Serratus anterior muscle, left",
+   "d": "以肌齿起自第 1–8 或 9 肋外面，沿胸侧壁向后绕过胸廓，止于肩胛骨内侧缘和下角。拉肩胛骨向前并紧贴胸廓，使肩胛骨下角外旋助臂上举。受胸长神经支配，胸长神经损伤时出现“翼状肩”。"
+  },
+  "trapd_r": {
+   "zh": "斜方肌降部（右）",
+   "en": "Trapezius, descending part, right",
+   "d": "斜方肌上部（降部），起自上项线、枕外隆凸和项韧带，止于锁骨外侧 1/3。上提肩胛骨。斜方肌受副神经支配。"
+  },
+  "trapd_l": {
+   "zh": "斜方肌降部（左）",
+   "en": "Trapezius, descending part, left",
+   "d": "斜方肌上部（降部），起自上项线、枕外隆凸和项韧带，止于锁骨外侧 1/3。上提肩胛骨。斜方肌受副神经支配。"
+  },
+  "trapt_r": {
+   "zh": "斜方肌横部（右）",
+   "en": "Trapezius, transverse part, right",
+   "d": "斜方肌中部（横部），起自第 7 颈椎和上部胸椎棘突，止于肩峰和肩胛冈，使肩胛骨向脊柱靠拢。"
+  },
+  "trapt_l": {
+   "zh": "斜方肌横部（左）",
+   "en": "Trapezius, transverse part, left",
+   "d": "斜方肌中部（横部），起自第 7 颈椎和上部胸椎棘突，止于肩峰和肩胛冈，使肩胛骨向脊柱靠拢。"
+  },
+  "trapa_r": {
+   "zh": "斜方肌升部（右）",
+   "en": "Trapezius, ascending part, right",
+   "d": "斜方肌下部（升部），起自下部胸椎棘突，止于肩胛冈内侧，下降肩胛骨；上、下部同时收缩使肩胛骨上回旋。"
+  },
+  "trapa_l": {
+   "zh": "斜方肌升部（左）",
+   "en": "Trapezius, ascending part, left",
+   "d": "斜方肌下部（升部），起自下部胸椎棘突，止于肩胛冈内侧，下降肩胛骨；上、下部同时收缩使肩胛骨上回旋。"
+  },
+  "lat_r": {
+   "zh": "背阔肌（右）",
+   "en": "Latissimus dorsi muscle, right",
+   "d": "全身最大的阔肌，起自下 6 个胸椎棘突、全部腰椎棘突、骶正中嵴和髂嵴后部，部分肌纤维起自下 3–4 肋和肩胛骨下角，止于肱骨小结节嵴。使肩关节后伸、内收和旋内。受胸背神经支配。这里只显示到第一腰椎平面。"
+  },
+  "lat_l": {
+   "zh": "背阔肌（左）",
+   "en": "Latissimus dorsi muscle, left",
+   "d": "全身最大的阔肌，起自下 6 个胸椎棘突、全部腰椎棘突、骶正中嵴和髂嵴后部，部分肌纤维起自下 3–4 肋和肩胛骨下角，止于肱骨小结节嵴。使肩关节后伸、内收和旋内。受胸背神经支配。这里只显示到第一腰椎平面。"
+  },
+  "rmaj_r": {
+   "zh": "大菱形肌（右）",
+   "en": "Rhomboid major muscle, right",
+   "d": "位于斜方肌深面，起自第 1–4 胸椎棘突，止于肩胛骨内侧缘（肩胛冈以下）。使肩胛骨向内上并靠拢脊柱。受肩胛背神经支配。"
+  },
+  "rmaj_l": {
+   "zh": "大菱形肌（左）",
+   "en": "Rhomboid major muscle, left",
+   "d": "位于斜方肌深面，起自第 1–4 胸椎棘突，止于肩胛骨内侧缘（肩胛冈以下）。使肩胛骨向内上并靠拢脊柱。受肩胛背神经支配。"
+  },
+  "rmin_r": {
+   "zh": "小菱形肌（右）",
+   "en": "Rhomboid minor muscle, right",
+   "d": "位于大菱形肌上方，起自第 6、7 颈椎棘突，止于肩胛骨内侧缘上部（肩胛冈根部）。"
+  },
+  "rmin_l": {
+   "zh": "小菱形肌（左）",
+   "en": "Rhomboid minor muscle, left",
+   "d": "位于大菱形肌上方，起自第 6、7 颈椎棘突，止于肩胛骨内侧缘上部（肩胛冈根部）。"
+  },
+  "levsc_r": {
+   "zh": "肩胛提肌（右）",
+   "en": "Levator scapulae, right",
+   "d": "起自上 4 个颈椎横突，止于肩胛骨上角，上提肩胛骨。受肩胛背神经支配。这里只显示下部。"
+  },
+  "levsc_l": {
+   "zh": "肩胛提肌（左）",
+   "en": "Levator scapulae, left",
+   "d": "起自上 4 个颈椎横突，止于肩胛骨上角，上提肩胛骨。受肩胛背神经支配。这里只显示下部。"
+  },
+  "scm_r": {
+   "zh": "胸锁乳突肌（右）",
+   "en": "Sternocleidomastoid muscle, right",
+   "d": "起自胸骨柄前面和锁骨内侧端，两头会合斜向后上方，止于颞骨乳突。一侧收缩使头向同侧倾斜、面转向对侧；两侧收缩使头后仰。受副神经支配。这里只显示下部。"
+  },
+  "scm_l": {
+   "zh": "胸锁乳突肌（左）",
+   "en": "Sternocleidomastoid muscle, left",
+   "d": "起自胸骨柄前面和锁骨内侧端，两头会合斜向后上方，止于颞骨乳突。一侧收缩使头向同侧倾斜、面转向对侧；两侧收缩使头后仰。受副神经支配。这里只显示下部。"
+  },
+  "scala_r": {
+   "zh": "前斜角肌（右）",
+   "en": "Scalenus anterior muscle, right",
+   "d": "起自第 3–6 颈椎横突前结节，止于第 1 肋的前斜角肌结节。膈神经在它前面下行，锁骨下静脉在它前方、锁骨下动脉在它后方越过第 1 肋。"
+  },
+  "scala_l": {
+   "zh": "前斜角肌（左）",
+   "en": "Scalenus anterior muscle, left",
+   "d": "起自第 3–6 颈椎横突前结节，止于第 1 肋的前斜角肌结节。膈神经在它前面下行，锁骨下静脉在它前方、锁骨下动脉在它后方越过第 1 肋。"
+  },
+  "scalm_r": {
+   "zh": "中斜角肌（右）",
+   "en": "Scalenus medius muscle, right",
+   "d": "起自颈椎横突后结节，止于第 1 肋上面锁骨下动脉沟以后。前、中斜角肌与第 1 肋围成斜角肌间隙，锁骨下动脉和臂丛从这里穿出。"
+  },
+  "scalm_l": {
+   "zh": "中斜角肌（左）",
+   "en": "Scalenus medius muscle, left",
+   "d": "起自颈椎横突后结节，止于第 1 肋上面锁骨下动脉沟以后。前、中斜角肌与第 1 肋围成斜角肌间隙，锁骨下动脉和臂丛从这里穿出。"
+  },
+  "scalp_r": {
+   "zh": "后斜角肌（右）",
+   "en": "Scalenus posterior muscle, right",
+   "d": "起自第 5–7 颈椎横突后结节，止于第 2 肋。斜角肌在肋固定时屈颈，颈固定时上提第 1、2 肋助深吸气。"
+  },
+  "scalp_l": {
+   "zh": "后斜角肌（左）",
+   "en": "Scalenus posterior muscle, left",
+   "d": "起自第 5–7 颈椎横突后结节，止于第 2 肋。斜角肌在肋固定时屈颈，颈固定时上提第 1、2 肋助深吸气。"
+  },
+  "shy_r": {
+   "zh": "胸骨舌骨肌（右）",
+   "en": "Sternohyoid muscle, right",
+   "d": "舌骨下肌群之一，起自胸骨柄和锁骨内侧端后面，止于舌骨体，下降舌骨。受颈袢支配。"
+  },
+  "shy_l": {
+   "zh": "胸骨舌骨肌（左）",
+   "en": "Sternohyoid muscle, left",
+   "d": "舌骨下肌群之一，起自胸骨柄和锁骨内侧端后面，止于舌骨体，下降舌骨。受颈袢支配。"
+  },
+  "sthy_r": {
+   "zh": "胸骨甲状肌（右）",
+   "en": "Sternothyroid muscle, right",
+   "d": "位于胸骨舌骨肌深面，起自胸骨柄后面，止于甲状软骨斜线，下降喉。"
+  },
+  "sthy_l": {
+   "zh": "胸骨甲状肌（左）",
+   "en": "Sternothyroid muscle, left",
+   "d": "位于胸骨舌骨肌深面，起自胸骨柄后面，止于甲状软骨斜线，下降喉。"
+  },
+  "subsc_r": {
+   "zh": "肩胛下肌（右）",
+   "en": "Subscapularis muscle, right",
+   "d": "填满肩胛下窝，止于肱骨小结节，使肩关节内收和旋内。是肩袖（肌腱袖）的组成之一。"
+  },
+  "subsc_l": {
+   "zh": "肩胛下肌（左）",
+   "en": "Subscapularis muscle, left",
+   "d": "填满肩胛下窝，止于肱骨小结节，使肩关节内收和旋内。是肩袖（肌腱袖）的组成之一。"
+  },
+  "supsp_r": {
+   "zh": "冈上肌（右）",
+   "en": "Supraspinatus muscle, right",
+   "d": "位于冈上窝，经肩峰下方止于肱骨大结节上部，使肩关节外展。肩袖损伤最常累及它的肌腱。"
+  },
+  "supsp_l": {
+   "zh": "冈上肌（左）",
+   "en": "Supraspinatus muscle, left",
+   "d": "位于冈上窝，经肩峰下方止于肱骨大结节上部，使肩关节外展。肩袖损伤最常累及它的肌腱。"
+  },
+  "infsp_r": {
+   "zh": "冈下肌（右）",
+   "en": "Infraspinatus muscle, right",
+   "d": "位于冈下窝，止于肱骨大结节中部，使肩关节旋外，是肩袖的组成之一。"
+  },
+  "infsp_l": {
+   "zh": "冈下肌（左）",
+   "en": "Infraspinatus muscle, left",
+   "d": "位于冈下窝，止于肱骨大结节中部，使肩关节旋外，是肩袖的组成之一。"
+  },
+  "tmaj_r": {
+   "zh": "大圆肌（右）",
+   "en": "Teres major muscle, right",
+   "d": "起自肩胛骨下角背面，止于肱骨小结节嵴，使肩关节后伸、内收和旋内。"
+  },
+  "tmaj_l": {
+   "zh": "大圆肌（左）",
+   "en": "Teres major muscle, left",
+   "d": "起自肩胛骨下角背面，止于肱骨小结节嵴，使肩关节后伸、内收和旋内。"
+  },
+  "recta_r": {
+   "zh": "腹直肌（上部）（右）",
+   "en": "Rectus abdominis muscle (upper part), right",
+   "d": "位于腹前壁正中线两侧的腹直肌鞘内，起自耻骨联合和耻骨嵴，止于胸骨剑突和第 5–7 肋软骨前面。这里只显示上部，可见它在胸前壁下部的附着。"
+  },
+  "recta_l": {
+   "zh": "腹直肌（上部）（左）",
+   "en": "Rectus abdominis muscle (upper part), left",
+   "d": "位于腹前壁正中线两侧的腹直肌鞘内，起自耻骨联合和耻骨嵴，止于胸骨剑突和第 5–7 肋软骨前面。这里只显示上部，可见它在胸前壁下部的附着。"
+  },
+  "eao_r": {
+   "zh": "腹外斜肌（上部）（右）",
+   "en": "External abdominal oblique (upper part), right",
+   "d": "腹外侧壁最浅层的扁肌，以 8 个肌齿起自下 8 个肋外面，与前锯肌和背阔肌的肌齿交错。这里只显示上部。"
+  },
+  "eao_l": {
+   "zh": "腹外斜肌（上部）（左）",
+   "en": "External abdominal oblique (upper part), left",
+   "d": "腹外侧壁最浅层的扁肌，以 8 个肌齿起自下 8 个肋外面，与前锯肌和背阔肌的肌齿交错。这里只显示上部。"
+  },
+  "iliot_r": {
+   "zh": "胸髂肋肌（右）",
+   "en": "Iliocostalis thoracis muscle, right",
+   "d": "竖脊肌最外侧的一列（髂肋肌）的胸段，起自下 6 个肋，止于上 6 个肋的肋角。竖脊肌使脊柱后伸，是维持直立姿势的重要肌。受脊神经后支支配。"
+  },
+  "iliot_l": {
+   "zh": "胸髂肋肌（左）",
+   "en": "Iliocostalis thoracis muscle, left",
+   "d": "竖脊肌最外侧的一列（髂肋肌）的胸段，起自下 6 个肋，止于上 6 个肋的肋角。竖脊肌使脊柱后伸，是维持直立姿势的重要肌。受脊神经后支支配。"
+  },
+  "iliol_r": {
+   "zh": "腰髂肋肌（上部）（右）",
+   "en": "Iliocostalis lumborum (upper part), right",
+   "d": "髂肋肌的腰段，起自髂嵴和胸腰筋膜，止于下 6 个肋的肋角。这里只显示上部。"
+  },
+  "iliol_l": {
+   "zh": "腰髂肋肌（上部）（左）",
+   "en": "Iliocostalis lumborum (upper part), left",
+   "d": "髂肋肌的腰段，起自髂嵴和胸腰筋膜，止于下 6 个肋的肋角。这里只显示上部。"
+  },
+  "longt_r": {
+   "zh": "胸最长肌（右）",
+   "en": "Longissimus thoracis muscle, right",
+   "d": "竖脊肌中间一列（最长肌）的胸段，起自骶骨、腰椎和下位胸椎横突，止于胸、腰椎横突和肋。"
+  },
+  "longt_l": {
+   "zh": "胸最长肌（左）",
+   "en": "Longissimus thoracis muscle, left",
+   "d": "竖脊肌中间一列（最长肌）的胸段，起自骶骨、腰椎和下位胸椎横突，止于胸、腰椎横突和肋。"
+  },
+  "spint_r": {
+   "zh": "胸棘肌（右）",
+   "en": "Spinalis thoracis muscle, right",
+   "d": "竖脊肌最内侧一列（棘肌）的胸段，紧贴棘突两侧，连于棘突之间。"
+  },
+  "spint_l": {
+   "zh": "胸棘肌（左）",
+   "en": "Spinalis thoracis muscle, left",
+   "d": "竖脊肌最内侧一列（棘肌）的胸段，紧贴棘突两侧，连于棘突之间。"
+  },
+  "semist_r": {
+   "zh": "胸半棘肌（右）",
+   "en": "Semispinalis thoracis muscle, right",
+   "d": "横突棘肌最浅层的半棘肌的胸段，起自下位胸椎横突，跨过 4–6 个椎骨止于上位棘突。"
+  },
+  "semist_l": {
+   "zh": "胸半棘肌（左）",
+   "en": "Semispinalis thoracis muscle, left",
+   "d": "横突棘肌最浅层的半棘肌的胸段，起自下位胸椎横突，跨过 4–6 个椎骨止于上位棘突。"
+  },
+  "multit_r": {
+   "zh": "胸多裂肌（右）",
+   "en": "Multifidus thoracis muscle, right",
+   "d": "横突棘肌中层，跨过 2–4 个椎骨，从横突连到上位棘突，稳定椎骨间关节。"
+  },
+  "multit_l": {
+   "zh": "胸多裂肌（左）",
+   "en": "Multifidus thoracis muscle, left",
+   "d": "横突棘肌中层，跨过 2–4 个椎骨，从横突连到上位棘突，稳定椎骨间关节。"
+  },
+  "rot_r": {
+   "zh": "回旋肌（右）",
+   "en": "Rotatores, right",
+   "d": "横突棘肌最深层的小肌，从横突连到上一或二位椎骨的椎弓板根部，胸段最发达。"
+  },
+  "rot_l": {
+   "zh": "回旋肌（左）",
+   "en": "Rotatores, left",
+   "d": "横突棘肌最深层的小肌，从横突连到上一或二位椎骨的椎弓板根部，胸段最发达。"
+  },
+  "rsa": {
+   "zh": "右锁骨下动脉",
+   "en": "Right subclavian artery",
+   "d": "起自头臂干，经胸锁关节后方弓形向外，越过胸膜顶前方，穿斜角肌间隙，到第 1 肋外缘移行为腋动脉。以前斜角肌为界分为三段，主要分支有椎动脉、胸廓内动脉、甲状颈干和肋颈干。"
+  },
+  "rcca": {
+   "zh": "右颈总动脉",
+   "en": "Right common carotid artery",
+   "d": "起自头臂干，在胸锁关节后方上行入颈，到甲状软骨上缘平面分为颈内、颈外动脉。这里只显示下部。"
+  },
+  "verta_r": {
+   "zh": "椎动脉（右）",
+   "en": "Vertebral artery, right",
+   "d": "锁骨下动脉第一段的第一个分支，向上穿第 6 至第 1 颈椎横突孔，经枕骨大孔入颅，两侧合成基底动脉，供应脑和脊髓。这里只显示起始段。"
+  },
+  "verta_l": {
+   "zh": "椎动脉（左）",
+   "en": "Vertebral artery, left",
+   "d": "锁骨下动脉第一段的第一个分支，向上穿第 6 至第 1 颈椎横突孔，经枕骨大孔入颅，两侧合成基底动脉，供应脑和脊髓。这里只显示起始段。"
+  },
+  "tct_r": {
+   "zh": "甲状颈干（右）",
+   "en": "Thyrocervical trunk, right",
+   "d": "锁骨下动脉第一段的短干，在前斜角肌内侧缘发出，随即分为甲状腺下动脉、颈横动脉和肩胛上动脉。"
+  },
+  "tct_l": {
+   "zh": "甲状颈干（左）",
+   "en": "Thyrocervical trunk, left",
+   "d": "锁骨下动脉第一段的短干，在前斜角肌内侧缘发出，随即分为甲状腺下动脉、颈横动脉和肩胛上动脉。"
+  },
+  "ita_r": {
+   "zh": "甲状腺下动脉（右）",
+   "en": "Inferior thyroid artery, right",
+   "d": "甲状颈干的分支，沿前斜角肌内侧缘上行，到第 6 颈椎平面转向内下到甲状腺侧叶后面，与喉返神经交叉，甲状腺手术结扎时要注意。"
+  },
+  "ita_l": {
+   "zh": "甲状腺下动脉（左）",
+   "en": "Inferior thyroid artery, left",
+   "d": "甲状颈干的分支，沿前斜角肌内侧缘上行，到第 6 颈椎平面转向内下到甲状腺侧叶后面，与喉返神经交叉，甲状腺手术结扎时要注意。"
+  },
+  "tca_r": {
+   "zh": "颈横动脉（右）",
+   "en": "Transverse cervical artery, right",
+   "d": "甲状颈干的分支，向外横过前斜角肌和臂丛前方，分为浅支和深支。"
+  },
+  "tca_l": {
+   "zh": "颈横动脉（左）",
+   "en": "Transverse cervical artery, left",
+   "d": "甲状颈干的分支，向外横过前斜角肌和臂丛前方，分为浅支和深支。"
+  },
+  "tcas_r": {
+   "zh": "颈横动脉浅支（右）",
+   "en": "Superficial branch of transverse cervical artery, right",
+   "d": "颈横动脉的浅支，走在斜方肌深面，供应斜方肌。"
+  },
+  "tcas_l": {
+   "zh": "颈横动脉浅支（左）",
+   "en": "Superficial branch of transverse cervical artery, left",
+   "d": "颈横动脉的浅支，走在斜方肌深面，供应斜方肌。"
+  },
+  "tcad_r": {
+   "zh": "颈横动脉深支（肩胛背动脉）（右）",
+   "en": "Deep branch of transverse cervical artery, right",
+   "d": "颈横动脉的深支，又叫肩胛背动脉，沿肩胛骨内侧缘下行，走在菱形肌深面，参与肩胛动脉网。"
+  },
+  "tcad_l": {
+   "zh": "颈横动脉深支（肩胛背动脉）（左）",
+   "en": "Deep branch of transverse cervical artery, left",
+   "d": "颈横动脉的深支，又叫肩胛背动脉，沿肩胛骨内侧缘下行，走在菱形肌深面，参与肩胛动脉网。"
+  },
+  "ssa_r": {
+   "zh": "肩胛上动脉（右）",
+   "en": "Suprascapular artery, right",
+   "d": "甲状颈干的分支，向外经锁骨后方到肩胛上切迹，越过肩胛上横韧带到冈上窝和冈下窝，参与肩胛动脉网。"
+  },
+  "ssa_l": {
+   "zh": "肩胛上动脉（左）",
+   "en": "Suprascapular artery, left",
+   "d": "甲状颈干的分支，向外经锁骨后方到肩胛上切迹，越过肩胛上横韧带到冈上窝和冈下窝，参与肩胛动脉网。"
+  },
+  "cct_r": {
+   "zh": "肋颈干（右）",
+   "en": "Costocervical trunk, right",
+   "d": "锁骨下动脉的短干，向后越过胸膜顶，分为颈深动脉和最上肋间动脉。"
+  },
+  "cct_l": {
+   "zh": "肋颈干（左）",
+   "en": "Costocervical trunk, left",
+   "d": "锁骨下动脉的短干，向后越过胸膜顶，分为颈深动脉和最上肋间动脉。"
+  },
+  "dca_r": {
+   "zh": "颈深动脉（右）",
+   "en": "Deep cervical artery, right",
+   "d": "肋颈干的分支，向后上走在项部深肌之间，供应项部深肌。"
+  },
+  "dca_l": {
+   "zh": "颈深动脉（左）",
+   "en": "Deep cervical artery, left",
+   "d": "肋颈干的分支，向后上走在项部深肌之间，供应项部深肌。"
+  },
+  "sia_r": {
+   "zh": "最上肋间动脉（右）",
+   "en": "Supreme intercostal artery, right",
+   "d": "肋颈干的分支，在胸膜顶后方下行越过第 1、2 肋颈前方，发出第 1、2 肋间后动脉。"
+  },
+  "sia_l": {
+   "zh": "最上肋间动脉（左）",
+   "en": "Supreme intercostal artery, left",
+   "d": "肋颈干的分支，在胸膜顶后方下行越过第 1、2 肋颈前方，发出第 1、2 肋间后动脉。"
+  },
+  "pia1_r": {
+   "zh": "第一肋间后动脉（右）",
+   "en": "First posterior intercostal artery, right",
+   "d": "来自最上肋间动脉，走在第 1 肋间隙。"
+  },
+  "pia1_l": {
+   "zh": "第一肋间后动脉（左）",
+   "en": "First posterior intercostal artery, left",
+   "d": "来自最上肋间动脉，走在第 1 肋间隙。"
+  },
+  "pia2_r": {
+   "zh": "第二肋间后动脉（右）",
+   "en": "Second posterior intercostal artery, right",
+   "d": "来自最上肋间动脉，走在第 2 肋间隙。"
+  },
+  "pia2_l": {
+   "zh": "第二肋间后动脉（左）",
+   "en": "Second posterior intercostal artery, left",
+   "d": "来自最上肋间动脉，走在第 2 肋间隙。"
+  },
+  "pia_r": {
+   "zh": "第三至十一肋间后动脉（右）",
+   "en": "Posterior intercostal arteries (3rd–11th), right",
+   "d": "第 3–11 肋间后动脉直接起自胸主动脉后壁，走在相应肋间隙。在肋角以前走在肋沟内，与肋间后静脉和肋间神经伴行，自上而下依次是静脉、动脉、神经。前端与胸廓内动脉的肋间前支吻合。右侧的肋间后动脉较长，要越过椎体前方。"
+  },
+  "pia_l": {
+   "zh": "第三至十一肋间后动脉（左）",
+   "en": "Posterior intercostal arteries (3rd–11th), left",
+   "d": "第 3–11 肋间后动脉直接起自胸主动脉后壁，走在相应肋间隙。在肋角以前走在肋沟内，与肋间后静脉和肋间神经伴行，自上而下依次是静脉、动脉、神经。前端与胸廓内动脉的肋间前支吻合。右侧的肋间后动脉较长，要越过椎体前方。"
+  },
+  "subca_r": {
+   "zh": "肋下动脉（右）",
+   "en": "Subcostal artery, right",
+   "d": "最后一对胸主动脉壁支，走在第 12 肋下缘，进入腹壁。"
+  },
+  "subca_l": {
+   "zh": "肋下动脉（左）",
+   "en": "Subcostal artery, left",
+   "d": "最后一对胸主动脉壁支，走在第 12 肋下缘，进入腹壁。"
+  },
+  "itha_r": {
+   "zh": "胸廓内动脉（右）",
+   "en": "Internal thoracic artery, right",
+   "d": "起自锁骨下动脉第一段下壁，在第 1–6 肋软骨后方、胸骨外侧缘外约 1–2 cm 处下行，到第 6 肋间隙分为肌膈动脉和腹壁上动脉。沿途发出肋间前支、穿支和心包膈动脉。冠状动脉旁路手术常用它作为桥血管。"
+  },
+  "itha_l": {
+   "zh": "胸廓内动脉（左）",
+   "en": "Internal thoracic artery, left",
+   "d": "起自锁骨下动脉第一段下壁，在第 1–6 肋软骨后方、胸骨外侧缘外约 1–2 cm 处下行，到第 6 肋间隙分为肌膈动脉和腹壁上动脉。沿途发出肋间前支、穿支和心包膈动脉。冠状动脉旁路手术常用它作为桥血管。"
+  },
+  "mpa_r": {
+   "zh": "肌膈动脉（右）",
+   "en": "Musculophrenic artery, right",
+   "d": "胸廓内动脉的终支之一，沿肋弓后方向外下行，分布于下部肋间隙前部和膈。"
+  },
+  "mpa_l": {
+   "zh": "肌膈动脉（左）",
+   "en": "Musculophrenic artery, left",
+   "d": "胸廓内动脉的终支之一，沿肋弓后方向外下行，分布于下部肋间隙前部和膈。"
+  },
+  "sea_r": {
+   "zh": "腹壁上动脉（右）",
+   "en": "Superior epigastric artery, right",
+   "d": "胸廓内动脉的终支之一，穿膈进入腹直肌鞘，在腹直肌后面下行，与腹壁下动脉吻合。这里只显示上部。"
+  },
+  "sea_l": {
+   "zh": "腹壁上动脉（左）",
+   "en": "Superior epigastric artery, left",
+   "d": "胸廓内动脉的终支之一，穿膈进入腹直肌鞘，在腹直肌后面下行，与腹壁下动脉吻合。这里只显示上部。"
+  },
+  "supha": {
+   "zh": "膈上动脉",
+   "en": "Superior phrenic arteries",
+   "d": "胸主动脉下部发出的小支，分布于膈的上面后部。"
+  },
+  "infpha": {
+   "zh": "膈下动脉",
+   "en": "Inferior phrenic artery",
+   "d": "起自腹主动脉上端（或腹腔干），分布于膈下面。这里只显示上部。"
+  },
+  "axa_r": {
+   "zh": "腋动脉（右）",
+   "en": "Axillary artery, right",
+   "d": "锁骨下动脉越过第 1 肋外缘后改名腋动脉，到大圆肌下缘移行为肱动脉。以胸小肌为界分为三段：第一段发出胸上动脉，第二段发出胸肩峰动脉和胸外侧动脉，第三段发出肩胛下动脉和旋肱前、后动脉。"
+  },
+  "axa_l": {
+   "zh": "腋动脉（左）",
+   "en": "Axillary artery, left",
+   "d": "锁骨下动脉越过第 1 肋外缘后改名腋动脉，到大圆肌下缘移行为肱动脉。以胸小肌为界分为三段：第一段发出胸上动脉，第二段发出胸肩峰动脉和胸外侧动脉，第三段发出肩胛下动脉和旋肱前、后动脉。"
+  },
+  "taa_r": {
+   "zh": "胸肩峰动脉（右）",
+   "en": "Thoraco-acromial artery, right",
+   "d": "腋动脉第二段的短干，穿锁胸筋膜后分为胸肌支、肩峰支、三角肌支和锁骨支。"
+  },
+  "taa_l": {
+   "zh": "胸肩峰动脉（左）",
+   "en": "Thoraco-acromial artery, left",
+   "d": "腋动脉第二段的短干，穿锁胸筋膜后分为胸肌支、肩峰支、三角肌支和锁骨支。"
+  },
+  "taap_r": {
+   "zh": "胸肩峰动脉胸肌支（右）",
+   "en": "Pectoral branches of thoraco-acromial artery, right",
+   "d": "胸肩峰动脉的胸肌支，下行于胸大、小肌之间，供应这两块肌。"
+  },
+  "taap_l": {
+   "zh": "胸肩峰动脉胸肌支（左）",
+   "en": "Pectoral branches of thoraco-acromial artery, left",
+   "d": "胸肩峰动脉的胸肌支，下行于胸大、小肌之间，供应这两块肌。"
+  },
+  "lta_r": {
+   "zh": "胸外侧动脉（右）",
+   "en": "Lateral thoracic artery, right",
+   "d": "腋动脉第二段的分支，沿胸小肌下缘下行，走在前锯肌表面，供应前锯肌、胸大小肌和乳房外侧部，与胸长神经伴行。"
+  },
+  "lta_l": {
+   "zh": "胸外侧动脉（左）",
+   "en": "Lateral thoracic artery, left",
+   "d": "腋动脉第二段的分支，沿胸小肌下缘下行，走在前锯肌表面，供应前锯肌、胸大小肌和乳房外侧部，与胸长神经伴行。"
+  },
+  "subsa_r": {
+   "zh": "肩胛下动脉（右）",
+   "en": "Subscapular artery, right",
+   "d": "腋动脉第三段最大的分支，沿肩胛下肌下缘向后下行，分为旋肩胛动脉和胸背动脉。"
+  },
+  "subsa_l": {
+   "zh": "肩胛下动脉（左）",
+   "en": "Subscapular artery, left",
+   "d": "腋动脉第三段最大的分支，沿肩胛下肌下缘向后下行，分为旋肩胛动脉和胸背动脉。"
+  },
+  "csa_r": {
+   "zh": "旋肩胛动脉（右）",
+   "en": "Circumflex scapular artery, right",
+   "d": "肩胛下动脉的分支，向后穿三边孔到冈下窝，参与肩胛动脉网。"
+  },
+  "csa_l": {
+   "zh": "旋肩胛动脉（左）",
+   "en": "Circumflex scapular artery, left",
+   "d": "肩胛下动脉的分支，向后穿三边孔到冈下窝，参与肩胛动脉网。"
+  },
+  "tda_r": {
+   "zh": "胸背动脉（右）",
+   "en": "Thoracodorsal artery, right",
+   "d": "肩胛下动脉的延续，与胸背神经伴行进入背阔肌。"
+  },
+  "tda_l": {
+   "zh": "胸背动脉（左）",
+   "en": "Thoracodorsal artery, left",
+   "d": "肩胛下动脉的延续，与胸背神经伴行进入背阔肌。"
+  },
+  "rsv": {
+   "zh": "右锁骨下静脉",
+   "en": "Right subclavian vein",
+   "d": "腋静脉的延续，在第 1 肋外缘开始，经前斜角肌前方、锁骨后方向内，与颈内静脉在胸锁关节后方合成头臂静脉，汇合处的夹角叫静脉角，右侧有右淋巴导管注入。锁骨下静脉位置固定、管腔较粗，临床常在此行深静脉穿刺置管。"
+  },
+  "lsv": {
+   "zh": "左锁骨下静脉",
+   "en": "Left subclavian vein",
+   "d": "腋静脉的延续，在前斜角肌前方向内，与左颈内静脉在左胸锁关节后方合成左头臂静脉，左静脉角有胸导管注入。"
+  },
+  "ijv_r": {
+   "zh": "颈内静脉（右）",
+   "en": "Internal jugular vein, right",
+   "d": "颅内静脉血的主要回流途径，在颈动脉鞘内沿颈内动脉和颈总动脉外侧下行，到胸锁关节后方与锁骨下静脉合成头臂静脉。这里只显示下部。"
+  },
+  "ijv_l": {
+   "zh": "颈内静脉（左）",
+   "en": "Internal jugular vein, left",
+   "d": "颅内静脉血的主要回流途径，在颈动脉鞘内沿颈内动脉和颈总动脉外侧下行，到胸锁关节后方与锁骨下静脉合成头臂静脉。这里只显示下部。"
+  },
+  "ejv_r": {
+   "zh": "颈外静脉（右）",
+   "en": "External jugular vein, right",
+   "d": "颈部最大的浅静脉，沿胸锁乳突肌表面斜向下后，在锁骨中点上方穿深筋膜注入锁骨下静脉或静脉角。右心衰或上腔静脉回流受阻时可见颈外静脉怒张。这里只显示下部。"
+  },
+  "ejv_l": {
+   "zh": "颈外静脉（左）",
+   "en": "External jugular vein, left",
+   "d": "颈部最大的浅静脉，沿胸锁乳突肌表面斜向下后，在锁骨中点上方穿深筋膜注入锁骨下静脉或静脉角。右心衰或上腔静脉回流受阻时可见颈外静脉怒张。这里只显示下部。"
+  },
+  "ajv_r": {
+   "zh": "颈前静脉（右）",
+   "en": "Anterior jugular vein, right",
+   "d": "颈前正中线两侧的浅静脉，下行到胸骨上方，转向外经胸锁乳突肌深面注入颈外静脉或锁骨下静脉。两侧颈前静脉在胸骨上间隙内常有颈静脉弓相连，气管切开时要注意。"
+  },
+  "ajv_l": {
+   "zh": "颈前静脉（左）",
+   "en": "Anterior jugular vein, left",
+   "d": "颈前正中线两侧的浅静脉，下行到胸骨上方，转向外经胸锁乳突肌深面注入颈外静脉或锁骨下静脉。两侧颈前静脉在胸骨上间隙内常有颈静脉弓相连，气管切开时要注意。"
+  },
+  "vertv_r": {
+   "zh": "椎静脉（右）",
+   "en": "Vertebral vein, right",
+   "d": "伴椎动脉下行，出第 6 颈椎横突孔后注入头臂静脉。这里只显示下部。"
+  },
+  "vertv_l": {
+   "zh": "椎静脉（左）",
+   "en": "Vertebral vein, left",
+   "d": "伴椎动脉下行，出第 6 颈椎横突孔后注入头臂静脉。这里只显示下部。"
+  },
+  "ithv_r": {
+   "zh": "胸廓内静脉（右）",
+   "en": "Internal thoracic veins, right",
+   "d": "通常两条，伴胸廓内动脉上行，注入头臂静脉。"
+  },
+  "ithv_l": {
+   "zh": "胸廓内静脉（左）",
+   "en": "Internal thoracic veins, left",
+   "d": "通常两条，伴胸廓内动脉上行，注入头臂静脉。"
+  },
+  "mpv_r": {
+   "zh": "肌膈静脉（右）",
+   "en": "Musculophrenic veins, right",
+   "d": "伴肌膈动脉，注入胸廓内静脉。"
+  },
+  "mpv_l": {
+   "zh": "肌膈静脉（左）",
+   "en": "Musculophrenic veins, left",
+   "d": "伴肌膈动脉，注入胸廓内静脉。"
+  },
+  "sev_r": {
+   "zh": "腹壁上静脉（右）",
+   "en": "Superior epigastric veins, right",
+   "d": "伴腹壁上动脉，向上续于胸廓内静脉，是上、下腔静脉系之间的侧支通路之一。"
+  },
+  "sev_l": {
+   "zh": "腹壁上静脉（左）",
+   "en": "Superior epigastric veins, left",
+   "d": "伴腹壁上动脉，向上续于胸廓内静脉，是上、下腔静脉系之间的侧支通路之一。"
+  },
+  "hazy": {
+   "zh": "半奇静脉",
+   "en": "Hemi-azygos vein",
+   "d": "起自左腰升静脉，穿膈左脚入胸腔，沿脊柱左侧上行，收集左侧下部肋间后静脉、食管静脉和副半奇静脉的血液，约在第 8 胸椎高度经主动脉、食管和胸导管后方向右越过脊柱，注入奇静脉。"
+  },
+  "ahazy": {
+   "zh": "副半奇静脉",
+   "en": "Accessory hemi-azygos vein",
+   "d": "沿脊柱左侧下行，收集左侧中上部肋间后静脉的血液，注入半奇静脉或直接向右越过脊柱注入奇静脉。"
+  },
+  "lsiv": {
+   "zh": "左肋间上静脉",
+   "en": "Left superior intercostal vein",
+   "d": "收集左侧第 2、3（4）肋间后静脉的血液，向前越过主动脉弓左侧，注入左头臂静脉。"
+  },
+  "rsiv": {
+   "zh": "右肋间上静脉",
+   "en": "Right superior intercostal vein",
+   "d": "收集右侧第 2–4 肋间后静脉的血液，下行注入奇静脉。"
+  },
+  "lscv": {
+   "zh": "左肋下静脉",
+   "en": "Left subcostal vein",
+   "d": "伴左肋下动脉，注入半奇静脉。"
+  },
+  "rscv": {
+   "zh": "右肋下静脉",
+   "en": "Right subcostal vein",
+   "d": "伴右肋下动脉，注入奇静脉。"
+  },
+  "lalv": {
+   "zh": "左腰升静脉（上部）",
+   "en": "Left ascending lumbar vein (upper part)",
+   "d": "沿腰椎横突前方上行，连通腰静脉，向上穿膈续为半奇静脉。是上、下腔静脉系之间的侧支通路。这里只显示上部。"
+  },
+  "ralv": {
+   "zh": "右腰升静脉（上部）",
+   "en": "Right ascending lumbar vein (upper part)",
+   "d": "向上穿膈续为奇静脉。这里只显示上部。"
+  },
+  "rsphv": {
+   "zh": "右膈上静脉",
+   "en": "Right superior phrenic vein",
+   "d": "膈上面的小静脉，注入下腔静脉或奇静脉。"
+  },
+  "axv_r": {
+   "zh": "腋静脉（右）",
+   "en": "Axillary vein, right",
+   "d": "伴腋动脉，在大圆肌下缘由肱静脉延续而成，到第 1 肋外缘移行为锁骨下静脉。"
+  },
+  "axv_l": {
+   "zh": "腋静脉（左）",
+   "en": "Axillary vein, left",
+   "d": "伴腋动脉，在大圆肌下缘由肱静脉延续而成，到第 1 肋外缘移行为锁骨下静脉。"
+  },
+  "ltv_r": {
+   "zh": "胸外侧静脉（右）",
+   "en": "Lateral thoracic vein, right",
+   "d": "伴胸外侧动脉，收集胸外侧壁和乳房外侧部的血液，注入腋静脉。"
+  },
+  "ltv_l": {
+   "zh": "胸外侧静脉（左）",
+   "en": "Lateral thoracic vein, left",
+   "d": "伴胸外侧动脉，收集胸外侧壁和乳房外侧部的血液，注入腋静脉。"
+  },
+  "subsv_r": {
+   "zh": "肩胛下静脉（右）",
+   "en": "Subscapular vein, right",
+   "d": "伴肩胛下动脉，注入腋静脉。"
+  },
+  "subsv_l": {
+   "zh": "肩胛下静脉（左）",
+   "en": "Subscapular vein, left",
+   "d": "伴肩胛下动脉，注入腋静脉。"
+  },
+  "csv_r": {
+   "zh": "旋肩胛静脉（右）",
+   "en": "Circumflex scapular vein, right",
+   "d": "伴旋肩胛动脉，注入肩胛下静脉。"
+  },
+  "csv_l": {
+   "zh": "旋肩胛静脉（左）",
+   "en": "Circumflex scapular vein, left",
+   "d": "伴旋肩胛动脉，注入肩胛下静脉。"
+  },
+  "tdv_r": {
+   "zh": "胸背静脉（右）",
+   "en": "Thoracodorsal vein, right",
+   "d": "伴胸背动脉，注入肩胛下静脉。"
+  },
+  "tdv_l": {
+   "zh": "胸背静脉（左）",
+   "en": "Thoracodorsal vein, left",
+   "d": "伴胸背动脉，注入肩胛下静脉。"
+  },
+  "ssv_r": {
+   "zh": "肩胛上静脉（右）",
+   "en": "Suprascapular vein, right",
+   "d": "伴肩胛上动脉，注入颈外静脉或锁骨下静脉。"
+  },
+  "ssv_l": {
+   "zh": "肩胛上静脉（左）",
+   "en": "Suprascapular vein, left",
+   "d": "伴肩胛上动脉，注入颈外静脉或锁骨下静脉。"
+  },
+  "icn_r": {
+   "zh": "肋间神经（右）",
+   "en": "Intercostal nerves, right",
+   "d": "第 1–11 对胸神经前支走在相应肋间隙内，叫肋间神经；第 12 对叫肋下神经。在肋角以前走在肋沟内、肋间后血管的下方。上 6 对分布于胸壁肌和皮肤；下 5 对还越过肋弓进入腹壁，分布于腹肌和腹壁皮肤。胸神经前支在皮肤的分布呈节段性：第 2 肋间对胸骨角，第 4 对乳头，第 6 对剑突，第 8 对肋弓，第 10 对脐。"
+  },
+  "icn_l": {
+   "zh": "肋间神经（左）",
+   "en": "Intercostal nerves, left",
+   "d": "第 1–11 对胸神经前支走在相应肋间隙内，叫肋间神经；第 12 对叫肋下神经。在肋角以前走在肋沟内、肋间后血管的下方。上 6 对分布于胸壁肌和皮肤；下 5 对还越过肋弓进入腹壁，分布于腹肌和腹壁皮肤。胸神经前支在皮肤的分布呈节段性：第 2 肋间对胸骨角，第 4 对乳头，第 6 对剑突，第 8 对肋弓，第 10 对脐。"
+  },
+  "symt_r": {
+   "zh": "交感干（右）",
+   "en": "Sympathetic trunk, right",
+   "d": "位于脊柱两侧，由交感干神经节和节间支连成的串珠状结构，上自颅底下至尾骨。胸段贴在肋头前方，在胸膜外。"
+  },
+  "symt_l": {
+   "zh": "交感干（左）",
+   "en": "Sympathetic trunk, left",
+   "d": "位于脊柱两侧，由交感干神经节和节间支连成的串珠状结构，上自颅底下至尾骨。胸段贴在肋头前方，在胸膜外。"
+  },
+  "symg_r": {
+   "zh": "交感干神经节（右）",
+   "en": "Ganglia of sympathetic trunk, right",
+   "d": "胸交感干神经节一般 10–12 个，位于肋头前方。节前纤维经白交通支进入，节后纤维经灰交通支返回脊神经，或组成心丛、肺丛和内脏大、小神经。"
+  },
+  "symg_l": {
+   "zh": "交感干神经节（左）",
+   "en": "Ganglia of sympathetic trunk, left",
+   "d": "胸交感干神经节一般 10–12 个，位于肋头前方。节前纤维经白交通支进入，节后纤维经灰交通支返回脊神经，或组成心丛、肺丛和内脏大、小神经。"
+  },
+  "symn_r": {
+   "zh": "交感干的分支（内脏神经）（右）",
+   "en": "Sympathetic nerves, right",
+   "d": "交感干发出的分支，包括交通支以及由第 5–9 胸交感节和第 10–12 胸交感节穿出的节前纤维组成的内脏大、小神经，它们穿膈脚到腹腔神经节。"
+  },
+  "symn_l": {
+   "zh": "交感干的分支（内脏神经）（左）",
+   "en": "Sympathetic nerves, left",
+   "d": "交感干发出的分支，包括交通支以及由第 5–9 胸交感节和第 10–12 胸交感节穿出的节前纤维组成的内脏大、小神经，它们穿膈脚到腹腔神经节。"
+  },
+  "aroot_r": {
+   "zh": "脊神经前根（右）",
+   "en": "Anterior root of spinal nerve, right",
+   "d": "由脊髓前角运动神经元的轴突组成，在椎间孔附近与后根合成脊神经。"
+  },
+  "aroot_l": {
+   "zh": "脊神经前根（左）",
+   "en": "Anterior root of spinal nerve, left",
+   "d": "由脊髓前角运动神经元的轴突组成，在椎间孔附近与后根合成脊神经。"
+  },
+  "proot_r": {
+   "zh": "脊神经后根（右）",
+   "en": "Posterior root of spinal nerve, right",
+   "d": "由感觉纤维组成，在椎间孔附近膨大为脊神经节，再与前根合成脊神经。"
+  },
+  "proot_l": {
+   "zh": "脊神经后根（左）",
+   "en": "Posterior root of spinal nerve, left",
+   "d": "由感觉纤维组成，在椎间孔附近膨大为脊神经节，再与前根合成脊神经。"
+  },
+  "sgang_r": {
+   "zh": "脊神经节（右）",
+   "en": "Spinal ganglion, right",
+   "d": "脊神经后根上的膨大，含假单极感觉神经元的胞体，位于椎间孔内。"
+  },
+  "sgang_l": {
+   "zh": "脊神经节（左）",
+   "en": "Spinal ganglion, left",
+   "d": "脊神经后根上的膨大，含假单极感觉神经元的胞体，位于椎间孔内。"
+  },
+  "cord": {
+   "zh": "脊髓",
+   "en": "Spinal cord",
+   "d": "位于椎管内，上端在枕骨大孔处续于延髓，成人下端约平第一腰椎下缘。脊髓有 31 个节段；由于脊髓比脊柱短，胸段脊髓节段比相应椎骨高约 2 个节段（上胸段高 2、下胸段高 3）。这里只显示胸段。"
+  },
+  "dura": {
+   "zh": "硬脊膜",
+   "en": "Spinal dura mater",
+   "d": "包在脊髓外面的厚而坚韧的管状膜，与椎管壁之间是硬膜外隙（内有脂肪和椎内静脉丛，是硬膜外麻醉的注药部位）。这里只显示胸段。"
+  },
+  "bpr_r": {
+   "zh": "臂丛的根（右）",
+   "en": "Roots of brachial plexus, right",
+   "d": "臂丛由第 5–8 颈神经前支和第 1 胸神经前支大部组成，五个根在斜角肌间隙穿出。这里只显示下部。"
+  },
+  "bpr_l": {
+   "zh": "臂丛的根（左）",
+   "en": "Roots of brachial plexus, left",
+   "d": "臂丛由第 5–8 颈神经前支和第 1 胸神经前支大部组成，五个根在斜角肌间隙穿出。这里只显示下部。"
+  },
+  "bpts_r": {
+   "zh": "臂丛上干（右）",
+   "en": "Superior trunk of brachial plexus, right",
+   "d": "由第 5、6 颈神经前支合成，在锁骨上方走在中斜角肌前方。"
+  },
+  "bpts_l": {
+   "zh": "臂丛上干（左）",
+   "en": "Superior trunk of brachial plexus, left",
+   "d": "由第 5、6 颈神经前支合成，在锁骨上方走在中斜角肌前方。"
+  },
+  "bptm_r": {
+   "zh": "臂丛中干（右）",
+   "en": "Middle trunk of brachial plexus, right",
+   "d": "由第 7 颈神经前支单独延续而成。"
+  },
+  "bptm_l": {
+   "zh": "臂丛中干（左）",
+   "en": "Middle trunk of brachial plexus, left",
+   "d": "由第 7 颈神经前支单独延续而成。"
+  },
+  "bpti_r": {
+   "zh": "臂丛下干（右）",
+   "en": "Inferior trunk of brachial plexus, right",
+   "d": "由第 8 颈神经和第 1 胸神经前支合成，紧贴第 1 肋，位于锁骨下动脉后方。颈肋或第 1 肋异常可压迫它（胸廓出口综合征）。"
+  },
+  "bpti_l": {
+   "zh": "臂丛下干（左）",
+   "en": "Inferior trunk of brachial plexus, left",
+   "d": "由第 8 颈神经和第 1 胸神经前支合成，紧贴第 1 肋，位于锁骨下动脉后方。颈肋或第 1 肋异常可压迫它（胸廓出口综合征）。"
+  },
+  "bpdsa_r": {
+   "zh": "臂丛上干前股（右）",
+   "en": "Anterior division of superior trunk, right",
+   "d": "上干的前股，与中干前股合成外侧束。"
+  },
+  "bpdsa_l": {
+   "zh": "臂丛上干前股（左）",
+   "en": "Anterior division of superior trunk, left",
+   "d": "上干的前股，与中干前股合成外侧束。"
+  },
+  "bpdma_r": {
+   "zh": "臂丛中干前股（右）",
+   "en": "Anterior division of middle trunk, right",
+   "d": "中干的前股，与上干前股合成外侧束。"
+  },
+  "bpdma_l": {
+   "zh": "臂丛中干前股（左）",
+   "en": "Anterior division of middle trunk, left",
+   "d": "中干的前股，与上干前股合成外侧束。"
+  },
+  "bpdia_r": {
+   "zh": "臂丛下干前股（右）",
+   "en": "Anterior division of inferior trunk, right",
+   "d": "下干的前股，单独延续为内侧束。"
+  },
+  "bpdia_l": {
+   "zh": "臂丛下干前股（左）",
+   "en": "Anterior division of inferior trunk, left",
+   "d": "下干的前股，单独延续为内侧束。"
+  },
+  "bpdsp_r": {
+   "zh": "臂丛上干后股（右）",
+   "en": "Posterior division of superior trunk, right",
+   "d": "上干的后股，三个干的后股合成后束。"
+  },
+  "bpdsp_l": {
+   "zh": "臂丛上干后股（左）",
+   "en": "Posterior division of superior trunk, left",
+   "d": "上干的后股，三个干的后股合成后束。"
+  },
+  "bpdmp_r": {
+   "zh": "臂丛中干后股（右）",
+   "en": "Posterior division of middle trunk, right",
+   "d": "中干的后股，三个干的后股合成后束。"
+  },
+  "bpdmp_l": {
+   "zh": "臂丛中干后股（左）",
+   "en": "Posterior division of middle trunk, left",
+   "d": "中干的后股，三个干的后股合成后束。"
+  },
+  "bpdip_r": {
+   "zh": "臂丛下干后股（右）",
+   "en": "Posterior division of inferior trunk, right",
+   "d": "下干的后股，三个干的后股合成后束。"
+  },
+  "bpdip_l": {
+   "zh": "臂丛下干后股（左）",
+   "en": "Posterior division of inferior trunk, left",
+   "d": "下干的后股，三个干的后股合成后束。"
+  },
+  "bpcp_r": {
+   "zh": "臂丛后束（右）",
+   "en": "Posterior cord of brachial plexus, right",
+   "d": "由三个干的后股合成，位于腋动脉第二段后方，发出肩胛下神经、胸背神经、腋神经和桡神经。"
+  },
+  "bpcp_l": {
+   "zh": "臂丛后束（左）",
+   "en": "Posterior cord of brachial plexus, left",
+   "d": "由三个干的后股合成，位于腋动脉第二段后方，发出肩胛下神经、胸背神经、腋神经和桡神经。"
+  },
+  "ltn_r": {
+   "zh": "胸长神经（右）",
+   "en": "Long thoracic nerve, right",
+   "d": "起自臂丛的根（第 5–7 颈神经），沿前锯肌表面下行并支配它，与胸外侧动脉伴行。乳腺癌腋窝清扫时容易损伤，导致“翼状肩”。"
+  },
+  "ltn_l": {
+   "zh": "胸长神经（左）",
+   "en": "Long thoracic nerve, left",
+   "d": "起自臂丛的根（第 5–7 颈神经），沿前锯肌表面下行并支配它，与胸外侧动脉伴行。乳腺癌腋窝清扫时容易损伤，导致“翼状肩”。"
+  },
+  "mpn_r": {
+   "zh": "胸内侧神经（右）",
+   "en": "Medial pectoral nerve, right",
+   "d": "起自臂丛内侧束，穿胸小肌，支配胸小肌和胸大肌。"
+  },
+  "mpn_l": {
+   "zh": "胸内侧神经（左）",
+   "en": "Medial pectoral nerve, left",
+   "d": "起自臂丛内侧束，穿胸小肌，支配胸小肌和胸大肌。"
+  },
+  "lpn_r": {
+   "zh": "胸外侧神经（右）",
+   "en": "Lateral pectoral nerve, right",
+   "d": "起自臂丛外侧束，穿锁胸筋膜，主要支配胸大肌。"
+  },
+  "lpn_l": {
+   "zh": "胸外侧神经（左）",
+   "en": "Lateral pectoral nerve, left",
+   "d": "起自臂丛外侧束，穿锁胸筋膜，主要支配胸大肌。"
+  },
+  "tdn_r": {
+   "zh": "胸背神经（右）",
+   "en": "Thoracodorsal nerve, right",
+   "d": "起自臂丛后束，沿肩胛骨外侧缘伴胸背动脉下行，支配背阔肌。"
+  },
+  "tdn_l": {
+   "zh": "胸背神经（左）",
+   "en": "Thoracodorsal nerve, left",
+   "d": "起自臂丛后束，沿肩胛骨外侧缘伴胸背动脉下行，支配背阔肌。"
+  },
+  "subcn_r": {
+   "zh": "锁骨下肌神经（右）",
+   "en": "Nerve to subclavius, right",
+   "d": "起自臂丛上干，支配锁骨下肌。"
+  },
+  "subcn_l": {
+   "zh": "锁骨下肌神经（左）",
+   "en": "Nerve to subclavius, left",
+   "d": "起自臂丛上干，支配锁骨下肌。"
+  },
+  "dsn_r": {
+   "zh": "肩胛背神经（右）",
+   "en": "Dorsal scapular nerve, right",
+   "d": "起自第 5 颈神经前支，穿中斜角肌向后，沿肩胛骨内侧缘下行，支配菱形肌和肩胛提肌。"
+  },
+  "dsn_l": {
+   "zh": "肩胛背神经（左）",
+   "en": "Dorsal scapular nerve, left",
+   "d": "起自第 5 颈神经前支，穿中斜角肌向后，沿肩胛骨内侧缘下行，支配菱形肌和肩胛提肌。"
+  },
+  "ssn_r": {
+   "zh": "肩胛上神经（右）",
+   "en": "Suprascapular nerve, right",
+   "d": "起自臂丛上干，向后经肩胛上切迹（肩胛上横韧带下方）进入冈上窝，再绕肩胛冈外侧缘进入冈下窝，支配冈上肌和冈下肌。"
+  },
+  "ssn_l": {
+   "zh": "肩胛上神经（左）",
+   "en": "Suprascapular nerve, left",
+   "d": "起自臂丛上干，向后经肩胛上切迹（肩胛上横韧带下方）进入冈上窝，再绕肩胛冈外侧缘进入冈下窝，支配冈上肌和冈下肌。"
+  },
+  "usn_r": {
+   "zh": "肩胛下神经（上支）（右）",
+   "en": "Upper subscapular nerve, right",
+   "d": "起自臂丛后束，支配肩胛下肌上部。"
+  },
+  "usn_l": {
+   "zh": "肩胛下神经（上支）（左）",
+   "en": "Upper subscapular nerve, left",
+   "d": "起自臂丛后束，支配肩胛下肌上部。"
+  },
+  "lsn_r": {
+   "zh": "肩胛下神经（下支）（右）",
+   "en": "Lower subscapular nerve, right",
+   "d": "起自臂丛后束，支配肩胛下肌下部和大圆肌。"
+  },
+  "lsn_l": {
+   "zh": "肩胛下神经（下支）（左）",
+   "en": "Lower subscapular nerve, left",
+   "d": "起自臂丛后束，支配肩胛下肌下部和大圆肌。"
+  },
+  "ln_bc": {
+   "zh": "头臂淋巴结",
+   "en": "Brachiocephalic nodes",
+   "d": "位于头臂静脉和主动脉弓前方的纵隔前淋巴结，收纳胸腺、心包、纵隔胸膜等处的淋巴。"
+  },
+  "ln_tbs": {
+   "zh": "气管支气管上淋巴结",
+   "en": "Superior tracheobronchial nodes",
+   "d": "位于气管杈上方两侧，收纳肺门淋巴结的输出管。"
+  },
+  "ln_tbi": {
+   "zh": "气管支气管下淋巴结（隆嵴下淋巴结）",
+   "en": "Inferior tracheobronchial (subcarinal) nodes",
+   "d": "位于气管杈下方，又叫隆嵴下淋巴结，收纳两肺下叶和支气管的淋巴，肺癌转移常累及，肿大时可使气管杈角度增大。"
+  },
+  "ln_pt": {
+   "zh": "气管旁淋巴结",
+   "en": "Paratracheal nodes",
+   "d": "沿气管两侧排列，收纳气管支气管淋巴结的输出管，其输出管参与组成支气管纵隔干。"
+  },
+  "ln_ip": {
+   "zh": "肺淋巴结",
+   "en": "Intrapulmonary nodes",
+   "d": "位于肺内肺叶支气管和肺段支气管的分叉处，输出管注入支气管肺门淋巴结（肺门淋巴结）。"
+  },
+  "ln_jo": {
+   "zh": "食管旁淋巴结",
+   "en": "Juxta-oesophageal nodes",
+   "d": "沿食管两侧排列的纵隔后淋巴结，收纳食管胸段的淋巴。"
+  },
+  "ln_pv": {
+   "zh": "椎前淋巴结",
+   "en": "Prevertebral nodes",
+   "d": "位于椎体前方的纵隔后淋巴结。"
+  },
+  "ln_lpc": {
+   "zh": "心包外侧淋巴结",
+   "en": "Lateral pericardial nodes",
+   "d": "位于心包外侧、膈神经旁。"
+  },
+  "ln_ppc": {
+   "zh": "心包前淋巴结",
+   "en": "Prepericardial nodes",
+   "d": "位于心包前方。"
+  },
+  "ln_ps_r": {
+   "zh": "胸骨旁淋巴结（右）",
+   "en": "Parasternal nodes, right",
+   "d": "沿胸廓内血管排列，收纳胸前壁、乳房内侧部和膈的淋巴。乳腺内侧部的癌可以转移到这里。"
+  },
+  "ln_ps_l": {
+   "zh": "胸骨旁淋巴结（左）",
+   "en": "Parasternal nodes, left",
+   "d": "沿胸廓内血管排列，收纳胸前壁、乳房内侧部和膈的淋巴。乳腺内侧部的癌可以转移到这里。"
+  },
+  "ln_ic_r": {
+   "zh": "肋间淋巴结（右）",
+   "en": "Intercostal nodes, right",
+   "d": "位于肋间隙后部、肋头附近，收纳胸后壁的淋巴，输出管注入胸导管。"
+  },
+  "ln_ic_l": {
+   "zh": "肋间淋巴结（左）",
+   "en": "Intercostal nodes, left",
+   "d": "位于肋间隙后部、肋头附近，收纳胸后壁的淋巴，输出管注入胸导管。"
+  },
+  "ln_sd": {
+   "zh": "膈上淋巴结",
+   "en": "Superior diaphragmatic nodes",
+   "d": "位于膈的上面，收纳膈和肝上面的淋巴。"
+  },
+  "ln_az": {
+   "zh": "奇静脉弓淋巴结",
+   "en": "Node of arch of azygos vein",
+   "d": "位于奇静脉弓旁的纵隔淋巴结。"
+  },
+  "ln_la": {
+   "zh": "动脉韧带淋巴结",
+   "en": "Node of ligamentum arteriosum",
+   "d": "位于动脉韧带旁，左喉返神经附近，肿大时可压迫左喉返神经。"
+  },
+  "ln_scl_r": {
+   "zh": "锁骨上淋巴结（右）",
+   "en": "Supraclavicular nodes, right",
+   "d": "颈外侧下深淋巴结中沿锁骨下动脉和臂丛排列的一群。左锁骨上淋巴结（Virchow 淋巴结）位于胸导管注入左静脉角处附近，胃癌、食管癌等可经胸导管转移到这里。"
+  },
+  "ln_scl_l": {
+   "zh": "锁骨上淋巴结（左）",
+   "en": "Supraclavicular nodes, left",
+   "d": "颈外侧下深淋巴结中沿锁骨下动脉和臂丛排列的一群。左锁骨上淋巴结（Virchow 淋巴结）位于胸导管注入左静脉角处附近，胃癌、食管癌等可经胸导管转移到这里。"
+  },
+  "ln_dlc_r": {
+   "zh": "颈外侧下深淋巴结（右）",
+   "en": "Inferior deep lateral cervical nodes, right",
+   "d": "沿颈内静脉下段排列，其输出管合成颈干。"
+  },
+  "ln_dlc_l": {
+   "zh": "颈外侧下深淋巴结（左）",
+   "en": "Inferior deep lateral cervical nodes, left",
+   "d": "沿颈内静脉下段排列，其输出管合成颈干。"
+  },
+  "ln_icl_r": {
+   "zh": "锁骨下淋巴结（右）",
+   "en": "Infraclavicular nodes, right",
+   "d": "位于锁骨下、三角肌胸大肌间沟内，收纳上肢浅淋巴管，输出管注入腋尖淋巴结。"
+  },
+  "ln_icl_l": {
+   "zh": "锁骨下淋巴结（左）",
+   "en": "Infraclavicular nodes, left",
+   "d": "位于锁骨下、三角肌胸大肌间沟内，收纳上肢浅淋巴管，输出管注入腋尖淋巴结。"
+  },
+  "ln_ipc_r": {
+   "zh": "胸肌间淋巴结（右）",
+   "en": "Interpectoral nodes, right",
+   "d": "位于胸大、小肌之间，乳腺癌可经此转移。"
+  },
+  "ln_ipc_l": {
+   "zh": "胸肌间淋巴结（左）",
+   "en": "Interpectoral nodes, left",
+   "d": "位于胸大、小肌之间，乳腺癌可经此转移。"
+  },
+  "ln_axa_r": {
+   "zh": "腋尖淋巴结（右）",
+   "en": "Apical axillary nodes, right",
+   "d": "腋淋巴结的尖群，沿腋静脉近段排列，收纳其他各群腋淋巴结的输出管，输出管组成锁骨下干。乳腺癌根治术要清扫到这一群。"
+  },
+  "ln_axa_l": {
+   "zh": "腋尖淋巴结（左）",
+   "en": "Apical axillary nodes, left",
+   "d": "腋淋巴结的尖群，沿腋静脉近段排列，收纳其他各群腋淋巴结的输出管，输出管组成锁骨下干。乳腺癌根治术要清扫到这一群。"
+  },
+  "ln_axc_r": {
+   "zh": "中央淋巴结（腋淋巴结）（右）",
+   "en": "Central axillary nodes, right",
+   "d": "腋淋巴结的中央群，位于腋窝中央的脂肪组织内，是腋淋巴结最大的一群，临床上最容易摸到。"
+  },
+  "ln_axc_l": {
+   "zh": "中央淋巴结（腋淋巴结）（左）",
+   "en": "Central axillary nodes, left",
+   "d": "腋淋巴结的中央群，位于腋窝中央的脂肪组织内，是腋淋巴结最大的一群，临床上最容易摸到。"
+  },
+  "ln_axp_r": {
+   "zh": "胸肌淋巴结（腋淋巴结前群）（右）",
+   "en": "Anterior (pectoral) axillary nodes, right",
+   "d": "腋淋巴结的胸肌群（前群），沿胸外侧血管排列在胸小肌下缘，收纳乳房大部分和胸前外侧壁的淋巴。乳腺癌最先转移到这一群。"
+  },
+  "ln_axp_l": {
+   "zh": "胸肌淋巴结（腋淋巴结前群）（左）",
+   "en": "Anterior (pectoral) axillary nodes, left",
+   "d": "腋淋巴结的胸肌群（前群），沿胸外侧血管排列在胸小肌下缘，收纳乳房大部分和胸前外侧壁的淋巴。乳腺癌最先转移到这一群。"
+  },
+  "thyroid": {
+   "zh": "甲状腺",
+   "en": "Thyroid gland",
+   "d": "呈 H 形，由左右两个侧叶和中间的峡部组成，峡部多位于第 2–4 气管软骨环前方。借筋膜固定于喉和气管，吞咽时随喉上下移动。"
+  },
+  "phren_r": {
+   "zh": "膈神经（右）",
+   "en": "Phrenic nerve, right",
+   "d": "由第 3–5 颈神经前支组成，是颈丛最重要的分支。在前斜角肌前面下行，经锁骨下动、静脉之间入胸腔。右膈神经沿右头臂静脉、上腔静脉和右心房外侧的心包下行；左膈神经经主动脉弓左前方、沿左心室表面的心包下行。两侧都经肺根前方，与心包膈血管伴行，到膈。运动纤维支配膈，感觉纤维分布于胸膜、心包和膈下面的腹膜，右侧还到肝胆。这份数据没有它：这里按前斜角肌、锁骨下血管、上腔静脉（主动脉弓）和心包的位置画出示意走行。"
+  },
+  "phren_l": {
+   "zh": "膈神经（左）",
+   "en": "Phrenic nerve, left",
+   "d": "由第 3–5 颈神经前支组成，是颈丛最重要的分支。在前斜角肌前面下行，经锁骨下动、静脉之间入胸腔。右膈神经沿右头臂静脉、上腔静脉和右心房外侧的心包下行；左膈神经经主动脉弓左前方、沿左心室表面的心包下行。两侧都经肺根前方，与心包膈血管伴行，到膈。运动纤维支配膈，感觉纤维分布于胸膜、心包和膈下面的腹膜，右侧还到肝胆。这份数据没有它：这里按前斜角肌、锁骨下血管、上腔静脉（主动脉弓）和心包的位置画出示意走行。"
+  },
+  "rln_r": {
+   "zh": "喉返神经（右）",
+   "en": "Recurrent laryngeal nerve, right",
+   "d": "迷走神经在胸部的分支。右喉返神经在右锁骨下动脉前方由右迷走神经发出，向下后勾绕右锁骨下动脉；左喉返神经在主动脉弓前方由左迷走神经发出，向下后勾绕主动脉弓（在动脉韧带后方）。两侧都上行于气管与食管之间的沟内，入喉支配除环甲肌以外的喉肌。左喉返神经行程长，主动脉弓动脉瘤、肺门淋巴结肿大和左心房扩大都可能压迫它引起声音嘶哑。这份数据没有它：这里按迷走神经、主动脉弓（右锁骨下动脉）和气管食管沟画出示意走行。"
+  },
+  "rln_l": {
+   "zh": "喉返神经（左）",
+   "en": "Recurrent laryngeal nerve, left",
+   "d": "迷走神经在胸部的分支。右喉返神经在右锁骨下动脉前方由右迷走神经发出，向下后勾绕右锁骨下动脉；左喉返神经在主动脉弓前方由左迷走神经发出，向下后勾绕主动脉弓（在动脉韧带后方）。两侧都上行于气管与食管之间的沟内，入喉支配除环甲肌以外的喉肌。左喉返神经行程长，主动脉弓动脉瘤、肺门淋巴结肿大和左心房扩大都可能压迫它引起声音嘶哑。这份数据没有它：这里按迷走神经、主动脉弓（右锁骨下动脉）和气管食管沟画出示意走行。"
+  },
+  "tduct": {
+   "zh": "胸导管",
+   "en": "Thoracic duct",
+   "d": "全身最大的淋巴管，长约 30–40 cm。起自第一腰椎前方的乳糜池，经膈的主动脉裂孔入胸腔，在食管后方、胸主动脉和奇静脉之间上行，到第 5 胸椎高度斜向左侧，沿食管左侧上行出胸廓上口，在颈根部弓形向外，注入左静脉角。收纳下半身和左侧上半身（约全身 3/4）的淋巴。这份数据没有它：这里按胸主动脉、奇静脉、食管和左静脉角的位置画出示意走行。"
+  },
+  "platy_r": {
+   "zh": "颈阔肌（右）",
+   "en": "Platysma, right",
+   "d": "位于颈前外侧部的浅筋膜内，是皮肌，起自胸大肌和三角肌表面的筋膜，向上止于口角和下颌骨下缘。收缩时拉口角向下，并使颈部皮肤出现皱褶。受面神经颈支支配。这里只显示下部。"
+  },
+  "platy_l": {
+   "zh": "颈阔肌（左）",
+   "en": "Platysma, left",
+   "d": "位于颈前外侧部的浅筋膜内，是皮肌，起自胸大肌和三角肌表面的筋膜，向上止于口角和下颌骨下缘。收缩时拉口角向下，并使颈部皮肤出现皱褶。受面神经颈支支配。这里只显示下部。"
+  },
+  "omohy_r": {
+   "zh": "肩胛舌骨肌（右）",
+   "en": "Omohyoid muscle, right",
+   "d": "舌骨下肌群之一，有上、下两个肌腹。下腹起自肩胛骨上缘，向前上经胸锁乳突肌深面，借中间腱固定于锁骨；上腹止于舌骨体。下腹把颈外侧区分为枕三角和锁骨上三角。这里只显示下部。"
+  },
+  "omohy_l": {
+   "zh": "肩胛舌骨肌（左）",
+   "en": "Omohyoid muscle, left",
+   "d": "舌骨下肌群之一，有上、下两个肌腹。下腹起自肩胛骨上缘，向前上经胸锁乳突肌深面，借中间腱固定于锁骨；上腹止于舌骨体。下腹把颈外侧区分为枕三角和锁骨上三角。这里只显示下部。"
+  },
+  "lcolli_r": {
+   "zh": "颈长肌（右）",
+   "en": "Longus colli muscle, right",
+   "d": "椎前肌之一，贴在第 1 胸椎到寰椎的椎体前面，屈颈。位于胸廓上口的后部，交感干和椎血管位于它的外侧。"
+  },
+  "lcolli_l": {
+   "zh": "颈长肌（左）",
+   "en": "Longus colli muscle, left",
+   "d": "椎前肌之一，贴在第 1 胸椎到寰椎的椎体前面，屈颈。位于胸廓上口的后部，交感干和椎血管位于它的外侧。"
+  },
+  "accn_r": {
+   "zh": "副神经（右）",
+   "en": "Accessory nerve (XI), right",
+   "d": "第 XI 对脑神经，出颅后经颈外侧区（枕三角）斜向后下，走在肩胛提肌表面，进入斜方肌深面，支配胸锁乳突肌和斜方肌。颈外侧区淋巴结活检时容易损伤，导致耸肩无力。这里只显示下部。"
+  },
+  "accn_l": {
+   "zh": "副神经（左）",
+   "en": "Accessory nerve (XI), left",
+   "d": "第 XI 对脑神经，出颅后经颈外侧区（枕三角）斜向后下，走在肩胛提肌表面，进入斜方肌深面，支配胸锁乳突肌和斜方肌。颈外侧区淋巴结活检时容易损伤，导致耸肩无力。这里只显示下部。"
+  },
+  "axn_r": {
+   "zh": "腋神经（右）",
+   "en": "Axillary nerve, right",
+   "d": "起自臂丛后束，与旋肱后血管一起穿四边孔，绕肱骨外科颈后方，支配三角肌和小圆肌。肱骨外科颈骨折可损伤腋神经，导致三角肌瘫痪、肩部变平。这里只显示起始段。"
+  },
+  "axn_l": {
+   "zh": "腋神经（左）",
+   "en": "Axillary nerve, left",
+   "d": "起自臂丛后束，与旋肱后血管一起穿四边孔，绕肱骨外科颈后方，支配三角肌和小圆肌。肱骨外科颈骨折可损伤腋神经，导致三角肌瘫痪、肩部变平。这里只显示起始段。"
+  },
+  "hornA": {
+   "zh": "脊髓灰质前角",
+   "en": "Anterior horn of spinal cord",
+   "d": "脊髓灰质的前部，含运动神经元，发出的纤维组成脊神经前根，支配骨骼肌。胸段灰质还有侧角（交感神经节前神经元）。用切面才看得见。"
+  },
+  "hornP": {
+   "zh": "脊髓灰质后角",
+   "en": "Posterior horn of spinal cord",
+   "d": "脊髓灰质的后部，接受脊神经后根传入的感觉纤维。用切面才看得见。"
+  },
+  "thycart": {
+   "zh": "甲状软骨",
+   "en": "Thyroid cartilage",
+   "d": "喉软骨中最大的一块，由左右两块方形软骨板在前方会合，形成前角，上端向前突出叫喉结（成年男性明显）。"
+  },
+  "cricoid": {
+   "zh": "环状软骨",
+   "en": "Cricoid cartilage",
+   "d": "喉软骨中唯一完整的软骨环，前部低窄（环状软骨弓），后部高宽（环状软骨板）。平对第 6 颈椎，是颈部重要的体表标志，也是喉和气管、咽和食管的分界。"
+  },
+  "c6": {
+   "zh": "第六颈椎",
+   "en": "Vertebra C6",
+   "d": "第六颈椎，横突前结节特别大，叫颈动脉结节，颈总动脉在它前方经过，头面部出血时可在此压迫颈总动脉止血。平对环状软骨。"
+  },
+  "ln_ptc": {
+   "zh": "颈部气管旁淋巴结",
+   "en": "Paratracheal cervical nodes",
+   "d": "沿颈部气管两侧排列，收纳喉、甲状腺、气管和食管的淋巴。喉返神经旁的淋巴结。"
+  },
+  "ln_pre_r": {
+   "zh": "气管前淋巴结（右）",
+   "en": "Pretracheal nodes, right",
+   "d": "位于气管颈部前面。"
+  },
+  "ln_pre_l": {
+   "zh": "气管前淋巴结（左）",
+   "en": "Pretracheal nodes, left",
+   "d": "位于气管颈部前面。"
+  },
+  "ln_aij_r": {
+   "zh": "颈前下深淋巴结（右）",
+   "en": "Anterior inferior jugular nodes, right",
+   "d": "颈内静脉下段前面的颈外侧深淋巴结。"
+  },
+  "ln_aij_l": {
+   "zh": "颈前下深淋巴结（左）",
+   "en": "Anterior inferior jugular nodes, left",
+   "d": "颈内静脉下段前面的颈外侧深淋巴结。"
+  },
+  "fas_pec_r": {
+   "zh": "胸肌筋膜（右）",
+   "en": "Pectoral fascia, right",
+   "d": "覆盖胸大肌表面的深筋膜，向上附着于锁骨，向内附着于胸骨，向下外续于腹壁和腋窝的筋膜。乳房就位于它浅面的浅筋膜内，二者之间有乳房后间隙。乳腺癌侵及胸肌筋膜时乳房固定于胸壁。"
+  },
+  "fas_pec_l": {
+   "zh": "胸肌筋膜（左）",
+   "en": "Pectoral fascia, left",
+   "d": "覆盖胸大肌表面的深筋膜，向上附着于锁骨，向内附着于胸骨，向下外续于腹壁和腋窝的筋膜。乳房就位于它浅面的浅筋膜内，二者之间有乳房后间隙。乳腺癌侵及胸肌筋膜时乳房固定于胸壁。"
+  },
+  "fas_cp_r": {
+   "zh": "锁胸筋膜（右）",
+   "en": "Clavipectoral fascia, right",
+   "d": "位于锁骨下肌、胸小肌和喙突之间的深筋膜，在胸大肌深面。有头静脉、胸肩峰血管和胸外侧神经穿过。"
+  },
+  "fas_cp_l": {
+   "zh": "锁胸筋膜（左）",
+   "en": "Clavipectoral fascia, left",
+   "d": "位于锁骨下肌、胸小肌和喙突之间的深筋膜，在胸大肌深面。有头静脉、胸肩峰血管和胸外侧神经穿过。"
+  },
+  "fas_dia": {
+   "zh": "膈筋膜",
+   "en": "Diaphragmatic fascia",
+   "d": "覆盖膈上面的筋膜，是胸内筋膜的一部分。"
+  },
+  "fas_tlp_r": {
+   "zh": "胸腰筋膜后层（右）",
+   "en": "Posterior layer of thoracolumbar fascia, right",
+   "d": "胸腰筋膜的后层，覆盖在竖脊肌后面，向内附着于胸、腰椎棘突和棘上韧带，向下附着于髂嵴，是背阔肌的起始腱膜。"
+  },
+  "fas_tlp_l": {
+   "zh": "胸腰筋膜后层（左）",
+   "en": "Posterior layer of thoracolumbar fascia, left",
+   "d": "胸腰筋膜的后层，覆盖在竖脊肌后面，向内附着于胸、腰椎棘突和棘上韧带，向下附着于髂嵴，是背阔肌的起始腱膜。"
+  },
+  "fas_tlm_r": {
+   "zh": "胸腰筋膜中层（右）",
+   "en": "Middle layer of thoracolumbar fascia, right",
+   "d": "胸腰筋膜的中层，位于竖脊肌和腰方肌之间，向内附着于腰椎横突。这里只显示上部。"
+  },
+  "fas_tlm_l": {
+   "zh": "胸腰筋膜中层（左）",
+   "en": "Middle layer of thoracolumbar fascia, left",
+   "d": "胸腰筋膜的中层，位于竖脊肌和腰方肌之间，向内附着于腰椎横突。这里只显示上部。"
+  },
+  "fas_cerv_r": {
+   "zh": "颈筋膜浅层（封套筋膜）（右）",
+   "en": "Investing layer of cervical fascia, right",
+   "d": "颈深筋膜的浅层（封套筋膜），像套筒一样包绕整个颈部，包裹胸锁乳突肌和斜方肌，向下附着于胸骨柄和锁骨，在胸骨上方形成胸骨上间隙。这里只显示下部。"
+  },
+  "fas_cerv_l": {
+   "zh": "颈筋膜浅层（封套筋膜）（左）",
+   "en": "Investing layer of cervical fascia, left",
+   "d": "颈深筋膜的浅层（封套筋膜），像套筒一样包绕整个颈部，包裹胸锁乳突肌和斜方肌，向下附着于胸骨柄和锁骨，在胸骨上方形成胸骨上间隙。这里只显示下部。"
+  },
+  "np_c7t1": {
+   "zh": "髓核 C7–T1",
+   "en": "Nucleus pulposus C7-T1",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t1t2": {
+   "zh": "髓核 T1–T2",
+   "en": "Nucleus pulposus T1-T2",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t2t3": {
+   "zh": "髓核 T2–T3",
+   "en": "Nucleus pulposus T2-T3",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t3t4": {
+   "zh": "髓核 T3–T4",
+   "en": "Nucleus pulposus T3-T4",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t4t5": {
+   "zh": "髓核 T4–T5",
+   "en": "Nucleus pulposus T4-T5",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t5t6": {
+   "zh": "髓核 T5–T6",
+   "en": "Nucleus pulposus T5-T6",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t6t7": {
+   "zh": "髓核 T6–T7",
+   "en": "Nucleus pulposus T6-T7",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t7t8": {
+   "zh": "髓核 T7–T8",
+   "en": "Nucleus pulposus T7-T8",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t8t9": {
+   "zh": "髓核 T8–T9",
+   "en": "Nucleus pulposus T8-T9",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t9t10": {
+   "zh": "髓核 T9–T10",
+   "en": "Nucleus pulposus T9-T10",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t10t11": {
+   "zh": "髓核 T10–T11",
+   "en": "Nucleus pulposus T10-T11",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t11t12": {
+   "zh": "髓核 T11–T12",
+   "en": "Nucleus pulposus T11-T12",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "np_t12l1": {
+   "zh": "髓核 T12–L1",
+   "en": "Nucleus pulposus T12-L1",
+   "d": "椎间盘中央的胶状物质，富有弹性。纤维环破裂时髓核可突出压迫脊神经根或脊髓（椎间盘突出症），胸段较少见。用切面或把椎间盘设为透明才看得见。"
+  },
+  "reg_pec_r": {
+   "zh": "胸肌区（右）",
+   "en": "Pectoral region, right",
+   "d": "胸前区的一部分，位于胸大肌表面。"
+  },
+  "reg_pec_l": {
+   "zh": "胸肌区（左）",
+   "en": "Pectoral region, left",
+   "d": "胸前区的一部分，位于胸大肌表面。"
+  },
+  "reg_mam_r": {
+   "zh": "乳房区（右）",
+   "en": "Mammary region, right",
+   "d": "乳房所在的区域。男性乳头一般平对第 4 肋间隙，在锁骨中线附近；女性乳房的位置和大小个体差异很大，一般在第 2–6 肋之间、胸骨旁线和腋中线之间。"
+  },
+  "reg_mam_l": {
+   "zh": "乳房区（左）",
+   "en": "Mammary region, left",
+   "d": "乳房所在的区域。男性乳头一般平对第 4 肋间隙，在锁骨中线附近；女性乳房的位置和大小个体差异很大，一般在第 2–6 肋之间、胸骨旁线和腋中线之间。"
+  },
+  "reg_pst_r": {
+   "zh": "胸骨前区（右）",
+   "en": "Presternal region, right",
+   "d": "胸骨表面的区域，胸骨角、颈静脉切迹和剑突都在这里摸到。"
+  },
+  "reg_pst_l": {
+   "zh": "胸骨前区（左）",
+   "en": "Presternal region, left",
+   "d": "胸骨表面的区域，胸骨角、颈静脉切迹和剑突都在这里摸到。"
+  },
+  "reg_icf_r": {
+   "zh": "锁骨下窝（右）",
+   "en": "Infraclavicular fossa, right",
+   "d": "锁骨外侧 1/3 下方的凹陷，深面有头静脉、胸肩峰血管和喙突。"
+  },
+  "reg_icf_l": {
+   "zh": "锁骨下窝（左）",
+   "en": "Infraclavicular fossa, left",
+   "d": "锁骨外侧 1/3 下方的凹陷，深面有头静脉、胸肩峰血管和喙突。"
+  },
+  "reg_lat_r": {
+   "zh": "胸外侧区（右）",
+   "en": "Lateral region of thorax, right",
+   "d": "胸外侧区，位于腋前线和腋后线之间。"
+  },
+  "reg_lat_l": {
+   "zh": "胸外侧区（左）",
+   "en": "Lateral region of thorax, left",
+   "d": "胸外侧区，位于腋前线和腋后线之间。"
+  },
+  "reg_scp_r": {
+   "zh": "肩胛区（右）",
+   "en": "Scapular region, right",
+   "d": "肩胛骨所在的区域。"
+  },
+  "reg_scp_l": {
+   "zh": "肩胛区（左）",
+   "en": "Scapular region, left",
+   "d": "肩胛骨所在的区域。"
+  },
+  "reg_isc_r": {
+   "zh": "肩胛下区（右）",
+   "en": "Infrascapular region, right",
+   "d": "肩胛骨下角以下的胸背区。"
+  },
+  "reg_isc_l": {
+   "zh": "肩胛下区（左）",
+   "en": "Infrascapular region, left",
+   "d": "肩胛骨下角以下的胸背区。"
+  },
+  "reg_vert_r": {
+   "zh": "脊柱区（胸段）（右）",
+   "en": "Vertebral region, right",
+   "d": "后正中线两侧、脊柱所在的区域。胸椎棘突在这里可以逐个摸到。"
+  },
+  "reg_vert_l": {
+   "zh": "脊柱区（胸段）（左）",
+   "en": "Vertebral region, left",
+   "d": "后正中线两侧、脊柱所在的区域。胸椎棘突在这里可以逐个摸到。"
+  },
+  "reg_gsf_r": {
+   "zh": "锁骨上大窝（右）",
+   "en": "Greater supraclavicular fossa, right",
+   "d": "锁骨中 1/3 上方的凹陷，深面有锁骨下动脉第三段和臂丛，锁骨上臂丛阻滞和锁骨下动脉压迫止血都在这里进行。"
+  },
+  "reg_gsf_l": {
+   "zh": "锁骨上大窝（左）",
+   "en": "Greater supraclavicular fossa, left",
+   "d": "锁骨中 1/3 上方的凹陷，深面有锁骨下动脉第三段和臂丛，锁骨上臂丛阻滞和锁骨下动脉压迫止血都在这里进行。"
+  },
+  "reg_scm_r": {
+   "zh": "胸锁乳突肌区（右）",
+   "en": "Sternocleidomastoid region, right",
+   "d": "胸锁乳突肌表面的区域。"
+  },
+  "reg_scm_l": {
+   "zh": "胸锁乳突肌区（左）",
+   "en": "Sternocleidomastoid region, left",
+   "d": "胸锁乳突肌表面的区域。"
+  },
+  "reg_hyp_r": {
+   "zh": "季肋区（右）",
+   "en": "Hypochondriac region, right",
+   "d": "腹部九分法的左右季肋区，位于肋弓下方，右侧对应肝右叶，左侧对应胃底和脾。这里只显示上部。"
+  },
+  "reg_hyp_l": {
+   "zh": "季肋区（左）",
+   "en": "Hypochondriac region, left",
+   "d": "腹部九分法的左右季肋区，位于肋弓下方，右侧对应肝右叶，左侧对应胃底和脾。这里只显示上部。"
+  },
+  "line_am": {
+   "zh": "前正中线",
+   "en": "Anterior median line",
+   "d": "通过身体前面正中的垂直线。"
+  },
+  "line_pm": {
+   "zh": "后正中线",
+   "en": "Posterior median line",
+   "d": "通过身体后面正中（沿各椎骨棘突）的垂直线。"
+  },
+  "line_st_r": {
+   "zh": "胸骨线（右）",
+   "en": "Sternal line, right",
+   "d": "沿胸骨外侧缘最宽处所作的垂直线。"
+  },
+  "line_st_l": {
+   "zh": "胸骨线（左）",
+   "en": "Sternal line, left",
+   "d": "沿胸骨外侧缘最宽处所作的垂直线。"
+  },
+  "line_ps_r": {
+   "zh": "胸骨旁线（右）",
+   "en": "Parasternal line, right",
+   "d": "经胸骨线与锁骨中线之间中点所作的垂直线。"
+  },
+  "line_ps_l": {
+   "zh": "胸骨旁线（左）",
+   "en": "Parasternal line, left",
+   "d": "经胸骨线与锁骨中线之间中点所作的垂直线。"
+  },
+  "line_mc_r": {
+   "zh": "锁骨中线（右）",
+   "en": "Midclavicular line, right",
+   "d": "通过锁骨中点所作的垂直线。心尖搏动一般在左侧第 5 肋间隙锁骨中线内侧 1–2 cm；叩诊肺下界在锁骨中线处位于第 6 肋。"
+  },
+  "line_mc_l": {
+   "zh": "锁骨中线（左）",
+   "en": "Midclavicular line, left",
+   "d": "通过锁骨中点所作的垂直线。心尖搏动一般在左侧第 5 肋间隙锁骨中线内侧 1–2 cm；叩诊肺下界在锁骨中线处位于第 6 肋。"
+  },
+  "line_mam_r": {
+   "zh": "乳头线（右）",
+   "en": "Mamillary line, right",
+   "d": "通过乳头所作的垂直线，男性约与锁骨中线一致。"
+  },
+  "line_mam_l": {
+   "zh": "乳头线（左）",
+   "en": "Mamillary line, left",
+   "d": "通过乳头所作的垂直线，男性约与锁骨中线一致。"
+  },
+  "liver": {
+   "zh": "肝",
+   "en": "Liver",
+   "d": "人体最大的腺体，大部分位于右季肋区和腹上区，被膈和肋弓遮盖。上界与膈穹隆一致，右侧在锁骨中线平第 5 肋。右肺和右侧胸膜隐窝隔着膈位于肝上方，所以右下胸部穿刺过深可伤及肝。"
+  },
+  "stomach": {
+   "zh": "胃",
+   "en": "Stomach",
+   "d": "位于左季肋区和腹上区，胃底紧贴膈左穹隆下方。"
+  },
+  "spleen": {
+   "zh": "脾",
+   "en": "Spleen",
+   "d": "位于左季肋区，与第 9–11 肋相对，长轴与第 10 肋一致。左侧下位肋骨折可伤及脾。"
+  },
+  "att_abdominalpectorali_o_l": {
+   "zh": "胸大肌腹部起点（左）",
+   "en": "Origin of abdominal part of pectoralis major muscle, left",
+   "d": "胸大肌腹部在腹直肌鞘前层（第 6、7 肋软骨附近）的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_abdominalpectorali_o_r": {
+   "zh": "胸大肌腹部起点（右）",
+   "en": "Origin of abdominal part of pectoralis major muscle, right",
+   "d": "胸大肌腹部在腹直肌鞘前层（第 6、7 肋软骨附近）的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_ascendingtrapezius_o_l": {
+   "zh": "斜方肌升部止点（左）",
+   "en": "Insertion of ascending part of trapezius muscle, left",
+   "d": "斜方肌升部在锁骨和肩胛冈的止点附着区。肌附着点图中红色是起点，蓝色是止点。斜方肌起自枕骨、项韧带和全部胸椎棘突，止于锁骨外侧 1/3、肩峰和肩胛冈。",
+   "att": "i"
+  },
+  "att_ascendingtrapezius_o_r": {
+   "zh": "斜方肌升部止点（右）",
+   "en": "Insertion of ascending part of trapezius muscle, right",
+   "d": "斜方肌升部在锁骨和肩胛冈的止点附着区。肌附着点图中红色是起点，蓝色是止点。斜方肌起自枕骨、项韧带和全部胸椎棘突，止于锁骨外侧 1/3、肩峰和肩胛冈。",
+   "att": "i"
+  },
+  "att_claviculardeltoid_o_l": {
+   "zh": "三角肌锁骨部起点（左）",
+   "en": "Origin of clavicular part of deltoid muscle, left",
+   "d": "三角肌锁骨部在锁骨外侧 1/3 的起点附着区。肌附着点图中红色是起点，蓝色是止点。三角肌起自锁骨外侧 1/3、肩峰和肩胛冈，止于肱骨三角肌粗隆。",
+   "att": "o"
+  },
+  "att_claviculardeltoid_o_r": {
+   "zh": "三角肌锁骨部起点（右）",
+   "en": "Origin of clavicular part of deltoid muscle, right",
+   "d": "三角肌锁骨部在锁骨外侧 1/3 的起点附着区。肌附着点图中红色是起点，蓝色是止点。三角肌起自锁骨外侧 1/3、肩峰和肩胛冈，止于肱骨三角肌粗隆。",
+   "att": "o"
+  },
+  "att_coracobrachialis_o_l": {
+   "zh": "喙肱肌起点（左）",
+   "en": "Origin of coracobrachialis muscle, left",
+   "d": "喙肱肌在喙突的起点附着区。肌附着点图中红色是起点，蓝色是止点。喙肱肌止于肱骨中部内侧。",
+   "att": "o"
+  },
+  "att_coracobrachialis_o_r": {
+   "zh": "喙肱肌起点（右）",
+   "en": "Origin of coracobrachialis muscle, right",
+   "d": "喙肱肌在喙突的起点附着区。肌附着点图中红色是起点，蓝色是止点。喙肱肌止于肱骨中部内侧。",
+   "att": "o"
+  },
+  "att_descendingtrapeziu_o_l": {
+   "zh": "斜方肌降部止点（左）",
+   "en": "Insertion of descending part of trapezius muscle, left",
+   "d": "斜方肌降部在肩峰和肩胛冈的止点附着区。肌附着点图中红色是起点，蓝色是止点。斜方肌起自枕骨、项韧带和全部胸椎棘突，止于锁骨外侧 1/3、肩峰和肩胛冈。",
+   "att": "i"
+  },
+  "att_descendingtrapeziu_o_r": {
+   "zh": "斜方肌降部止点（右）",
+   "en": "Insertion of descending part of trapezius muscle, right",
+   "d": "斜方肌降部在肩峰和肩胛冈的止点附着区。肌附着点图中红色是起点，蓝色是止点。斜方肌起自枕骨、项韧带和全部胸椎棘突，止于锁骨外侧 1/3、肩峰和肩胛冈。",
+   "att": "i"
+  },
+  "att_diaphragm_o_l": {
+   "zh": "膈起点（左）",
+   "en": "Origin of diaphragm, left",
+   "d": "膈在剑突后面、下 6 对肋和肋软骨内面、第 1–3 腰椎（膈脚）的起点附着区。肌附着点图中红色是起点，蓝色是止点。膈的肌纤维从周围起始，向中央集中于中心腱。",
+   "att": "o"
+  },
+  "att_diaphragm_o_r": {
+   "zh": "膈起点（右）",
+   "en": "Origin of diaphragm, right",
+   "d": "膈在剑突后面、下 6 对肋和肋软骨内面、第 1–3 腰椎（膈脚）的起点附着区。肌附着点图中红色是起点，蓝色是止点。膈的肌纤维从周围起始，向中央集中于中心腱。",
+   "att": "o"
+  },
+  "att_externalabdominalo_o_l": {
+   "zh": "腹外斜肌起点（左）",
+   "en": "Origin of external abdominal oblique muscle, left",
+   "d": "腹外斜肌在下 8 个肋外面的起点附着区。肌附着点图中红色是起点，蓝色是止点。腹外斜肌的肌齿与前锯肌、背阔肌的肌齿交错。",
+   "att": "o"
+  },
+  "att_externalabdominalo_o_r": {
+   "zh": "腹外斜肌起点（右）",
+   "en": "Origin of external abdominal oblique muscle, right",
+   "d": "腹外斜肌在下 8 个肋外面的起点附着区。肌附着点图中红色是起点，蓝色是止点。腹外斜肌的肌齿与前锯肌、背阔肌的肌齿交错。",
+   "att": "o"
+  },
+  "att_infraspinatus_o_l": {
+   "zh": "冈下肌起点（左）",
+   "en": "Origin of infraspinatus muscle, left",
+   "d": "冈下肌在冈下窝的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_infraspinatus_o_r": {
+   "zh": "冈下肌起点（右）",
+   "en": "Origin of infraspinatus muscle, right",
+   "d": "冈下肌在冈下窝的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_internalabdominalo_o_l": {
+   "zh": "腹内斜肌止点（左）",
+   "en": "Insertion of internal abdominal oblique muscle, left",
+   "d": "腹内斜肌在下 3 对肋下缘的止点附着区。肌附着点图中红色是起点，蓝色是止点。腹内斜肌起自胸腰筋膜、髂嵴和腹股沟韧带外侧半。",
+   "att": "i"
+  },
+  "att_internalabdominalo_o_r": {
+   "zh": "腹内斜肌止点（右）",
+   "en": "Insertion of internal abdominal oblique muscle, right",
+   "d": "腹内斜肌在下 3 对肋下缘的止点附着区。肌附着点图中红色是起点，蓝色是止点。腹内斜肌起自胸腰筋膜、髂嵴和腹股沟韧带外侧半。",
+   "att": "i"
+  },
+  "att_latissimusdorsi_e_l": {
+   "zh": "背阔肌起点（左）",
+   "en": "Origin of latissimus dorsi muscle, left",
+   "d": "背阔肌在肩胛骨下角（部分肌纤维）的起点附着区。肌附着点图中红色是起点，蓝色是止点。背阔肌主要起自下 6 个胸椎和全部腰椎棘突、骶正中嵴和髂嵴后部，常有少量纤维起自肩胛骨下角。",
+   "att": "o"
+  },
+  "att_latissimusdorsi_e_r": {
+   "zh": "背阔肌起点（右）",
+   "en": "Origin of latissimus dorsi muscle, right",
+   "d": "背阔肌在肩胛骨下角（部分肌纤维）的起点附着区。肌附着点图中红色是起点，蓝色是止点。背阔肌主要起自下 6 个胸椎和全部腰椎棘突、骶正中嵴和髂嵴后部，常有少量纤维起自肩胛骨下角。",
+   "att": "o"
+  },
+  "att_levatoreslongicost_e_l": {
+   "zh": "肋提肌止点（左）",
+   "en": "Insertion of levatores longi costarum, left",
+   "d": "肋提肌在下面第二位肋的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_levatoreslongicost_e_r": {
+   "zh": "肋提肌止点（右）",
+   "en": "Insertion of levatores longi costarum, right",
+   "d": "肋提肌在下面第二位肋的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_levatorscapulae_e_l": {
+   "zh": "肩胛提肌止点（左）",
+   "en": "Insertion of levator scapulae, left",
+   "d": "肩胛提肌在肩胛骨上角和内侧缘上部的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_levatorscapulae_e_r": {
+   "zh": "肩胛提肌止点（右）",
+   "en": "Insertion of levator scapulae, right",
+   "d": "肩胛提肌在肩胛骨上角和内侧缘上部的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_longheadbicepsbrac_o_l": {
+   "zh": "肱二头肌长头起点（左）",
+   "en": "Origin of long head of biceps brachii, left",
+   "d": "肱二头肌长头在盂上结节的起点附着区。肌附着点图中红色是起点，蓝色是止点。肱二头肌长头腱经肩关节囊内、结节间沟下行。",
+   "att": "o"
+  },
+  "att_longheadbicepsbrac_o_r": {
+   "zh": "肱二头肌长头起点（右）",
+   "en": "Origin of long head of biceps brachii, right",
+   "d": "肱二头肌长头在盂上结节的起点附着区。肌附着点图中红色是起点，蓝色是止点。肱二头肌长头腱经肩关节囊内、结节间沟下行。",
+   "att": "o"
+  },
+  "att_longissimusthoraci_e_l": {
+   "zh": "胸最长肌止点（左）",
+   "en": "Insertion of longissimus thoracis muscle, left",
+   "d": "胸最长肌在肋和腰椎横突的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_longissimusthoraci_e_r": {
+   "zh": "胸最长肌止点（右）",
+   "en": "Insertion of longissimus thoracis muscle, right",
+   "d": "胸最长肌在肋和腰椎横突的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_omohyoid_o_l": {
+   "zh": "肩胛舌骨肌起点（左）",
+   "en": "Origin of omohyoid muscle, left",
+   "d": "肩胛舌骨肌在肩胛骨上缘（肩胛切迹内侧）的起点附着区。肌附着点图中红色是起点，蓝色是止点。肩胛舌骨肌有上、下两个肌腹，中间腱借筋膜固定于锁骨，止于舌骨体。",
+   "att": "o"
+  },
+  "att_omohyoid_o_r": {
+   "zh": "肩胛舌骨肌起点（右）",
+   "en": "Origin of omohyoid muscle, right",
+   "d": "肩胛舌骨肌在肩胛骨上缘（肩胛切迹内侧）的起点附着区。肌附着点图中红色是起点，蓝色是止点。肩胛舌骨肌有上、下两个肌腹，中间腱借筋膜固定于锁骨，止于舌骨体。",
+   "att": "o"
+  },
+  "att_pectoralismajor_o_l": {
+   "zh": "胸大肌起点（左）",
+   "en": "Origin of pectoralis major muscle, left",
+   "d": "胸大肌在锁骨内侧半的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_pectoralismajor_o_r": {
+   "zh": "胸大肌起点（右）",
+   "en": "Origin of pectoralis major muscle, right",
+   "d": "胸大肌在锁骨内侧半的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_pectoralisminor_e_l": {
+   "zh": "胸小肌起点（左）",
+   "en": "Origin of pectoralis minor muscle, left",
+   "d": "胸小肌在第 3–5 肋的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_pectoralisminor_e_r": {
+   "zh": "胸小肌起点（右）",
+   "en": "Origin of pectoralis minor muscle, right",
+   "d": "胸小肌在第 3–5 肋的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_pectoralisminor_o_l": {
+   "zh": "胸小肌止点（左）",
+   "en": "Insertion of pectoralis minor muscle, left",
+   "d": "胸小肌在喙突的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_pectoralisminor_o_r": {
+   "zh": "胸小肌止点（右）",
+   "en": "Insertion of pectoralis minor muscle, right",
+   "d": "胸小肌在喙突的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_rectusabdominis_o_l": {
+   "zh": "腹直肌止点（左）",
+   "en": "Insertion of rectus abdominis muscle, left",
+   "d": "腹直肌在剑突和第 5–7 肋软骨前面的止点附着区。肌附着点图中红色是起点，蓝色是止点。腹直肌起自耻骨联合和耻骨嵴。",
+   "att": "i"
+  },
+  "att_rectusabdominis_o_r": {
+   "zh": "腹直肌止点（右）",
+   "en": "Insertion of rectus abdominis muscle, right",
+   "d": "腹直肌在剑突和第 5–7 肋软骨前面的止点附着区。肌附着点图中红色是起点，蓝色是止点。腹直肌起自耻骨联合和耻骨嵴。",
+   "att": "i"
+  },
+  "att_rhomboidmajor_e_l": {
+   "zh": "大菱形肌止点（左）",
+   "en": "Insertion of rhomboid major muscle, left",
+   "d": "大菱形肌在肩胛骨内侧缘（肩胛冈以下）的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_rhomboidmajor_e_r": {
+   "zh": "大菱形肌止点（右）",
+   "en": "Insertion of rhomboid major muscle, right",
+   "d": "大菱形肌在肩胛骨内侧缘（肩胛冈以下）的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_rhomboidminor_e_l": {
+   "zh": "小菱形肌止点（左）",
+   "en": "Insertion of rhomboid minor muscle, left",
+   "d": "小菱形肌在肩胛骨内侧缘（肩胛冈根部）的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_rhomboidminor_e_r": {
+   "zh": "小菱形肌止点（右）",
+   "en": "Insertion of rhomboid minor muscle, right",
+   "d": "小菱形肌在肩胛骨内侧缘（肩胛冈根部）的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_scalenusanterior_o_l": {
+   "zh": "前斜角肌止点（左）",
+   "en": "Insertion of scalenus anterior muscle, left",
+   "d": "前斜角肌在第 1 肋的前斜角肌结节的止点附着区。肌附着点图中红色是起点，蓝色是止点。前斜角肌起自第 3–6 颈椎横突前结节。",
+   "att": "i"
+  },
+  "att_scalenusanterior_o_r": {
+   "zh": "前斜角肌止点（右）",
+   "en": "Insertion of scalenus anterior muscle, right",
+   "d": "前斜角肌在第 1 肋的前斜角肌结节的止点附着区。肌附着点图中红色是起点，蓝色是止点。前斜角肌起自第 3–6 颈椎横突前结节。",
+   "att": "i"
+  },
+  "att_scalenusmedius_e_l": {
+   "zh": "中斜角肌起点（左）",
+   "en": "Origin of scalenus medius muscle, left",
+   "d": "中斜角肌在颈椎横突后结节的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_scalenusmedius_e_r": {
+   "zh": "中斜角肌起点（右）",
+   "en": "Origin of scalenus medius muscle, right",
+   "d": "中斜角肌在颈椎横突后结节的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_scalenusmedius_o_l": {
+   "zh": "中斜角肌止点（左）",
+   "en": "Insertion of scalenus medius muscle, left",
+   "d": "中斜角肌在第 1 肋上面（锁骨下动脉沟以后）的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_scalenusmedius_o_r": {
+   "zh": "中斜角肌止点（右）",
+   "en": "Insertion of scalenus medius muscle, right",
+   "d": "中斜角肌在第 1 肋上面（锁骨下动脉沟以后）的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_scapularspinaldelt_o_l": {
+   "zh": "三角肌肩胛冈部起点（左）",
+   "en": "Origin of scapular spinal part of deltoid muscle, left",
+   "d": "三角肌肩胛冈部在肩胛冈的起点附着区。肌附着点图中红色是起点，蓝色是止点。三角肌起自锁骨外侧 1/3、肩峰和肩胛冈，止于肱骨三角肌粗隆。",
+   "att": "o"
+  },
+  "att_scapularspinaldelt_o_r": {
+   "zh": "三角肌肩胛冈部起点（右）",
+   "en": "Origin of scapular spinal part of deltoid muscle, right",
+   "d": "三角肌肩胛冈部在肩胛冈的起点附着区。肌附着点图中红色是起点，蓝色是止点。三角肌起自锁骨外侧 1/3、肩峰和肩胛冈，止于肱骨三角肌粗隆。",
+   "att": "o"
+  },
+  "att_serratusanterior_e_l": {
+   "zh": "前锯肌起点（左）",
+   "en": "Origin of serratus anterior muscle, left",
+   "d": "前锯肌在第 1–8（9）肋外面的起点附着区。肌附着点图中红色是起点，蓝色是止点。前锯肌以肌齿起始，与腹外斜肌的肌齿交错。",
+   "att": "o"
+  },
+  "att_serratusanterior_e_r": {
+   "zh": "前锯肌起点（右）",
+   "en": "Origin of serratus anterior muscle, right",
+   "d": "前锯肌在第 1–8（9）肋外面的起点附着区。肌附着点图中红色是起点，蓝色是止点。前锯肌以肌齿起始，与腹外斜肌的肌齿交错。",
+   "att": "o"
+  },
+  "att_serratusanterior_o_l": {
+   "zh": "前锯肌止点（左）",
+   "en": "Insertion of serratus anterior muscle, left",
+   "d": "前锯肌在肩胛骨内侧缘和下角的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_serratusanterior_o_r": {
+   "zh": "前锯肌止点（右）",
+   "en": "Insertion of serratus anterior muscle, right",
+   "d": "前锯肌在肩胛骨内侧缘和下角的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_serratusposteriori_e_l": {
+   "zh": "下后锯肌止点（左）",
+   "en": "Insertion of serratus posterior inferior muscle, left",
+   "d": "下后锯肌在第 9–12 肋外面的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_serratusposteriors_e_l": {
+   "zh": "上后锯肌止点（左）",
+   "en": "Insertion of serratus posterior superior muscle, left",
+   "d": "上后锯肌在第 2–5 肋外面的止点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "i"
+  },
+  "att_shortheadbicepsbra_o_l": {
+   "zh": "肱二头肌短头起点（左）",
+   "en": "Origin of short head of biceps brachii, left",
+   "d": "肱二头肌短头在喙突的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_sternocleidomastoi_o_l": {
+   "zh": "胸锁乳突肌起点（左）",
+   "en": "Origin of sternocleidomastoid muscle, left",
+   "d": "胸锁乳突肌在胸骨柄前面和锁骨内侧端的起点附着区。肌附着点图中红色是起点，蓝色是止点。胸锁乳突肌止于颞骨乳突。",
+   "att": "o"
+  },
+  "att_sternocleidomastoi_o_r": {
+   "zh": "胸锁乳突肌起点（右）",
+   "en": "Origin of sternocleidomastoid muscle, right",
+   "d": "胸锁乳突肌在胸骨柄前面和锁骨内侧端的起点附着区。肌附着点图中红色是起点，蓝色是止点。胸锁乳突肌止于颞骨乳突。",
+   "att": "o"
+  },
+  "att_sternocostalheadpe_e_l": {
+   "zh": "胸大肌胸肋部起点（左）",
+   "en": "Origin of sternocostal head of pectoralis major muscle, left",
+   "d": "胸大肌胸肋部在胸骨前面和第 1–6 肋软骨的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_sternocostalheadpe_e_r": {
+   "zh": "胸大肌胸肋部起点（右）",
+   "en": "Origin of sternocostal head of pectoralis major muscle, right",
+   "d": "胸大肌胸肋部在胸骨前面和第 1–6 肋软骨的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_sternohyoid_o_l": {
+   "zh": "胸骨舌骨肌起点（左）",
+   "en": "Origin of sternohyoid muscle, left",
+   "d": "胸骨舌骨肌在胸骨柄和锁骨内侧端后面的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_sternohyoid_o_r": {
+   "zh": "胸骨舌骨肌起点（右）",
+   "en": "Origin of sternohyoid muscle, right",
+   "d": "胸骨舌骨肌在胸骨柄和锁骨内侧端后面的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_subclavius_o_l": {
+   "zh": "锁骨下肌止点（左）",
+   "en": "Insertion of subclavius muscle, left",
+   "d": "锁骨下肌在锁骨下面的止点附着区。肌附着点图中红色是起点，蓝色是止点。锁骨下肌起自第 1 肋软骨与第 1 肋结合处。",
+   "att": "i"
+  },
+  "att_subclavius_o_r": {
+   "zh": "锁骨下肌止点（右）",
+   "en": "Insertion of subclavius muscle, right",
+   "d": "锁骨下肌在锁骨下面的止点附着区。肌附着点图中红色是起点，蓝色是止点。锁骨下肌起自第 1 肋软骨与第 1 肋结合处。",
+   "att": "i"
+  },
+  "att_subscapularis_o_l": {
+   "zh": "肩胛下肌起点（左）",
+   "en": "Origin of subscapularis muscle, left",
+   "d": "肩胛下肌在肩胛下窝的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_subscapularis_o_r": {
+   "zh": "肩胛下肌起点（右）",
+   "en": "Origin of subscapularis muscle, right",
+   "d": "肩胛下肌在肩胛下窝的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_supraspinatus_o_l": {
+   "zh": "冈上肌起点（左）",
+   "en": "Origin of supraspinatus muscle, left",
+   "d": "冈上肌在冈上窝的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_supraspinatus_o_r": {
+   "zh": "冈上肌起点（右）",
+   "en": "Origin of supraspinatus muscle, right",
+   "d": "冈上肌在冈上窝的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_teresmajor_o_l": {
+   "zh": "大圆肌起点（左）",
+   "en": "Origin of teres major muscle, left",
+   "d": "大圆肌在肩胛骨下角背面的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_teresmajor_o_r": {
+   "zh": "大圆肌起点（右）",
+   "en": "Origin of teres major muscle, right",
+   "d": "大圆肌在肩胛骨下角背面的起点附着区。肌附着点图中红色是起点，蓝色是止点。",
+   "att": "o"
+  },
+  "att_teresminor_o_l": {
+   "zh": "小圆肌起点（左）",
+   "en": "Origin of teres minor muscle, left",
+   "d": "小圆肌在肩胛骨外侧缘背面的起点附着区。肌附着点图中红色是起点，蓝色是止点。小圆肌止于肱骨大结节下部，使肩关节旋外，是肩袖的组成之一。",
+   "att": "o"
+  },
+  "att_teresminor_o_r": {
+   "zh": "小圆肌起点（右）",
+   "en": "Origin of teres minor muscle, right",
+   "d": "小圆肌在肩胛骨外侧缘背面的起点附着区。肌附着点图中红色是起点，蓝色是止点。小圆肌止于肱骨大结节下部，使肩关节旋外，是肩袖的组成之一。",
+   "att": "o"
+  },
+  "att_transversusthoraci_o_l": {
+   "zh": "胸横肌起点（左）",
+   "en": "Origin of transversus thoracis muscle, left",
+   "d": "胸横肌在胸骨体下部和剑突内面的起点附着区。肌附着点图中红色是起点，蓝色是止点。胸横肌止于第 2–6 肋软骨内面。",
+   "att": "o"
+  },
+  "att_transversusthoraci_o_r": {
+   "zh": "胸横肌起点（右）",
+   "en": "Origin of transversus thoracis muscle, right",
+   "d": "胸横肌在胸骨体下部和剑突内面的起点附着区。肌附着点图中红色是起点，蓝色是止点。胸横肌止于第 2–6 肋软骨内面。",
+   "att": "o"
+  },
+  "piv_r": {
+   "zh": "肋间后静脉（右）",
+   "en": "Posterior intercostal veins, right",
+   "d": "与肋间后动脉、肋间神经伴行，在肋沟内位于动脉上方（自上而下依次是静脉、动脉、神经）。右侧注入奇静脉，左侧注入半奇静脉和副半奇静脉，左侧上部的几支汇成左肋间上静脉。这份数据没有它：这里沿肋间后动脉上方画出示意走行。"
+  },
+  "piv_l": {
+   "zh": "肋间后静脉（左）",
+   "en": "Posterior intercostal veins, left",
+   "d": "与肋间后动脉、肋间神经伴行，在肋沟内位于动脉上方（自上而下依次是静脉、动脉、神经）。右侧注入奇静脉，左侧注入半奇静脉和副半奇静脉，左侧上部的几支汇成左肋间上静脉。这份数据没有它：这里沿肋间后动脉上方画出示意走行。"
+  },
+  "bra_l": {
+   "zh": "左支气管动脉",
+   "en": "Left bronchial arteries",
+   "d": "营养支气管和肺组织的血管（肺的营养血管），与肺动脉（功能血管）不同。左支气管动脉一般两支，起自胸主动脉；右支气管动脉一般一支，起自第 3 右肋间后动脉或胸主动脉。沿支气管后壁进入肺门，随支气管分支。这份数据没有它，这里是示意。"
+  },
+  "bra_r": {
+   "zh": "右支气管动脉",
+   "en": "Right bronchial artery",
+   "d": "营养支气管和肺组织的血管（肺的营养血管），与肺动脉（功能血管）不同。左支气管动脉一般两支，起自胸主动脉；右支气管动脉一般一支，起自第 3 右肋间后动脉或胸主动脉。沿支气管后壁进入肺门，随支气管分支。这份数据没有它，这里是示意。"
+  },
+  "pcpa_r": {
+   "zh": "心包膈动脉（右）",
+   "en": "Pericardiacophrenic artery, right",
+   "d": "胸廓内动脉的分支，与膈神经伴行，经肺根前方沿心包下行到膈，分布于心包和膈。这份数据没有它，这里沿膈神经画出示意走行。"
+  },
+  "pcpv_r": {
+   "zh": "心包膈静脉（右）",
+   "en": "Pericardiacophrenic vein, right",
+   "d": "伴心包膈动脉和膈神经，注入胸廓内静脉或头臂静脉。这份数据没有它，这里是示意。"
+  },
+  "pcpa_l": {
+   "zh": "心包膈动脉（左）",
+   "en": "Pericardiacophrenic artery, left",
+   "d": "胸廓内动脉的分支，与膈神经伴行，经肺根前方沿心包下行到膈，分布于心包和膈。这份数据没有它，这里沿膈神经画出示意走行。"
+  },
+  "pcpv_l": {
+   "zh": "心包膈静脉（左）",
+   "en": "Pericardiacophrenic vein, left",
+   "d": "伴心包膈动脉和膈神经，注入胸廓内静脉或头臂静脉。这份数据没有它，这里是示意。"
+  },
+  "cplex": {
+   "zh": "心丛",
+   "en": "Cardiac plexus",
+   "d": "由交感干颈节、上胸节发出的心支和迷走神经的心支组成，位于主动脉弓下方和气管杈前方（心深丛）以及主动脉弓下方、动脉韧带右侧（心浅丛）。由丛发出纤维随冠状动脉分布于心。交感神经加快心率、增强心肌收缩力，迷走神经作用相反。心绞痛的牵涉痛经这里的交感传入纤维传到第 1–5 胸髓节段，所以疼痛常放射到左肩和左臂内侧。这里是示意网络。"
+  },
+  "pplex_l": {
+   "zh": "肺丛（左）",
+   "en": "Pulmonary plexus, left",
+   "d": "位于肺根前、后方，由迷走神经和交感干的分支组成，纤维随支气管和肺血管进入肺。迷走神经兴奋使支气管平滑肌收缩、腺体分泌，交感神经作用相反。这里是示意网络。"
+  },
+  "pplex_r": {
+   "zh": "肺丛（右）",
+   "en": "Pulmonary plexus, right",
+   "d": "位于肺根前、后方，由迷走神经和交感干的分支组成，纤维随支气管和肺血管进入肺。迷走神经兴奋使支气管平滑肌收缩、腺体分泌，交感神经作用相反。这里是示意网络。"
+  },
+  "eplex": {
+   "zh": "食管丛",
+   "en": "Oesophageal plexus",
+   "d": "两侧迷走神经在肺根以下分为许多分支，在食管表面交织成网，叫食管丛。到食管下段，丛的纤维重新集合成迷走神经前干（主要来自左迷走神经）和后干（主要来自右迷走神经），随食管穿膈的食管裂孔进入腹腔。这里是示意网络。"
+  },
+  "vtr_a": {
+   "zh": "迷走神经前干",
+   "en": "Anterior vagal trunk",
+   "d": "由食管丛下部集合而成，主要来自左迷走神经，位于食管前面，随食管穿食管裂孔进入腹腔，分布于胃前壁、肝等处。这里是示意。"
+  },
+  "vtr_p": {
+   "zh": "迷走神经后干",
+   "en": "Posterior vagal trunk",
+   "d": "由食管丛下部集合而成，主要来自右迷走神经，位于食管后面，随食管穿食管裂孔进入腹腔，发出腹腔支参与腹腔丛。这里是示意。"
+  },
+  "line_aa_r": {
+   "zh": "腋前线（右）",
+   "en": "Anterior axillary line, right",
+   "d": "通过腋前襞（胸大肌下缘）所作的垂直线。这条线按胸大肌下缘的位置推算。"
+  },
+  "line_ma_r": {
+   "zh": "腋中线（右）",
+   "en": "Midaxillary line, right",
+   "d": "通过腋前线和腋后线之间中点所作的垂直线。胸膜腔穿刺常在腋中线或腋后线第 7–8 肋间隙进行；肺下界在腋中线处位于第 8 肋。这条线按腋前、后襞的位置推算。"
+  },
+  "line_pa_r": {
+   "zh": "腋后线（右）",
+   "en": "Posterior axillary line, right",
+   "d": "通过腋后襞（背阔肌和大圆肌下缘）所作的垂直线。这条线按背阔肌和大圆肌下缘的位置推算。"
+  },
+  "line_sc_r": {
+   "zh": "肩胛线（右）",
+   "en": "Scapular line, right",
+   "d": "上肢下垂时通过肩胛骨下角所作的垂直线。肩胛骨下角平对第 7 肋或第 7 肋间隙，是背部计数肋的标志；肺下界在肩胛线处位于第 10 肋。这条线按肩胛骨下角的位置推算。"
+  },
+  "line_aa_l": {
+   "zh": "腋前线（左）",
+   "en": "Anterior axillary line, left",
+   "d": "通过腋前襞（胸大肌下缘）所作的垂直线。这条线按胸大肌下缘的位置推算。"
+  },
+  "line_ma_l": {
+   "zh": "腋中线（左）",
+   "en": "Midaxillary line, left",
+   "d": "通过腋前线和腋后线之间中点所作的垂直线。胸膜腔穿刺常在腋中线或腋后线第 7–8 肋间隙进行；肺下界在腋中线处位于第 8 肋。这条线按腋前、后襞的位置推算。"
+  },
+  "line_pa_l": {
+   "zh": "腋后线（左）",
+   "en": "Posterior axillary line, left",
+   "d": "通过腋后襞（背阔肌和大圆肌下缘）所作的垂直线。这条线按背阔肌和大圆肌下缘的位置推算。"
+  },
+  "line_sc_l": {
+   "zh": "肩胛线（左）",
+   "en": "Scapular line, left",
+   "d": "上肢下垂时通过肩胛骨下角所作的垂直线。肩胛骨下角平对第 7 肋或第 7 肋间隙，是背部计数肋的标志；肺下界在肩胛线处位于第 10 肋。这条线按肩胛骨下角的位置推算。"
+  }
+ },
+ "STEPS": [
+  {
+   "id": "cage",
+   "needs": [
+    "rib1_r"
+   ],
+   "title": "胸廓的组成",
+   "text": "胸廓由 12 块胸椎、12 对肋、1 块胸骨和它们之间的连结构成。第 1–7 肋借肋软骨直接连胸骨，叫真肋；第 8–10 肋的肋软骨依次连到上一位肋软骨，形成肋弓；第 11、12 肋前端游离，叫浮肋。胸廓上口由第 1 胸椎、第 1 肋和胸骨柄上缘围成，下口由第 12 胸椎、第 12 肋和第 11 肋前端、肋弓和剑突围成。相邻两肋之间是肋间隙。",
+   "note": "触到胸骨角后向两侧摸到的就是第 2 肋，临床上由此向下计数肋和肋间隙。两侧肋弓之间的夹角是胸骨下角。",
+   "cam": [
+    -0.35,
+    0.15,
+    1
+   ],
+   "dist": 1180,
+   "target": [
+    -23,
+    -36,
+    -19
+   ],
+   "states": {
+    "chest": "s"
+   },
+   "labels": [
+    "manub",
+    "sternum",
+    "xiph",
+    "lm:Sternal angle",
+    "rib1_l",
+    "rib2_l",
+    "rib7_l",
+    "cc8_r",
+    "cc10_l",
+    "rib11_r",
+    "rib12_l",
+    "t12"
+   ]
+  },
+  {
+   "id": "costovert",
+   "needs": [
+    "t8",
+    "rib6_r"
+   ],
+   "title": "肋和胸椎的连结",
+   "text": "从后方看。肋的后端有肋头、肋颈和肋结节：肋头关节面对着胸椎椎体侧面的肋凹，构成肋头关节；肋结节关节面对着横突末端的横突肋凹，构成肋横突关节。两个关节合称肋椎关节，联合运动时肋颈为轴，使肋上提或下降，改变胸廓的前后径和横径。肋结节外侧肋体急转向前处是肋角，肋体内面近下缘有肋沟。",
+   "note": "肋上的标志点标在右侧第 6 肋上，椎骨上的肋凹标在第 8 胸椎左侧，都是数据自带的；第 8 胸椎的棘突和横突是按形状推算的位置（虚线标注）。从后面看肋头和肋颈被横突挡住，把视角转到侧方或前方（并隐藏心和肺）可以看到肋头关节。肋头大多跨在相邻两个胸椎之间，所以第 6 肋头对着第 5、6 胸椎。",
+   "cam": [
+    0.3,
+    0.25,
+    -1
+   ],
+   "dist": 560,
+   "target": [
+    -50,
+    15,
+    -100
+   ],
+   "states": {
+    "chest": "s",
+    "great": "h",
+    "cor": "h",
+    "cvein": "h",
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cond": "h"
+   },
+   "labels": [
+    "rib6_r",
+    "t8",
+    "lm:Head of rib",
+    "lm:Neck of rib",
+    "lm:Tubercle of rib",
+    "lm:Angle of rib",
+    "lm:Costal groove",
+    "lm:Body of rib",
+    "lm:Superior costal facet",
+    "lm:Inferior costal facet",
+    "lm:Transverse costal facet",
+    "v_spin",
+    "v_trans_r"
+   ]
+  },
+  {
+   "id": "attach_f",
+   "needs": [
+    "att_pectoralismajor_o_l"
+   ],
+   "title": "胸廓的肌附着点（前面）",
+   "text": "红色是肌的起点，蓝色是止点。胸前壁上可见胸大肌起自锁骨内侧半、胸骨和第 1–6 肋软骨；胸小肌起自第 3–5 肋、止于喙突；前锯肌以肌齿起自上 8 个肋；腹直肌止于剑突和第 5–7 肋软骨；腹外斜肌起自下 8 个肋；前斜角肌止于第 1 肋；胸锁乳突肌和胸骨舌骨肌起自胸骨柄和锁骨内侧端。",
+   "note": "附着区来自数据；起点和止点按教科书判定（原数据个别标注与教科书相反，已按教科书改正）。没有显示肱骨上的附着区，因为模型只到腋窝。",
+   "cam": [
+    -0.15,
+    0.1,
+    1
+   ],
+   "frame": [
+    "chest"
+   ],
+   "frame_k": 0.95,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "s",
+    "attach": "s",
+    "great": "h",
+    "medi": "h",
+    "lung": "h",
+    "air": "h"
+   },
+   "labels": [
+    "att_pectoralismajor_o_l",
+    "att_sternocostalheadpe_e_l",
+    "att_pectoralisminor_e_l",
+    "att_pectoralisminor_o_l",
+    "att_serratusanterior_e_l",
+    "att_rectusabdominis_o_l",
+    "att_externalabdominalo_o_l",
+    "att_scalenusanterior_o_r",
+    "att_sternocleidomastoi_o_r",
+    "att_subclavius_o_r",
+    "att_claviculardeltoid_o_r",
+    "att_diaphragm_o_r",
+    "att_sternohyoid_o_l",
+    "att_coracobrachialis_o_r"
+   ]
+  },
+  {
+   "id": "attach_b",
+   "needs": [
+    "att_rhomboidmajor_e_l"
+   ],
+   "title": "胸廓的肌附着点（后面）",
+   "text": "后面主要是肩胛骨上的附着：冈上肌、冈下肌、小圆肌、大圆肌和肩胛下肌起自肩胛骨的窝和缘；大、小菱形肌和肩胛提肌止于肩胛骨内侧缘和上角；前锯肌止于内侧缘和下角；斜方肌止于肩胛冈和肩峰；三角肌起自肩胛冈。肋上可见肋提肌、胸最长肌和上、下后锯肌的止点，下部是膈的起点。",
+   "note": "红色起点，蓝色止点。",
+   "cam": [
+    0.1,
+    0.12,
+    -1
+   ],
+   "frame": [
+    "chest"
+   ],
+   "frame_k": 0.95,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "s",
+    "attach": "s",
+    "great": "h",
+    "medi": "h",
+    "lung": "h",
+    "air": "h"
+   },
+   "labels": [
+    "att_supraspinatus_o_l",
+    "att_infraspinatus_o_l",
+    "att_teresmajor_o_l",
+    "att_teresminor_o_l",
+    "att_rhomboidmajor_e_r",
+    "att_rhomboidminor_e_r",
+    "att_levatorscapulae_e_r",
+    "att_serratusanterior_o_r",
+    "att_descendingtrapeziu_o_l",
+    "att_scapularspinaldelt_o_l",
+    "att_levatoreslongicost_e_r",
+    "att_longissimusthoraci_e_l",
+    "att_serratusposteriori_e_l",
+    "att_latissimusdorsi_e_l",
+    "att_internalabdominalo_o_r"
+   ]
+  },
+  {
+   "id": "surface",
+   "needs": [
+    "line_mc_l"
+   ],
+   "title": "胸部的体表标志和标志线",
+   "text": "胸部的体表标志线都是垂直线：前正中线、胸骨线、胸骨旁线、锁骨中线，侧面的腋前线、腋中线、腋后线，背面的肩胛线和后正中线。可触及的骨性标志有颈静脉切迹、胸骨角（平对第 2 肋，是计数肋的标志）、剑突、肋弓和肩胛骨下角（平对第 7 肋）。皮肤已设为透明，可以看到肋、肺和胸膜在标志线上的投影：肺下界在锁骨中线、腋中线、肩胛线处分别平第 6、8、10 肋，胸膜下界各低约两肋（第 8、10、11 肋）。",
+   "note": "腋前线、腋中线、腋后线和肩胛线在这份数据里没有，是按腋前、后襞和肩胛骨下角推算的（虚线标注）。男性乳头一般在第 4 肋间隙锁骨中线附近。",
+   "cam": [
+    0.55,
+    0.08,
+    0.85
+   ],
+   "frame": [
+    "surface"
+   ],
+   "frame_k": 0.75,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "surface": "s",
+    "chest": "s",
+    "lung": "g",
+    "pleura": "g",
+    "great": "h",
+    "medi": "h",
+    "air": "h",
+    "reg_pec_r": "g",
+    "reg_pec_l": "g",
+    "reg_mam_r": "g",
+    "reg_mam_l": "g",
+    "reg_pst_r": "g",
+    "reg_pst_l": "g",
+    "reg_icf_r": "g",
+    "reg_icf_l": "g",
+    "reg_lat_r": "g",
+    "reg_lat_l": "g",
+    "reg_scp_r": "g",
+    "reg_scp_l": "g",
+    "reg_isc_r": "g",
+    "reg_isc_l": "g",
+    "reg_vert_r": "g",
+    "reg_vert_l": "g",
+    "reg_gsf_r": "g",
+    "reg_gsf_l": "g",
+    "reg_scm_r": "g",
+    "reg_scm_l": "g",
+    "reg_hyp_r": "g",
+    "reg_hyp_l": "g"
+   },
+   "labels": [
+    "line_am",
+    "line_st_l",
+    "line_ps_l",
+    "line_mc_l",
+    "line_aa_l",
+    "line_ma_l",
+    "line_pa_l",
+    "line_mam_l",
+    "lm:Sternal angle",
+    "manub",
+    "xiph",
+    "rib6_l",
+    "rib8_l",
+    "rib10_l",
+    "reg_mam_l",
+    "reg_lat_l"
+   ]
+  },
+  {
+   "id": "wall_mus",
+   "needs": [
+    "pmajs_l"
+   ],
+   "title": "胸前外侧壁的肌",
+   "text": "胸前外侧壁浅层最大的是胸大肌，分锁骨部、胸肋部和腹部，止于肱骨大结节嵴。画面左侧（身体右侧）已去掉胸大肌，露出深面的胸小肌、锁骨下肌和前锯肌：胸小肌从第 3–5 肋连到喙突，前锯肌以肌齿起自上 8 或 9 个肋、绕胸侧壁止于肩胛骨内侧缘。下部可见腹直肌和腹外斜肌在肋弓附近的附着，肋间隙内是肋间外肌。",
+   "note": "前锯肌由胸长神经支配，胸长神经损伤出现“翼状肩”；腋动脉以胸小肌为界分为三段。",
+   "cam": [
+    -0.3,
+    0.12,
+    1
+   ],
+   "frame": [
+    "mus_sup",
+    "chest"
+   ],
+   "frame_k": 0.95,
+   "states": {
+    "chest": "s",
+    "mus_sup": "s",
+    "mus_wall": "s",
+    "lig": "s",
+    "pmajc_r": "h",
+    "pmajs_r": "h",
+    "pmaja_r": "h",
+    "trapd_r": "h",
+    "scm_r": "h",
+    "shy_r": "h",
+    "sthy_r": "h"
+   },
+   "labels": [
+    "pmajc_l",
+    "pmajs_l",
+    "pmaja_l",
+    "pmin_r",
+    "subcl_r",
+    "serra_r",
+    "serra_l",
+    "scm_l",
+    "trapd_l",
+    "clav_l",
+    "recta_l",
+    "eao_l",
+    "eic_r",
+    "lat_l",
+    "eim_r"
+   ]
+  },
+  {
+   "id": "fascia",
+   "needs": [
+    "fas_cp_r"
+   ],
+   "title": "胸前壁的筋膜",
+   "text": "胸大肌表面覆盖胸肌筋膜，乳房位于它浅面的浅筋膜内。画面左侧（身体右侧）去掉了胸大肌，露出锁胸筋膜：它张在锁骨下肌、胸小肌和喙突之间，有头静脉、胸肩峰血管和胸外侧神经穿过。颈部的封套筋膜向下附着于胸骨柄和锁骨。",
+   "note": "乳腺癌侵及胸肌筋膜时乳房会固定在胸壁上。",
+   "cam": [
+    -0.35,
+    0.15,
+    1
+   ],
+   "frame": [
+    "fas_pec_l",
+    "fas_cp_r",
+    "clav_r",
+    "clav_l"
+   ],
+   "frame_k": 1.0,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "s",
+    "mus_sup": "s",
+    "mus_wall": "s",
+    "fascia": "s",
+    "art2": "s",
+    "nerve": "s",
+    "vein2": "s",
+    "lymph": "h",
+    "great": "h",
+    "medi": "h",
+    "pmajc_r": "h",
+    "pmajs_r": "h",
+    "pmaja_r": "h",
+    "fas_pec_r": "h",
+    "scm_r": "h",
+    "platy_r": "h",
+    "platy_l": "h",
+    "fas_dia": "h",
+    "fas_tlp_r": "h",
+    "fas_tlp_l": "h",
+    "fas_tlm_r": "h",
+    "fas_tlm_l": "h",
+    "cord": "h",
+    "dura": "h"
+   },
+   "labels": [
+    "fas_pec_l",
+    "fas_cp_r",
+    "fas_cerv_l",
+    "pmin_r",
+    "subcl_r",
+    "taa_r",
+    "lpn_r",
+    "axv_r",
+    "axa_r",
+    "serra_r",
+    "clav_r"
+   ]
+  },
+  {
+   "id": "back",
+   "needs": [
+    "lat_l"
+   ],
+   "title": "背部的肌",
+   "text": "背肌分浅、深两层。浅层有斜方肌和背阔肌，其深面有菱形肌、肩胛提肌和上、下后锯肌。深层是竖脊肌（髂肋肌、最长肌、棘肌三列）和更深的横突棘肌。画面右侧（身体右侧）去掉了斜方肌、背阔肌、菱形肌和后锯肌，露出竖脊肌。",
+   "note": "斜方肌由副神经支配；背阔肌由胸背神经支配；菱形肌和肩胛提肌由肩胛背神经支配；竖脊肌和横突棘肌由脊神经后支支配。",
+   "cam": [
+    0.05,
+    0.12,
+    -1
+   ],
+   "frame": [
+    "mus_sup",
+    "mus_back",
+    "chest"
+   ],
+   "frame_k": 0.95,
+   "states": {
+    "chest": "s",
+    "mus_sup": "s",
+    "mus_back": "s",
+    "mus_wall": "s",
+    "lig": "s",
+    "trapd_r": "h",
+    "trapt_r": "h",
+    "trapa_r": "h",
+    "lat_r": "h",
+    "rmaj_r": "h",
+    "rmin_r": "h",
+    "sps_r": "h",
+    "spi_r": "h",
+    "levsc_r": "h"
+   },
+   "labels": [
+    "trapd_l",
+    "trapt_l",
+    "trapa_l",
+    "lat_l",
+    "rmaj_l",
+    "rmin_l",
+    "infsp_l",
+    "tmaj_l",
+    "iliot_r",
+    "longt_r",
+    "spint_r",
+    "semist_r",
+    "levcl_r",
+    "scap_r",
+    "eic_r"
+   ]
+  },
+  {
+   "id": "antwall",
+   "needs": [
+    "itha_r"
+   ],
+   "title": "胸前壁内面：胸廓内血管和胸横肌",
+   "text": "从胸腔里面向前看胸前壁。胸廓内动脉起自锁骨下动脉，在肋软骨后方、胸骨外侧缘外约 1–2 cm 处下行，有两条胸廓内静脉伴行，周围是胸骨旁淋巴结；到第 6 肋间隙分为肌膈动脉和腹壁上动脉。下部的胸横肌从胸骨体下部和剑突连到第 2–6 肋软骨，胸廓内血管走在它的前面。",
+   "note": "视角在胸腔内，画面左侧是身体的左侧。冠状动脉旁路手术常取胸廓内动脉作桥血管；乳腺内侧部的癌可以转移到胸骨旁淋巴结。",
+   "cam": [
+    0.02,
+    0.05,
+    -1
+   ],
+   "frame": [
+    "chest"
+   ],
+   "frame_k": 0.8,
+   "clip": {
+    "axis": "z",
+    "at": 12
+   },
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "s",
+    "mus_wall": "s",
+    "lig": "s",
+    "art2": "s",
+    "vein2": "s",
+    "lymph": "s",
+    "nerve": "h",
+    "medi": "h",
+    "great": "h",
+    "mus_sup": "h",
+    "mus_back": "h",
+    "diaph": "s"
+   },
+   "labels": [
+    "itha_r",
+    "itha_l",
+    "ithv_r",
+    "ithv_l",
+    "mpa_r",
+    "sea_l",
+    "tth_r",
+    "tth_l",
+    "ln_ps_r",
+    "ln_ps_l",
+    "sternum",
+    "iic_l",
+    "inic_r",
+    "cc5_l"
+   ]
+  },
+  {
+   "id": "postwall",
+   "needs": [
+    "pia_r"
+   ],
+   "title": "胸后壁内面：肋间后血管、肋间神经和交感干",
+   "text": "去掉胸前壁、心和肺，从前面看胸后壁。肋间后动脉（第 3–11 对）起自胸主动脉，与肋间后静脉、肋间神经伴行于肋间隙，在肋角以前走在肋沟内，自上而下依次是静脉、动脉、神经。交感干贴在肋头前方，节上发出内脏大、小神经向下穿膈。奇静脉沿脊柱右前方上行，左侧是半奇静脉和副半奇静脉。",
+   "note": "胸膜腔穿刺要在肋角外侧沿下位肋的上缘进针，以免伤及肋沟内的血管神经；肋间隙内的层次由浅入深是肋间外肌、肋间内肌、肋间最内肌，血管神经走在后两层之间。",
+   "cam": [
+    0,
+    0.08,
+    1
+   ],
+   "frame": [
+    "t1",
+    "t12",
+    "rib6_r",
+    "rib6_l"
+   ],
+   "frame_k": 0.75,
+   "clip": {
+    "axis": "z",
+    "at": -22,
+    "flip": true
+   },
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "s",
+    "mus_wall": "s",
+    "lig": "s",
+    "art2": "s",
+    "vein2": "s",
+    "nerve": "s",
+    "lymph": "s",
+    "medi": "s",
+    "great": "s",
+    "thymus": "h",
+    "vagus_r": "h",
+    "vagus_l": "h",
+    "phren_r": "h",
+    "phren_l": "h",
+    "diaph": "h",
+    "trachea": "h"
+   },
+   "labels": [
+    "pia_r",
+    "pia_l",
+    "icn_r",
+    "icn_l",
+    "azygos",
+    "hazy",
+    "ahazy",
+    "rsiv",
+    "lsiv",
+    "symt_r",
+    "symg_l",
+    "symn_r",
+    "tduct",
+    "desc",
+    "eso",
+    "inic_r",
+    "ln_ic_l",
+    "t8",
+    "piv_r"
+   ]
+  },
+  {
+   "id": "neckroot",
+   "needs": [
+    "rsa"
+   ],
+   "title": "颈根部和胸廓上口",
+   "text": "锁骨和胸骨柄已去掉。锁骨下动脉右侧起自头臂干、左侧起自主动脉弓，以前斜角肌为界分三段，第一段发出椎动脉、胸廓内动脉和甲状颈干，后方发出肋颈干。锁骨下静脉在前斜角肌前方与颈内静脉合成头臂静脉，交角是静脉角，左侧有胸导管注入。臂丛和锁骨下动脉一起从前、中斜角肌之间的斜角肌间隙穿出。膈神经在前斜角肌前面下行，经锁骨下动、静脉之间入胸腔；迷走神经在颈总动脉和颈内静脉之间的后方下行。",
+   "note": "膈神经、喉返神经和胸导管在这份数据里没有，是按周围结构画出的示意（虚线标注）。",
+   "cam": [
+    -0.1,
+    0.35,
+    1
+   ],
+   "frame": [
+    "rsa",
+    "lsa",
+    "ijv_r",
+    "ijv_l",
+    "bpts_r",
+    "bpts_l",
+    "rib1_r",
+    "rib1_l"
+   ],
+   "frame_k": 0.85,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "s",
+    "clav_r": "h",
+    "clav_l": "h",
+    "manub": "h",
+    "sternum": "h",
+    "xiph": "h",
+    "art2": "s",
+    "vein2": "s",
+    "nerve": "s",
+    "lymph": "s",
+    "great": "s",
+    "medi": "s",
+    "trachea": "s",
+    "thyroid": "g",
+    "mus_sup": "h",
+    "scala_r": "s",
+    "scala_l": "s",
+    "scalm_r": "s",
+    "scalm_l": "s",
+    "thymus": "h",
+    "diaph": "h",
+    "icn_r": "h",
+    "icn_l": "h",
+    "cord": "h",
+    "dura": "h",
+    "aroot_r": "h",
+    "aroot_l": "h",
+    "proot_r": "h",
+    "proot_l": "h",
+    "sgang_r": "h",
+    "sgang_l": "h"
+   },
+   "labels": [
+    "rsa",
+    "lsa",
+    "rcca",
+    "lcca",
+    "bct",
+    "verta_r",
+    "tct_r",
+    "itha_r",
+    "cct_r",
+    "ssa_l",
+    "ijv_r",
+    "ijv_l",
+    "rsv",
+    "lsv",
+    "scala_r",
+    "phren_r",
+    "vagus_r",
+    "rln_l",
+    "tduct",
+    "bpts_r",
+    "bpti_l",
+    "ln_scl_l"
+   ]
+  },
+  {
+   "id": "axilla",
+   "needs": [
+    "axa_r"
+   ],
+   "title": "腋窝：腋血管、臂丛和腋淋巴结",
+   "text": "右侧腋窝，胸大肌已去掉，胸小肌设为透明。腋动脉在第 1 肋外缘续于锁骨下动脉，被胸小肌分为三段，主要分支有胸肩峰动脉、胸外侧动脉和肩胛下动脉（分为旋肩胛动脉和胸背动脉）。腋静脉在腋动脉前内侧。胸长神经沿前锯肌表面下行，胸背神经伴胸背动脉进入背阔肌。腋淋巴结的胸肌群沿胸外侧血管排列，中央群在腋窝中央，尖群在腋静脉近段。",
+   "note": "乳腺癌淋巴转移首先到胸肌群，腋窝清扫时要注意保护胸长神经和胸背神经。",
+   "cam": [
+    -1,
+    -0.25,
+    0.55
+   ],
+   "frame": [
+    "axa_r",
+    "subsa_r",
+    "tda_r",
+    "ln_axp_r",
+    "ln_axa_r"
+   ],
+   "frame_k": 1.35,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "s",
+    "art2": "s",
+    "vein2": "s",
+    "nerve": "s",
+    "lymph": "s",
+    "mus_sup": "s",
+    "mus_wall": "s",
+    "pmajc_r": "h",
+    "pmajs_r": "h",
+    "pmaja_r": "h",
+    "pmin_r": "g",
+    "scm_r": "h",
+    "trapd_r": "h",
+    "great": "s",
+    "medi": "h",
+    "cord": "h",
+    "dura": "h"
+   },
+   "labels": [
+    "axa_r",
+    "axv_r",
+    "taa_r",
+    "lta_r",
+    "subsa_r",
+    "tda_r",
+    "csa_r",
+    "ltn_r",
+    "tdn_r",
+    "bpcp_r",
+    "ln_axp_r",
+    "ln_axc_r",
+    "ln_axa_r",
+    "serra_r",
+    "lat_r",
+    "pmin_r",
+    "subsc_r"
+   ]
+  },
+  {
+   "id": "chest",
+   "title": "胸前壁和胸腔脏器",
+   "text": "从前面看胸前壁：胸骨柄、胸骨体、剑突和两侧肋软骨，后面是两肺和纵隔。心的大部分藏在胸骨体和左侧第 3 到第 6 肋软骨的后方，约三分之二位于正中线左侧。",
+   "note": "实体解剖时在两侧切断肋和肋软骨，把胸骨连同肋软骨整块取下，才能看到胸腔脏器。胸壁的肌、血管和神经见前面几步。",
+   "cam": [
+    0.12,
+    0.05,
+    1
+   ],
+   "dist": 820,
+   "states": {
+    "chest": "s",
+    "lung": "s",
+    "medi": "s",
+    "air": "s"
+   },
+   "needs": [
+    "chest"
+   ],
+   "labels": [
+    "manub",
+    "sternum",
+    "xiph",
+    "lm:Sternal angle",
+    "cc2_l",
+    "cc4_l",
+    "cc6_r",
+    "rib3_l",
+    "lm:Clavicular notch",
+    "trachea"
+   ]
+  },
+  {
+   "id": "pleura",
+   "needs": [
+    "pleura"
+   ],
+   "title": "胸膜和胸膜腔",
+   "text": "胸膜是覆盖在肺表面、胸壁内面、膈上面和纵隔两侧的浆膜。贴在肺表面的叫脏胸膜，就是肺表面那层发亮的膜；其余部分叫壁胸膜，这里半透明显示。两层在肺根处相互移行，之间是密闭的胸膜腔，平时只有少量浆液。",
+   "note": "壁胸膜按部位分为胸膜顶、肋胸膜、膈胸膜和纵隔胸膜。肋胸膜与膈胸膜转折处是肋膈隐窝，是胸膜腔的最低处，胸腔积液最先积在这里。",
+   "cam": [
+    0.1,
+    0.1,
+    1
+   ],
+   "dist": 820,
+   "states": {
+    "pleura": "g",
+    "lung": "s",
+    "air": "s",
+    "medi": "s",
+    "thymus": "h"
+   },
+   "labels": [
+    "pleura",
+    "lm:Apex of lung",
+    "lm:Costal surface of lung",
+    "lm:Inferior border of lung",
+    "lung_rs",
+    "lung_ls",
+    "lung_ri",
+    "lung_li",
+    "diaph",
+    "trachea"
+   ]
+  },
+  {
+   "id": "medi",
+   "title": "取下胸前壁：纵隔前面观",
+   "text": "两肺的前缘在胸骨后方靠拢，盖住心的两侧。左肺前缘的下部向外让开，形成心切迹，心在这里直接贴近胸前壁。胸腺贴在大血管和心底的前面。",
+   "note": "实体标本上，这一步看到的心被心包裹着。数据里没有心包和膈神经。",
+   "cam": [
+    0.12,
+    0.1,
+    1
+   ],
+   "dist": 800,
+   "states": {
+    "chest": "h",
+    "lung": "s",
+    "medi": "s",
+    "air": "s"
+   },
+   "needs": [
+    "chest"
+   ],
+   "labels": [
+    "lung_rs",
+    "lung_rm",
+    "lung_ri",
+    "lung_ls",
+    "lung_li",
+    "thymus",
+    "lm:Cardiac notch of left lung",
+    "lm:Lingula of left lung",
+    "lm:Horizontal fissure of right lung",
+    "lm:Anterior border of lung",
+    "trachea"
+   ]
+  },
+  {
+   "id": "med_r",
+   "needs": [
+    "symt_r"
+   ],
+   "title": "纵隔右侧面",
+   "text": "去掉右肺和胸壁，从右侧看纵隔。可见上腔静脉和右头臂静脉，奇静脉沿脊柱右侧上行，在第 4 胸椎高度呈弓形向前跨过右肺根上方注入上腔静脉。右膈神经在上腔静脉和心包外侧下行，经肺根前方；右迷走神经在气管右侧下行，经肺根后方参与食管丛。胸后壁可见交感干、肋间后血管和肋间神经。",
+   "note": "膈神经经肺根前方、迷走神经经肺根后方，是纵隔侧面观的要点。膈神经、喉返神经和胸导管为示意。",
+   "cam": [
+    -1,
+    0.1,
+    0.12
+   ],
+   "frame": [
+    "svc",
+    "azygos",
+    "eso",
+    "peri",
+    "t3",
+    "t10"
+   ],
+   "frame_k": 0.8,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "h",
+    "mus_sup": "h",
+    "mus_wall": "h",
+    "mus_back": "h",
+    "lig": "h",
+    "great": "s",
+    "medi": "s",
+    "art2": "s",
+    "vein2": "s",
+    "nerve": "s",
+    "lymph": "s",
+    "air": "h",
+    "peri": "s",
+    "pleura": "h",
+    "thymus": "h",
+    "t1": "s",
+    "t2": "s",
+    "t3": "s",
+    "t4": "s",
+    "t5": "s",
+    "t6": "s",
+    "t7": "s",
+    "t8": "s",
+    "t9": "s",
+    "t10": "s",
+    "t11": "s",
+    "t12": "s",
+    "cord": "h",
+    "dura": "h",
+    "icn_r": "s",
+    "icn_l": "h",
+    "axa_r": "h",
+    "axa_l": "h",
+    "axv_r": "h",
+    "axv_l": "h",
+    "lta_r": "h",
+    "lta_l": "h",
+    "ltv_r": "h",
+    "ltv_l": "h",
+    "taa_r": "h",
+    "taa_l": "h",
+    "taap_r": "h",
+    "taap_l": "h",
+    "subsa_r": "h",
+    "subsa_l": "h",
+    "subsv_r": "h",
+    "subsv_l": "h",
+    "csa_r": "h",
+    "csa_l": "h",
+    "csv_r": "h",
+    "csv_l": "h",
+    "tda_r": "h",
+    "tda_l": "h",
+    "tdv_r": "h",
+    "tdv_l": "h",
+    "ltn_r": "h",
+    "ltn_l": "h",
+    "tdn_r": "h",
+    "tdn_l": "h",
+    "mpn_r": "h",
+    "mpn_l": "h",
+    "lpn_r": "h",
+    "lpn_l": "h",
+    "bpr_r": "h",
+    "bpr_l": "h",
+    "bpts_r": "h",
+    "bpts_l": "h",
+    "bptm_r": "h",
+    "bptm_l": "h",
+    "bpti_r": "h",
+    "bpti_l": "h",
+    "bpdsa_r": "h",
+    "bpdsa_l": "h",
+    "bpdma_r": "h",
+    "bpdma_l": "h",
+    "bpdia_r": "h",
+    "bpdia_l": "h",
+    "bpdsp_r": "h",
+    "bpdsp_l": "h",
+    "bpdmp_r": "h",
+    "bpdmp_l": "h",
+    "bpdip_r": "h",
+    "bpdip_l": "h",
+    "bpcp_r": "h",
+    "bpcp_l": "h",
+    "ssa_r": "h",
+    "ssa_l": "h",
+    "ssv_r": "h",
+    "ssv_l": "h",
+    "tca_r": "h",
+    "tca_l": "h",
+    "tcas_r": "h",
+    "tcas_l": "h",
+    "tcad_r": "h",
+    "tcad_l": "h",
+    "ejv_r": "h",
+    "ejv_l": "h",
+    "ajv_r": "h",
+    "ajv_l": "h",
+    "ln_axa_r": "h",
+    "ln_axa_l": "h",
+    "ln_axc_r": "h",
+    "ln_axc_l": "h",
+    "ln_axp_r": "h",
+    "ln_axp_l": "h",
+    "ln_icl_r": "h",
+    "ln_icl_l": "h",
+    "ln_ipc_r": "h",
+    "ln_ipc_l": "h",
+    "dsn_r": "h",
+    "dsn_l": "h",
+    "ssn_r": "h",
+    "ssn_l": "h",
+    "usn_r": "h",
+    "usn_l": "h",
+    "lsn_r": "h",
+    "lsn_l": "h",
+    "subcn_r": "h",
+    "subcn_l": "h",
+    "sea_r": "h",
+    "sea_l": "h",
+    "sev_r": "h",
+    "sev_l": "h",
+    "mpa_r": "h",
+    "mpa_l": "h",
+    "mpv_r": "h",
+    "mpv_l": "h",
+    "pia_l": "h",
+    "pia1_l": "h",
+    "pia2_l": "h",
+    "symt_l": "h",
+    "symg_l": "h",
+    "symn_l": "h",
+    "aroot_l": "h",
+    "proot_l": "h",
+    "sgang_l": "h",
+    "ithv_l": "h",
+    "itha_l": "h",
+    "subca_l": "h",
+    "ln_ic_l": "h",
+    "ln_ps_l": "h",
+    "verta_l": "h",
+    "vertv_l": "h",
+    "ijv_l": "h",
+    "tct_l": "h",
+    "ita_l": "h",
+    "cct_l": "h",
+    "dca_l": "h",
+    "sia_l": "h",
+    "trachea": "s",
+    "rmb": "s",
+    "lmb": "s"
+   },
+   "labels": [
+    "svc",
+    "rbcv",
+    "azygos",
+    "phren_r",
+    "vagus_r",
+    "rln_r",
+    "eso",
+    "trachea",
+    "rpa",
+    "rspv",
+    "ripv",
+    "peri",
+    "ivc",
+    "symt_r",
+    "symg_r",
+    "symn_r",
+    "pia_r",
+    "icn_r",
+    "ln_tbs",
+    "pcpa_r",
+    "bra_r"
+   ],
+   "clip": {
+    "axis": "x",
+    "at": -72
+   }
+  },
+  {
+   "id": "med_l",
+   "needs": [
+    "symt_l"
+   ],
+   "title": "纵隔左侧面",
+   "text": "去掉左肺和胸壁，从左侧看纵隔。主动脉弓跨过左肺根上方，续为胸主动脉沿脊柱左前方下行。左膈神经经主动脉弓左前方、沿心包下行，在肺根前方；左迷走神经在主动脉弓左侧下行，在弓下发出左喉返神经，勾绕主动脉弓（动脉韧带后方）返回颈部，迷走神经本干经肺根后方下行。胸主动脉后方是半奇静脉和副半奇静脉，左肋间上静脉跨过主动脉弓左侧注入左头臂静脉。",
+   "note": "左喉返神经勾绕主动脉弓，主动脉弓动脉瘤或动脉韧带淋巴结肿大可压迫它引起声音嘶哑。膈神经、喉返神经和胸导管为示意。",
+   "cam": [
+    1,
+    0.1,
+    0.12
+   ],
+   "frame": [
+    "arch",
+    "desc",
+    "eso",
+    "peri",
+    "t3",
+    "t10"
+   ],
+   "frame_k": 0.8,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "h",
+    "mus_sup": "h",
+    "mus_wall": "h",
+    "mus_back": "h",
+    "lig": "h",
+    "great": "s",
+    "medi": "s",
+    "art2": "s",
+    "vein2": "s",
+    "nerve": "s",
+    "lymph": "s",
+    "air": "h",
+    "peri": "s",
+    "pleura": "h",
+    "thymus": "h",
+    "t1": "s",
+    "t2": "s",
+    "t3": "s",
+    "t4": "s",
+    "t5": "s",
+    "t6": "s",
+    "t7": "s",
+    "t8": "s",
+    "t9": "s",
+    "t10": "s",
+    "t11": "s",
+    "t12": "s",
+    "cord": "h",
+    "dura": "h",
+    "icn_r": "h",
+    "icn_l": "s",
+    "axa_r": "h",
+    "axa_l": "h",
+    "axv_r": "h",
+    "axv_l": "h",
+    "lta_r": "h",
+    "lta_l": "h",
+    "ltv_r": "h",
+    "ltv_l": "h",
+    "taa_r": "h",
+    "taa_l": "h",
+    "taap_r": "h",
+    "taap_l": "h",
+    "subsa_r": "h",
+    "subsa_l": "h",
+    "subsv_r": "h",
+    "subsv_l": "h",
+    "csa_r": "h",
+    "csa_l": "h",
+    "csv_r": "h",
+    "csv_l": "h",
+    "tda_r": "h",
+    "tda_l": "h",
+    "tdv_r": "h",
+    "tdv_l": "h",
+    "ltn_r": "h",
+    "ltn_l": "h",
+    "tdn_r": "h",
+    "tdn_l": "h",
+    "mpn_r": "h",
+    "mpn_l": "h",
+    "lpn_r": "h",
+    "lpn_l": "h",
+    "bpr_r": "h",
+    "bpr_l": "h",
+    "bpts_r": "h",
+    "bpts_l": "h",
+    "bptm_r": "h",
+    "bptm_l": "h",
+    "bpti_r": "h",
+    "bpti_l": "h",
+    "bpdsa_r": "h",
+    "bpdsa_l": "h",
+    "bpdma_r": "h",
+    "bpdma_l": "h",
+    "bpdia_r": "h",
+    "bpdia_l": "h",
+    "bpdsp_r": "h",
+    "bpdsp_l": "h",
+    "bpdmp_r": "h",
+    "bpdmp_l": "h",
+    "bpdip_r": "h",
+    "bpdip_l": "h",
+    "bpcp_r": "h",
+    "bpcp_l": "h",
+    "ssa_r": "h",
+    "ssa_l": "h",
+    "ssv_r": "h",
+    "ssv_l": "h",
+    "tca_r": "h",
+    "tca_l": "h",
+    "tcas_r": "h",
+    "tcas_l": "h",
+    "tcad_r": "h",
+    "tcad_l": "h",
+    "ejv_r": "h",
+    "ejv_l": "h",
+    "ajv_r": "h",
+    "ajv_l": "h",
+    "ln_axa_r": "h",
+    "ln_axa_l": "h",
+    "ln_axc_r": "h",
+    "ln_axc_l": "h",
+    "ln_axp_r": "h",
+    "ln_axp_l": "h",
+    "ln_icl_r": "h",
+    "ln_icl_l": "h",
+    "ln_ipc_r": "h",
+    "ln_ipc_l": "h",
+    "dsn_r": "h",
+    "dsn_l": "h",
+    "ssn_r": "h",
+    "ssn_l": "h",
+    "usn_r": "h",
+    "usn_l": "h",
+    "lsn_r": "h",
+    "lsn_l": "h",
+    "subcn_r": "h",
+    "subcn_l": "h",
+    "sea_r": "h",
+    "sea_l": "h",
+    "sev_r": "h",
+    "sev_l": "h",
+    "mpa_r": "h",
+    "mpa_l": "h",
+    "mpv_r": "h",
+    "mpv_l": "h",
+    "pia_r": "h",
+    "pia1_r": "h",
+    "pia2_r": "h",
+    "symt_r": "h",
+    "symg_r": "h",
+    "symn_r": "h",
+    "aroot_r": "h",
+    "proot_r": "h",
+    "sgang_r": "h",
+    "ithv_r": "h",
+    "itha_r": "h",
+    "subca_r": "h",
+    "ln_ic_r": "h",
+    "ln_ps_r": "h",
+    "verta_r": "h",
+    "vertv_r": "h",
+    "ijv_r": "h",
+    "tct_r": "h",
+    "ita_r": "h",
+    "cct_r": "h",
+    "dca_r": "h",
+    "sia_r": "h",
+    "trachea": "s",
+    "rmb": "s",
+    "lmb": "s"
+   },
+   "labels": [
+    "arch",
+    "desc",
+    "lsa",
+    "lcca",
+    "lbcv",
+    "phren_l",
+    "vagus_l",
+    "rln_l",
+    "lpa",
+    "lspv",
+    "lipv",
+    "peri",
+    "hazy",
+    "ahazy",
+    "lsiv",
+    "symt_l",
+    "symn_l",
+    "eso",
+    "ln_la",
+    "tduct",
+    "pcpa_l",
+    "bra_l"
+   ],
+   "clip": {
+    "axis": "x",
+    "at": 72,
+    "flip": true
+   }
+  },
+  {
+   "id": "lymph",
+   "needs": [
+    "ln_tbi"
+   ],
+   "title": "胸部的淋巴结和胸导管",
+   "text": "胸壁淋巴结有胸骨旁淋巴结（沿胸廓内血管）、肋间淋巴结（肋头附近）和膈上淋巴结。胸腔脏器淋巴结有纵隔前淋巴结（头臂淋巴结、心包前淋巴结）、纵隔后淋巴结（食管旁、椎前）以及肺和气管的淋巴结：肺淋巴结 → 支气管肺门淋巴结 → 气管支气管上、下淋巴结 → 气管旁淋巴结。胸导管起自乳糜池，穿主动脉裂孔，在食管后方、胸主动脉与奇静脉之间上行，第 5 胸椎附近转到左侧，注入左静脉角。",
+   "note": "胸导管为示意。气管支气管下淋巴结（隆嵴下淋巴结）和左锁骨上淋巴结是肿瘤转移的常见部位。",
+   "cam": [
+    0.05,
+    0.1,
+    1
+   ],
+   "frame": [
+    "lymph"
+   ],
+   "frame_k": 0.7,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "h",
+    "great": "g",
+    "medi": "h",
+    "eso": "g",
+    "azygos": "g",
+    "air": "g",
+    "lung": "h",
+    "lymph": "s",
+    "vein2": "h",
+    "art2": "h",
+    "nerve": "h",
+    "lig": "h",
+    "mus_sup": "h",
+    "mus_wall": "h",
+    "mus_back": "h",
+    "peri": "h",
+    "t1": "g",
+    "t2": "g",
+    "t3": "g",
+    "t4": "g",
+    "t5": "g",
+    "t6": "g",
+    "t7": "g",
+    "t8": "g",
+    "t9": "g",
+    "t10": "g",
+    "t11": "g",
+    "t12": "g",
+    "trachea": "s",
+    "rmb": "s",
+    "lmb": "s"
+   },
+   "labels": [
+    "tduct",
+    "ln_tbi",
+    "ln_tbs",
+    "ln_pt",
+    "ln_bc",
+    "ln_ppc",
+    "ln_ps_r",
+    "ln_ic_l",
+    "ln_jo",
+    "ln_pv",
+    "ln_ip",
+    "ln_sd",
+    "ln_la",
+    "ln_az",
+    "ln_scl_l",
+    "ln_axa_r",
+    "ln_axp_r"
+   ]
+  },
+  {
+   "id": "plexus",
+   "needs": [
+    "eplex"
+   ],
+   "title": "心丛、肺丛和食管丛",
+   "text": "迷走神经和交感干在胸腔内组成三组内脏神经丛：心丛在主动脉弓下方和气管杈前方，发出纤维随冠状动脉到心；肺丛在肺根前后方，纤维随支气管和肺血管入肺；两侧迷走神经在肺根以下分支，在食管表面交织成食管丛，到食管下段重新集合为迷走神经前干和后干，随食管穿食管裂孔入腹腔。左迷走神经在主动脉弓下发出左喉返神经，勾绕主动脉弓返回颈部。",
+   "note": "心丛、肺丛、食管丛和迷走神经前、后干在这份数据里没有，是按周围结构画出的示意网络。心绞痛的牵涉痛经心丛的交感传入纤维传到第 1–5 胸髓节段，所以常放射到左肩和左臂内侧。",
+   "cam": [
+    0.25,
+    0.05,
+    1
+   ],
+   "frame": [
+    "eso",
+    "arch",
+    "trachea",
+    "cplex"
+   ],
+   "frame_k": 0.95,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "h",
+    "great": "s",
+    "asc": "g",
+    "pt": "g",
+    "svc": "g",
+    "rbcv": "g",
+    "lbcv": "g",
+    "medi": "s",
+    "thymus": "h",
+    "diaph": "g",
+    "air": "h",
+    "trachea": "s",
+    "rmb": "s",
+    "lmb": "s",
+    "nerve": "h",
+    "vagus_r": "s",
+    "vagus_l": "s",
+    "rln_r": "s",
+    "rln_l": "s",
+    "cplex": "s",
+    "pplex_r": "s",
+    "pplex_l": "s",
+    "eplex": "s",
+    "vtr_a": "s",
+    "vtr_p": "s",
+    "symt_r": "s",
+    "symt_l": "s",
+    "lymph": "h",
+    "vein2": "h",
+    "art2": "h",
+    "t2": "s",
+    "t3": "s",
+    "t4": "s",
+    "t5": "s",
+    "t6": "s",
+    "t7": "s",
+    "t8": "s",
+    "t9": "s",
+    "t10": "s"
+   },
+   "labels": [
+    "cplex",
+    "pplex_r",
+    "pplex_l",
+    "eplex",
+    "vtr_a",
+    "vagus_r",
+    "vagus_l",
+    "rln_l",
+    "rln_r",
+    "arch",
+    "trachea",
+    "eso",
+    "symt_l"
+   ]
+  },
+  {
+   "id": "diaph",
+   "needs": [
+    "liver"
+   ],
+   "title": "膈和膈下器官",
+   "text": "膈呈穹隆形，右侧穹隆较高，约平第 5 肋，左侧约平第 5 肋间隙。膈的肌纤维起自剑突后面、下 6 对肋和肋软骨内面以及腰椎（膈脚），止于中心腱。膈下方右侧是肝，左侧是胃和脾。胸膜（透明）的下部在膈和胸壁之间形成肋膈隐窝，是胸膜腔的最低处，积液首先聚集在这里；它比肺下缘低，平静呼吸时肺不能充满。",
+   "note": "右下胸部穿刺过深可伤及肝，左侧下位肋骨折可伤及脾。肝、胃和脾只作为毗邻关系的参照。",
+   "cam": [
+    -0.45,
+    0.1,
+    1
+   ],
+   "frame": [
+    "diaph",
+    "liver",
+    "stomach",
+    "spleen"
+   ],
+   "frame_k": 1.15,
+   "states": {
+    "wall": "h",
+    "valve": "h",
+    "chord": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "cond": "h",
+    "chest": "s",
+    "diaph": "s",
+    "abd": "s",
+    "pleura": "g",
+    "lung": "g",
+    "great": "h",
+    "medi": "h",
+    "air": "h",
+    "attach": "h",
+    "att_diaphragm_o_r": "s",
+    "att_diaphragm_o_l": "s",
+    "peri": "g"
+   },
+   "labels": [
+    "diaph",
+    "liver",
+    "stomach",
+    "spleen",
+    "pleura",
+    "att_diaphragm_o_r",
+    "rib10_r",
+    "cc7_r",
+    "xiph"
+   ]
+  },
+  {
+   "id": "zsegs",
+   "needs": [
+    "lm:Anterior basal segment of left lung (SVIII)"
+   ],
+   "look": "teach",
+   "title": "肺段在肺表面的位置",
+   "text": "这份标本的肺按肺叶建模，没有分成肺段，但原始数据标注了每个肺段在肺表面的大致位置。从右前外侧看右肺：上叶有尖段、后段、前段，中叶有外侧段、内侧段，下叶有上段和四个底段。",
+   "note": "拖动旋转到左侧可以看左肺的标注。实线标注表示位置来自标本数据。",
+   "cam": [
+    -0.85,
+    0.15,
+    0.55
+   ],
+   "dist": 760,
+   "states": {
+    "lung": "s",
+    "air": "h"
+   },
+   "labels": [
+    "lm:Anterior basal segment of left lung (SVIII)",
+    "lm:Anterior basal segment of right lung (SVIII)",
+    "lm:Anterior segment of left lung (SIII)",
+    "lm:Anterior segment of right lung (SIII)",
+    "lm:Apical segment of right lung (SI)",
+    "lm:Apicoposterior segment of left lung (SI+SII)",
+    "lm:Inferior lingular segment of left lung (SV)",
+    "lm:Lateral basal segment of left lung (SIX)",
+    "lm:Lateral basal segment of right lung (SIX)",
+    "lm:Lateral segment of right lung (SIV)",
+    "lm:Medial basal segment of left lung (SVII)",
+    "lm:Medial basal segment of right lung (SVII)",
+    "lm:Medial segment of right lung (SV)",
+    "lm:Posterior basal segment of left lung (SX)",
+    "lm:Posterior basal segment of right lung (SX)",
+    "lm:Posterior segment of right lung (SII)",
+    "lm:Superior lingular segment of left lung (SIV)",
+    "lm:Superior segment of left lung (SVI)",
+    "lm:Superior segment of right lung (SVI)",
+    "lm:Oblique fissure of right lung",
+    "lm:Horizontal fissure of right lung",
+    "lm:Oblique fissure of left lung"
+   ]
+  },
+  {
+   "id": "hilum",
+   "title": "肺门和后纵隔",
+   "text": "从右后方看，五个肺叶已设为透明。气管在主动脉弓的后下方分为左、右主支气管。食管在气管后方下行，紧贴左心房的后面。奇静脉在右侧弓形跨过右肺根，注入上腔静脉。",
+   "note": "黄色的是迷走神经。膈已设为透明。肺内的支气管树在下一步。",
+   "cam": [
+    -0.75,
+    0.25,
+    -0.8
+   ],
+   "dist": 800,
+   "states": {
+    "chest": "h",
+    "lung": "g",
+    "medi": "s",
+    "thymus": "h",
+    "diaph": "g",
+    "air": "s"
+   },
+   "needs": [
+    "medi"
+   ],
+   "labels": [
+    "trachea",
+    "rmb",
+    "lmb",
+    "eso",
+    "azygos",
+    "vagus_r",
+    "vagus_l",
+    "arch",
+    "desc",
+    "lm:Hilum of lung",
+    "lm:Root of lung",
+    "lm:Mediastinal surface of lung"
+   ]
+  },
+  {
+   "id": "lungtree",
+   "needs": [
+    "pvs"
+   ],
+   "title": "肺内的支气管树和肺血管",
+   "text": "两肺设为透明。主支气管在肺门分为叶支气管，再分为段支气管，每个段支气管连同它分布的肺组织构成一个支气管肺段。肺动脉的分支（蓝色）与支气管伴行进入肺段中央；肺静脉的属支（红色）走在肺段之间，最后汇成上、下肺静脉回到左心房。",
+   "note": "点选任何一支可以看名称和编号：B 是段支气管，A 是段动脉，V 是段静脉。左侧目录里“气管和支气管”“肺内血管”两组默认收起，点组名前的箭头展开。",
+   "cam": [
+    0.05,
+    0.12,
+    1
+   ],
+   "dist": 680,
+   "states": {
+    "lung": "g",
+    "air": "s",
+    "pvs": "s",
+    "wall": "g",
+    "valve": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "aorta": "g",
+    "cava": "g",
+    "pa": "s",
+    "pvein": "s"
+   },
+   "labels": [
+    "trachea",
+    "rmb",
+    "lmb",
+    "rulb",
+    "bint",
+    "rmlb",
+    "rllb",
+    "lulb",
+    "lllb",
+    "pra_up",
+    "pra_mid",
+    "pra_low",
+    "rpa",
+    "lpa"
+   ]
+  },
+  {
+   "id": "lungs",
+   "needs": [
+    "sR1"
+   ],
+   "title": "两肺的外形",
+   "text": "右肺分上、中、下三叶，左肺分上、下两叶；左肺前缘下部的心切迹让出了心的位置。肺表面光滑发亮的一层是脏胸膜，透过它能看到多边形的肺小叶轮廓，小叶间隔里沉积的炭末让轮廓呈灰黑色，在肺尖一带更明显。",
+   "note": "小叶轮廓和炭末是按成人肺的典型外观生成的示意纹理，不是这具标本的实测数据。切到教学配色可以看到原始网格的颜色分区。",
+   "cam": [
+    0.05,
+    0.08,
+    1
+   ],
+   "dist": 700,
+   "states": {
+    "lung": "s"
+   },
+   "labels": []
+  },
+  {
+   "id": "segs",
+   "needs": [
+    "sR1"
+   ],
+   "look": "teach",
+   "title": "支气管肺段",
+   "text": "每侧肺分为 10 个支气管肺段，颜色按编号对应：右肺上叶是尖段 S1、后段 S2、前段 S3，中叶是外侧段 S4、内侧段 S5，下叶是上段 S6 和四个底段 S7 到 S10；左肺的 S4、S5 是舌部的上舌段和下舌段。每个肺段以一个段支气管为中心，大致呈锥形，尖朝肺门，底朝肺表面。",
+   "note": "左肺的尖段和后段、内侧底段和前底段，多数教材合称尖后段（S1+2）和内前底段（S7+8），这份数据把它们分开建模。点选任一肺段可以看它的位置特点。",
+   "cam": [
+    -0.35,
+    0.12,
+    1
+   ],
+   "dist": 700,
+   "states": {
+    "lung": "s"
+   },
+   "labels": [
+    "sR1",
+    "sR2",
+    "sR3",
+    "sR4",
+    "sR5",
+    "sR6",
+    "sR7",
+    "sR8",
+    "sR9",
+    "sR10",
+    "sL1",
+    "sL2",
+    "sL3",
+    "sL4",
+    "sL5",
+    "sL6",
+    "sL7",
+    "sL8",
+    "sL9",
+    "sL10"
+   ]
+  },
+  {
+   "id": "bronchi",
+   "needs": [
+    "sR1",
+    "cart"
+   ],
+   "look": "teach",
+   "title": "段支气管和支气管软骨",
+   "text": "两肺设为透明。叶支气管进入各肺叶后分为段支气管，颜色与上一步的肺段一一对应，可以看出每个段支气管通向哪个肺段。管壁里浅蓝灰色的是软骨片，越向远端越少。",
+   "note": "这份数据从叶支气管开始，没有气管和主支气管，也没有肺内的肺动脉和肺静脉分支。",
+   "cam": [
+    0.05,
+    0.1,
+    1
+   ],
+   "dist": 560,
+   "states": {
+    "lung": "g",
+    "air": "s",
+    "cart": "s",
+    "wall": "g",
+    "valve": "h",
+    "pap": "h",
+    "cor": "h",
+    "cvein": "h",
+    "great": "g"
+   },
+   "labels": [
+    "rulb",
+    "rmlb",
+    "rllb",
+    "lulb",
+    "lllb",
+    "bint",
+    "lling",
+    "cart_seg_r",
+    "cart_seg_l",
+    "cart_lob_r",
+    "cart_lob_l"
+   ]
+  },
+  {
+   "id": "peri",
+   "needs": [
+    "peri"
+   ],
+   "title": "心包",
+   "text": "心包是包裹心和大血管根部的锥形纤维浆膜囊。外层是纤维心包，坚韧，向上与大血管的外膜相续，向下附着在膈的中心腱上；内层是浆膜心包，分为壁层和脏层，脏层就是心外膜。实体解剖要先纵行切开心包前壁，才能看到心。",
+   "note": "这份数据没有心包。这里的心包是按心表面和大血管根部向外推 2.5 毫米生成的示意，只表示大致范围。",
+   "cam": [
+    0.15,
+    0.1,
+    1
+   ],
+   "dist": 540,
+   "states": {
+    "peri": "s",
+    "pleura": "h"
+   },
+   "labels": [
+    "peri",
+    "asc",
+    "pt",
+    "svc",
+    "arch",
+    "lpa",
+    "rpa",
+    "lbcv",
+    "rbcv"
+   ]
+  },
+  {
+   "id": "peri_open",
+   "needs": [
+    "peri"
+   ],
+   "title": "心包腔和心包窦",
+   "text": "心包设为透明，从左后上方看。浆膜心包的壁层和脏层在大血管根部反折，之间的潜在腔隙就是心包腔。反折处形成两个窦：心包横窦在升主动脉、肺动脉干的后方与上腔静脉、左心房的前方之间；心包斜窦在左心房后壁与心包后壁之间，两侧是左、右肺静脉和下腔静脉。",
+   "note": "两个窦的位置是按周围血管和左心房推算的，用虚线标注。",
+   "cam": [
+    0.75,
+    0.45,
+    -0.5
+   ],
+   "dist": 470,
+   "states": {
+    "peri": "g",
+    "pleura": "h"
+   },
+   "labels": [
+    "sinus_t",
+    "sinus_o",
+    "asc",
+    "pt",
+    "svc",
+    "ivc",
+    "lspv",
+    "lipv",
+    "la"
+   ]
+  },
+  {
+   "title": "整体观察心和大血管",
+   "text": "前面观主要看到右心室，它构成胸肋面的大部分。右心房构成心的右缘，左心室构成左缘和心尖。心底发出升主动脉和肺动脉干，上腔静脉在升主动脉右侧注入右心房。",
+   "note": "实体解剖要先切开心包；前两步可以看到心包。",
+   "cam": [
+    0.25,
+    0.15,
+    1
+   ],
+   "states": {},
+   "id": "overall",
+   "labels": [
+    "lm:Apex of heart",
+    "lm:Anterior surface of heart",
+    "lm:Coronary sulcus",
+    "lm:Anterior interventricular sulcus",
+    "lm:Notch of cardiac apex",
+    "lm:Right border of heart",
+    "ra",
+    "rv",
+    "lv",
+    "asc",
+    "pt",
+    "svc",
+    "arch"
+   ]
+  },
+  {
+   "title": "心表面：冠状动脉",
+   "text": "左、右冠状动脉分别起自主动脉左窦和右窦。左冠状动脉主干很短，分为沿前室间沟下行的前室间支和沿冠状沟左行的旋支。右冠状动脉沿冠状沟绕向心的右缘和膈面。",
+   "note": "肺动脉干已设为透明，可以看到它后方的左冠状动脉起点。实体标本要剔除心外膜下脂肪才能显露这些血管。",
+   "cam": [
+    0.8,
+    0.3,
+    1
+   ],
+   "states": {
+    "cvein": "h",
+    "pa": "g"
+   },
+   "id": "cor",
+   "labels": [
+    "lca",
+    "lad",
+    "septal",
+    "lcx",
+    "rca",
+    "rpl",
+    "diag",
+    "diag2",
+    "pda",
+    "plv"
+   ]
+  },
+  {
+   "title": "膈面：心的静脉和冠状窦",
+   "text": "从后下方看。冠状窦横卧在左心房和左心室之间的冠状沟内，心大静脉从左端注入，心中静脉从右端注入，最后开口于右心房。",
+   "note": "胸主动脉挡在心的后方，已设为透明。",
+   "cam": [
+    0.15,
+    -0.8,
+    -1
+   ],
+   "states": {
+    "cor": "h",
+    "desc": "g"
+   },
+   "id": "vein",
+   "labels": [
+    "cs",
+    "gcv",
+    "mcv",
+    "scv",
+    "pvlv",
+    "ovla",
+    "lmv",
+    "acv",
+    "lm:Inferior interventricular sulcus",
+    "lm:Inferior surface of heart",
+    "lm:Base of heart",
+    "ivc"
+   ]
+  },
+  {
+   "id": "ra_in",
+   "title": "右心房内面",
+   "text": "右心房壁设为透明，从右前外侧看右心房内面。界嵴把右心房分为前部的固有心房和后部的腔静脉窦：固有心房内面有平行的梳状肌，延伸到右心耳；腔静脉窦内壁光滑，上、下腔静脉口和冠状窦口都开口在这里。房间隔下部有卵圆窝。右心房经右房室口通向右心室。",
+   "note": "卵圆窝、界嵴、梳状肌和各个口是按周围结构推算的位置（虚线标注），这份数据没有建出它们的形态。实体解剖从上、下腔静脉口之间切开右心房。",
+   "cam": [
+    -0.95,
+    -0.25,
+    0.3
+   ],
+   "dist": 280,
+   "states": {
+    "cor": "h",
+    "cvein": "h",
+    "ra": "g"
+   },
+   "labels": [
+    "o_svc",
+    "o_ivc",
+    "o_cs",
+    "fossa",
+    "crista",
+    "pectinate",
+    "sinus_ven",
+    "o_tv",
+    "lm:Interatrial septum",
+    "tv_sep",
+    "tv_inf",
+    "tv"
+   ],
+   "target": [
+    -30,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "rv_in",
+   "title": "右心室内面",
+   "text": "右心室壁设为透明。右心室以室上嵴为界分为流入道和流出道。流入道从右房室口开始，有三尖瓣、腱索和三组乳头肌，内壁有许多肉柱；流出道就是动脉圆锥，内壁光滑，向上通肺动脉口。隔缘肉柱从室间隔连到前乳头肌根部，里面有右束支通过。",
+   "note": "三尖瓣前瓣、它的腱索和隔缘肉柱是按周围结构生成的示意结构；室上嵴、动脉圆锥的位置是推算的。",
+   "cam": [
+    -0.3,
+    0.0,
+    1
+   ],
+   "dist": 380,
+   "states": {
+    "cor": "h",
+    "cvein": "h",
+    "ra": "g",
+    "rv": "g"
+   },
+   "labels": [
+    "o_tv",
+    "tv_ant",
+    "tv_inf",
+    "tv_sep",
+    "tv",
+    "pm_rv_ant",
+    "pm_rv_inf",
+    "pm_rv_sep",
+    "smt",
+    "crest",
+    "conus",
+    "o_pv",
+    "pv"
+   ]
+  },
+  {
+   "id": "tvapp",
+   "needs": [
+    "ct_tv_sep"
+   ],
+   "title": "三尖瓣复合体：瓣叶、腱索和乳头肌",
+   "text": "只留下三尖瓣、腱索和右心室乳头肌。瓣环、瓣叶、腱索和乳头肌在功能上是一个整体，叫三尖瓣复合体：心室收缩时乳头肌收缩，借腱索拉住瓣叶，使三个瓣叶的游离缘对合而不翻入心房。前瓣最大，腱索主要连前乳头肌；隔侧瓣的腱索有不少直接起自室间隔；后瓣连后乳头肌。",
+   "note": "后瓣和隔侧瓣的腱索是从数据瓣叶网格里按宽度分出来的；前瓣和它的腱索是示意。点选任何一组腱索可以单独查看，在结构列表里也可以单独隐藏。",
+   "cam": [
+    -0.26,
+    0.27,
+    0.93
+   ],
+   "dist": 240,
+   "target": [
+    -15,
+    -15,
+    18
+   ],
+   "states": {
+    "cor": "h",
+    "cvein": "h",
+    "great": "h",
+    "wall": "h",
+    "rv": "g",
+    "valve": "h",
+    "tv": "s",
+    "tv_ant": "s",
+    "tv_inf": "s",
+    "tv_sep": "s",
+    "chord": "h",
+    "ct_tv_ant": "s",
+    "ct_tv_inf": "s",
+    "ct_tv_sep": "s",
+    "pap": "h",
+    "pm_rv_ant": "s",
+    "pm_rv_inf": "s",
+    "pm_rv_sep": "s",
+    "smt": "s"
+   },
+   "labels": [
+    "tv_ant",
+    "tv_sep",
+    "tv_inf",
+    "ct_tv_ant",
+    "ct_tv_sep",
+    "ct_tv_inf",
+    "pm_rv_ant",
+    "pm_rv_inf",
+    "pm_rv_sep",
+    "smt"
+   ]
+  },
+  {
+   "title": "肺动脉瓣",
+   "text": "右心室的流出道向左上方通向肺动脉口。肺动脉瓣由前、左、右三个半月瓣组成，心室舒张时关闭。",
+   "note": "肺动脉干和右心室壁已设为透明。",
+   "cam": [
+    0.35,
+    0.9,
+    0.9
+   ],
+   "dist": 380,
+   "states": {
+    "cor": "h",
+    "cvein": "h",
+    "rv": "g",
+    "pt": "g",
+    "lpa": "g",
+    "rpa": "g"
+   },
+   "id": "pvalve",
+   "labels": [
+    "pv_ant",
+    "pv_l",
+    "pv_r",
+    "pv",
+    "pt",
+    "o_pv",
+    "conus"
+   ]
+  },
+  {
+   "title": "打开左心房和左心室",
+   "text": "从左后方看。四条肺静脉开口于左心房后壁。二尖瓣位于左房室口：前瓣较大，位于前内侧，借纤维组织与主动脉瓣相连；后瓣较窄，附着的瓣环周长较长。左心室的两组乳头肌比右心室的粗大，借腱索连到两个瓣叶。",
+   "note": "左心房壁和左心室壁已设为透明。二尖瓣前瓣、前瓣的腱索和左心室前乳头肌在这份数据里没有，是按瓣环和后乳头肌推算的示意。",
+   "cam": [
+    1,
+    0.1,
+    -0.55
+   ],
+   "dist": 400,
+   "states": {
+    "cor": "h",
+    "cvein": "h",
+    "la": "g",
+    "lv": "g"
+   },
+   "id": "left",
+   "labels": [
+    "o_lspv",
+    "o_lipv",
+    "o_rspv",
+    "o_ripv",
+    "o_mv",
+    "mv_ant",
+    "mv_post",
+    "mv",
+    "pm_lv_inf",
+    "pm_lv_pm",
+    "pm_lv_al",
+    "o_av"
+   ]
+  },
+  {
+   "id": "mvapp",
+   "needs": [
+    "ct_mv_post"
+   ],
+   "title": "二尖瓣复合体：瓣叶、腱索和乳头肌",
+   "text": "只留下二尖瓣、腱索和左心室乳头肌，从右前上方隔着透明的左心室壁看。前、后两组乳头肌各自发出腱索，同时连到两个瓣叶相邻的半边：前乳头肌连两瓣的前外侧半，后乳头肌连后内侧半。连到游离缘的是一级腱索，连到瓣叶心室面粗糙带的是二级腱索。乳头肌或腱索断裂会让瓣叶在收缩期翻入左心房，引起急性二尖瓣关闭不全。",
+   "note": "后瓣的腱索是从数据瓣叶网格里按宽度分出来的；前瓣、前瓣的腱索和前乳头肌是示意。点选任何一组腱索可以单独查看。",
+   "cam": [
+    -0.2,
+    0.5,
+    0.85
+   ],
+   "dist": 240,
+   "target": [
+    10,
+    -12,
+    -10
+   ],
+   "states": {
+    "cor": "h",
+    "cvein": "h",
+    "great": "h",
+    "wall": "h",
+    "lv": "g",
+    "valve": "h",
+    "mv": "s",
+    "mv_ant": "s",
+    "mv_post": "s",
+    "chord": "h",
+    "ct_mv_ant": "s",
+    "ct_mv_post": "s",
+    "pap": "h",
+    "pm_lv_inf": "s",
+    "pm_lv_al": "s",
+    "pm_lv_pm": "s"
+   },
+   "labels": [
+    "mv_ant",
+    "mv_post",
+    "ct_mv_ant",
+    "ct_mv_post",
+    "pm_lv_al",
+    "pm_lv_inf",
+    "pm_lv_pm",
+    "o_av"
+   ]
+  },
+  {
+   "title": "主动脉瓣和冠状动脉的起点",
+   "text": "从上方看主动脉根部。三个半月瓣围成主动脉口，左、右半月瓣上方的主动脉窦分别发出左、右冠状动脉，后半月瓣上方没有冠状动脉发出。",
+   "note": "主动脉、腔静脉、肺静脉和心腔的壁已设为透明，肺动脉已移除。",
+   "cam": [
+    0.15,
+    1,
+    0.45
+   ],
+   "dist": 400,
+   "states": {
+    "cvein": "h",
+    "aorta": "g",
+    "pa": "h",
+    "cava": "g",
+    "pvein": "g",
+    "wall": "g"
+   },
+   "id": "avalve",
+   "labels": [
+    "av_l",
+    "av_r",
+    "av_n",
+    "av",
+    "o_lca",
+    "o_rca",
+    "lca",
+    "rca"
+   ]
+  },
+  {
+   "id": "cond",
+   "needs": [
+    "san"
+   ],
+   "title": "心传导系：心房部分和右束支",
+   "text": "窦房结在上腔静脉与右心房交界处，是正常起搏点。冲动经心房肌传到 Koch 三角内的房室结；前、中、后三条结间束是优势传导通路，前结间束还分出上房间束（Bachmann 束）到左心房。房室结延迟冲动后，经房室束（希氏束）到室间隔肌部上缘，分为左、右束支。右束支是细长的圆索，沿室间隔右侧下行，经隔缘肉柱到前乳头肌根部，再分支成浦肯野纤维网。",
+   "note": "这份数据没有传导系。各结构都是按周围结构推算位置后画出的示意，粗细按教科书描述：窦房结约 15 × 5 × 1.5 mm，房室结约 6 × 3 × 1 mm，房室束长约 1.5–2 cm、粗约 2 mm，右束支粗约 1 mm。结间束是否是形态上独立的传导束还有争议。",
+   "cam": [
+    -0.75,
+    0.1,
+    0.65
+   ],
+   "dist": 420,
+   "states": {
+    "cor": "h",
+    "cvein": "h",
+    "wall": "g",
+    "valve": "g",
+    "chord": "h",
+    "cond": "s",
+    "purk_l": "h",
+    "lbb": "h",
+    "pap": "s",
+    "great": "g"
+   },
+   "labels": [
+    "san",
+    "int_a",
+    "int_m",
+    "int_p",
+    "bach",
+    "avn",
+    "his",
+    "rbb",
+    "smt",
+    "purk_r",
+    "o_cs",
+    "o_svc",
+    "o_ivc"
+   ]
+  },
+  {
+   "id": "cond_l",
+   "needs": [
+    "lbb"
+   ],
+   "title": "心传导系：左束支和浦肯野纤维",
+   "text": "从左后方隔着透明的左心室壁看室间隔左侧面。左束支从房室束分出后呈扁带状，在室间隔左侧心内膜下下行，约在室间隔上、中 1/3 交界处呈扇形分为前组、后组和间隔组，前、后组分别到前、后乳头肌根部。左、右束支的分支在心内膜下交织成浦肯野纤维网，主要分布在室间隔中下部、心尖、乳头肌下部和游离壁下部，靠近心底的地方很少。所以心室的兴奋从室间隔和心尖开始，向心底扩布。",
+   "note": "左束支、浦肯野纤维网都是示意，分支只表示分布范围；真实的浦肯野纤维极细，肉眼难以看清。",
+   "cam": [
+    0.7,
+    -0.15,
+    -0.7
+   ],
+   "dist": 280,
+   "target": [
+    12,
+    -10,
+    10
+   ],
+   "states": {
+    "cor": "h",
+    "cvein": "h",
+    "wall": "g",
+    "valve": "g",
+    "chord": "h",
+    "cond": "s",
+    "purk_r": "h",
+    "rbb": "h",
+    "int_a": "h",
+    "int_m": "h",
+    "int_p": "h",
+    "bach": "h",
+    "san": "h",
+    "pap": "g",
+    "great": "h"
+   },
+   "labels": [
+    "his",
+    "lbb",
+    "purk_l",
+    "pm_lv_inf",
+    "pm_lv_al",
+    "pm_lv_pm",
+    "lm:Apex of heart"
+   ]
+  },
+  {
+   "title": "心室短轴切面：比较两侧室壁",
+   "text": "垂直于心的长轴切开两个心室，从心尖一侧看切面。左心室腔近似圆形，壁厚；右心室腔呈新月形，从右前方包绕左心室，壁薄。室间隔凸向右心室一侧。",
+   "note": "拖动位置滑块可以移动切面，也可以换成横断面、冠状面或矢状面。打开测距后在切面上点两个点，可以量室壁在模型上的厚度。",
+   "cam": [
+    0.659,
+    -0.518,
+    0.546
+   ],
+   "dist": 420,
+   "states": {
+    "cor": "h",
+    "cvein": "h"
+   },
+   "clip": {
+    "axis": "short",
+    "pos": 0.5,
+    "flip": true
+   },
+   "id": "short",
+   "labels": [
+    "lv",
+    "rv",
+    "ivs",
+    "pm_lv_inf",
+    "pm_lv_pm",
+    "pm_lv_al",
+    "pm_rv_ant",
+    "pm_rv_sep",
+    "smt"
+   ]
+  }
+ ],
+ "SPECS": [
+  {
+   "key": "z",
+   "name": "标本一",
+   "title": "标准模型",
+   "sub": "BodyParts3D 成年男性模型，经 Z-Anatomy 整理。约 498 个结构：心、肺和纵隔，加上胸廓及其连结、胸壁和背部的肌、胸壁和颈根部的血管、臂丛和肋间神经、交感干、脊髓和胸部淋巴结；有 62 个来自原始数据的标志点，另有心包、传导系、膈神经、胸导管等按周围结构推算的示意结构。",
+   "missing": [
+    "心包和心传导系的真实形态（这里是推算的示意，传导系的粗细按教科书描述）",
+    "二尖瓣前瓣、三尖瓣前瓣、左心室前乳头肌和它们的腱索（这里是按瓣环和乳头肌推算的示意）",
+    "膈神经、喉返神经和胸导管（这里是按周围结构画出的示意走行）",
+    "肋间后静脉、支气管动静脉、心包膈血管和心丛、肺丛、食管丛",
+    "卵圆窝、界嵴、梳状肌、室上嵴等心腔内结构的形态（只有推算的位置标注）",
+    "上肢（只到腋窝）和腹腔脏器"
+   ],
+   "over": {
+    "scv": {
+     "d": "伴右冠状动脉在右侧冠状沟内走行，绕到膈面注入冠状窦的右端，沿途接受右心室前面和右缘的小静脉。这个结构在原始数据集里没有名称，这里按它的走行位置命名。"
+    },
+    "pm_lv_al": {
+     "d": "起自左心室前外侧壁，腱索连到二尖瓣两个瓣叶的前外侧半，通常由前室间支和旋支双重供血。这份数据没有它：这里在后乳头肌对侧、同一高度的左心室内壁上生成示意的乳头肌。"
+    }
+   },
+   "notes": {},
+   "file": "data/z"
+  },
+  {
+   "key": "vhf",
+   "name": "标本二",
+   "title": "可视人女性",
+   "file": "data/vhf",
+   "sub": "依据 Visible Human Project 女性数据建模的参考器官。带两肺的 20 个支气管肺段、叶支气管、段支气管和支气管软骨；心有独立的室间隔、前后两组左心室乳头肌和更多冠状血管分支。后室间支在数据里标为旋支的分支，是少见的左优势型。",
+   "missing": [
+    "心包和心传导系（标本一有推算的示意）",
+    "单个瓣叶和腱索：四个瓣膜各是一个整体",
+    "卵圆窝、界嵴、梳状肌等心腔内结构",
+    "气管、主支气管和肺内的肺动脉、肺静脉分支",
+    "胸壁、胸膜和纵隔里的其他毗邻结构"
+   ],
+   "over": {
+    "pda": {
+     "d": "临床上叫后降支。沿后室间沟走向心尖，供应两个心室的膈面和室间隔的后三分之一。这份标本的数据把它标为左冠状动脉旋支的分支，也就是左优势型，在人群中是少数。"
+    }
+   },
+   "notes": {
+    "left": "左心房壁和左心室壁已设为透明。这份标本的二尖瓣是一个整体；前、后两组乳头肌都在。",
+    "short": "室间隔在这份标本里是独立的结构。打开测距后在切面上点两个点，可以量室壁在模型上的厚度。",
+    "ra_in": "这份标本没有心腔内的标志点。切换到标本一可以看到卵圆窝、界嵴、梳状肌和各个口的推算位置。",
+    "rv_in": "右心房壁和右心室壁已设为透明。这份标本的三尖瓣是一个整体，没有腱索；室间隔是独立的结构，保持不透明。切换到标本一可以看到隔缘肉柱和室上嵴。",
+    "overall": "实体解剖要先切开心包。这份标本没有心包，切换到标本一可以看到按心表面生成的心包示意。"
+   }
+  },
+  {
+   "key": "vhm",
+   "name": "标本三",
+   "title": "可视人男性",
+   "file": "data/vhm",
+   "sub": "依据 Visible Human Project 男性数据建模的参考器官。带两肺的 20 个支气管肺段、叶支气管、段支气管和支气管软骨；心有独立的室间隔、前后两组左心室乳头肌和更多冠状血管分支。后室间支来自右冠状动脉，是常见的右优势型。",
+   "missing": [
+    "心包和心传导系（标本一有推算的示意）",
+    "单个瓣叶和腱索：四个瓣膜各是一个整体",
+    "卵圆窝、界嵴、梳状肌等心腔内结构",
+    "气管、主支气管和肺内的肺动脉、肺静脉分支",
+    "胸壁、胸膜和纵隔里的其他毗邻结构"
+   ],
+   "over": {
+    "pda": {
+     "d": "临床上叫后降支。沿后室间沟走向心尖，供应两个心室的膈面和室间隔的后三分之一。这份标本的后室间支由右冠状动脉发出，是最常见的右优势型。"
+    },
+    "diag": {
+     "zh": "旋支",
+     "en": "Circumflex artery (labelled as a diagonal branch in the source data)",
+     "d": "沿左侧冠状沟绕向心的左缘和膈面，供应左心房、左心室的侧壁和后壁。原始数据把这条血管标为前室间支的对角支，但它从左冠状动脉主干发出后沿冠状沟向后走行，并发出左缘支，这里按走行改标为旋支。"
+    }
+   },
+   "notes": {
+    "left": "左心房壁和左心室壁已设为透明。这份标本的二尖瓣是一个整体；前、后两组乳头肌都在。",
+    "short": "室间隔在这份标本里是独立的结构。打开测距后在切面上点两个点，可以量室壁在模型上的厚度。",
+    "ra_in": "这份标本没有心腔内的标志点。切换到标本一可以看到卵圆窝、界嵴、梳状肌和各个口的推算位置。",
+    "rv_in": "右心房壁和右心室壁已设为透明。这份标本的三尖瓣是一个整体，没有腱索；室间隔是独立的结构，保持不透明。切换到标本一可以看到隔缘肉柱和室上嵴。",
+    "overall": "实体解剖要先切开心包。这份标本没有心包，切换到标本一可以看到按心表面生成的心包示意。"
+   }
+  }
+ ]
+}

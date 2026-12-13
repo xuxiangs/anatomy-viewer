@@ -1,0 +1,20 @@
+__pycache__/
+node_modules/
+*.pyc
+# generated
+dist/
+data/cache/
+data/meshes/skin_parts.pkl
+# local worktrees and machine-specific settings
+.claude/worktrees/
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

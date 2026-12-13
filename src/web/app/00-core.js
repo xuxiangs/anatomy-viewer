@@ -1,0 +1,11 @@
+  var AV = { halted: false };
+  AV.$ = function (id) { return document.getElementById(id); };
+  AV.fail = function () { AV.halted = true; AV.$('fail').style.display = 'flex'; AV.$('hint').style.display = 'none'; };
+  AV.use = function (name) { return AV[name] || (AV[name] = {}); };
+  AV.module = function (name, body) { if (!AV.halted) body(AV.use(name)); };
+  AV.redraw = function () {};
+  var handlers = {};
+  AV.on = function (name, fn) { (handlers[name] || (handlers[name] = [])).push(fn); };
+  AV.emit = function (name, a, b) { var hs = handlers[name] || []; for (var i = 0; i < hs.length; i++) hs[i](a, b); };
+  AV.ask = function (name, a) { var hs = handlers[name] || []; for (var i = 0; i < hs.length; i++) { var r = hs[i](a); if (r) return r; } return null; };
+  if (!window.THREE || !THREE.OrbitControls) AV.fail();

@@ -1,0 +1,6 @@
+# 只有重新计算几何（pipeline/ 里的脚本）才需要
+numpy>=1.21
+scipy>=1.7
+scikit-image>=0.19
+# 二选一：独立的 mathutils，或 Blender 的 Python 模块 bpy（只支持特定的 Python 版本）
+mathutils
